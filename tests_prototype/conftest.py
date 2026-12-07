@@ -29,6 +29,8 @@ def clean(monkeypatch,tmp_path,migrated):
         conn.execute(text('TRUNCATE '+tables+' CASCADE'))
     monkeypatch.setattr(cfg,'MOCK_PAYMENTS',False)
     monkeypatch.setattr(cfg,'GROQ_API_KEY','unit-test-not-a-real-key')
+    monkeypatch.setattr(cfg,'OPENROUTER_API_KEY','unit-test-not-a-real-key')
+    monkeypatch.setattr(cfg,'DEEPSEEK_API_KEY','unit-test-not-a-real-key')
     monkeypatch.setattr(cfg,'YUKASSA_SHOP_ID','unit-test-shop')
     monkeypatch.setattr(cfg,'YUKASSA_SECRET_KEY','test_unit_only')
     monkeypatch.setattr(cfg,'TPM',10000000)

@@ -25,6 +25,7 @@ export interface UserProfile {
   id: string;
   name: string;
   email: string;
+  avatar: string;
   credits: number;
   referralCode: string;
   referralClicks: number;
@@ -51,7 +52,7 @@ interface UserState {
 
 export const useUserStore = create<UserState>((set, get) => ({
   user: {
-    id: "", name: "", email: "", credits: 0, referralCode: "",
+    id: "", name: "", email: "", avatar: "", credits: 0, referralCode: "",
     referralClicks: 0, referralSignups: 0, referralWorksGenerated: 0,
     referralEarnedCredits: 0, referrals: [],
     linkedAccounts: { yandex: false, google: false, telegram: false },

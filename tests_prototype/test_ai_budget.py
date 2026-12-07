@@ -47,3 +47,19 @@ def test_waiting_order_keeps_full_reserve(client):
         db.flush();counter(db,f'admission:{day}').value=22400
         reconcile_idle(db)
         assert counter(db,f'admission:{day}').value==22400
+
+
+def test_known_usage_frees_minute_reservation_for_next_section(client,monkeypatch):
+    from app.prototype.config import cfg
+    from app.prototype.worker import run_one
+    from .helpers import TestAI
+    from .test_recovery import body,paid
+    clock = now()
+    monkeypatch.setattr('app.prototype.worker.now', lambda: clock)
+    monkeypatch.setattr(cfg,'TPM',7000)
+    doc_id = paid(client,monkeypatch)
+    assert run_one(TestAI()) and run_one(TestAI())
+    with DB.begin() as db:
+        job = body(db,doc_id)
+        assert 'intro' in job.steps and 'section_0' in job.steps
+        assert counter(db,f'tpm:{clock//60}').value == 1600

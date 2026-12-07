@@ -148,6 +148,7 @@ def test_timeout_preserves_progress_and_terminal_refund(client):
 
 def test_budget_and_no_ai_fallback(client,monkeypatch):
     signup(client)
+    monkeypatch.setattr(cfg,'AI_PROVIDER','groq')
     monkeypatch.setattr(cfg,'GROQ_API_KEY','')
     r = client.post('/api/v1/documents',json={'topic':'Учебная тема без контактов','anonymized':True})
     assert r.status_code == 503 and r.json()['detail'] == 'groq_key_missing'

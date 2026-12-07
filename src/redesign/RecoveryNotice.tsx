@@ -1,5 +1,5 @@
 import React, {useEffect,useState} from 'react';
-import {AlertCircle,Clock3,RefreshCw,ArrowLeft,X} from 'lucide-react';
+import {AlertCircle,RefreshCw,ArrowLeft,X} from 'lucide-react';
 import {ChromeButton} from './Chrome';
 
 type Props={job?:any;order?:any;networkLost?:boolean;error?:string;busy:boolean;hasPlan?:boolean;
@@ -8,12 +8,11 @@ type Props={job?:any;order?:any;networkLost?:boolean;error?:string;busy:boolean;
 export function RecoveryNotice({job,order,networkLost,error,busy,hasPlan,onRetry,onRefresh,onCancel,onRestart,onBack,onNew}:Props){
   const info=job?.recovery;
   const [clock,setClock]=useState(()=>Date.now()/1000);
-  const waiting=job?.status==='retry';
-  const until=waiting?job?.retry_at:info?.retry_available_at;
-  useEffect(()=>{if(!until)return;const timer=setInterval(()=>setClock(Date.now()/1000),1000);return()=>clearInterval(timer);},[until]);
-  if(!networkLost&&!error&&!info?.stopped&&!info?.stalled&&!waiting)return null;
+  const until=info?.retry_available_at;
+  useEffect(()=>{if(!until)return;setClock(Date.now()/1000);const timer=setInterval(()=>setClock(Date.now()/1000),1000);return()=>clearInterval(timer);},[until]);
+  if(!networkLost&&!error&&!info?.stopped&&!info?.stalled)return null;
   const seconds=Math.max(0,Math.ceil((until||0)-clock));
-  const title=networkLost?'Не получаем обновления':waiting?'Ожидаем повторной попытки':job?.kind==='plan'?'Не удалось подготовить план':'Подготовка остановлена';
+  const title=networkLost?'Не получаем обновления':job?.kind==='plan'?'Не удалось подготовить план':'Подготовка остановлена';
   const message=networkLost?'Связь с сервером прервалась. Заказ может продолжать выполняться. Проверьте статус перед повторной отправкой.':
     error || (job?.kind==='plan'&&hasPlan&&info?.stopped?'Новая версия плана не получена. Предыдущий план сохранён — его можно использовать.':info?.message) || 'Ваши настройки сохранены.';
   let payment='';
@@ -21,10 +20,10 @@ export function RecoveryNotice({job,order,networkLost,error,busy,hasPlan,onRetry
   else if(order?.state==='simulated_refund')payment='Тестовый заказ отменён. Реальные деньги не списывались.';
   else if(['refund_pending','refund_attention'].includes(order?.state))payment='Возврат по заказу оформляется. Повторная оплата сейчас не требуется.';
   else if(job?.status==='paused')payment='Заказ сохранён на 24 часа. Продолжение не требует повторной оплаты. При отмене или истечении паузы будет оформлен возврат или освобождены кредиты.';
-  return <section className={`recovery-notice ${waiting?'is-waiting':''}`} role={waiting?'status':'alert'} aria-live="polite">
-    <div className="recovery-notice-heading">{waiting?<Clock3 size={21}/>:<AlertCircle size={21}/>}<h3>{title}</h3></div>
+  return <section className="recovery-notice" role="alert" aria-live="polite">
+    <div className="recovery-notice-heading"><AlertCircle size={21}/><h3>{title}</h3></div>
     <p>{message}</p>
-    {seconds>0&&<p className="recovery-timing">{seconds<120?`Повтор будет доступен через ${seconds} сек.`:`Повтор будет доступен после ${new Date((until||0)*1000).toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'})}.`}{waiting?' Продолжим автоматически.':''}</p>}
+    {seconds>0&&<p className="recovery-timing">{seconds<120?`Повтор будет доступен через ${seconds} сек.`:`Повтор будет доступен после ${new Date((until||0)*1000).toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'})}.`}</p>}
     {payment&&<p>{payment}</p>}
     <div className="recovery-actions">
       {networkLost||info?.stalled?<ChromeButton type="button" className="button button-outline" disabled={busy} onClick={onRefresh}><RefreshCw size={16}/>Проверить статус</ChromeButton>:

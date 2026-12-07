@@ -13,6 +13,8 @@ class Config(BaseSettings):
     OPENROUTER_API_KEY: str = ""
     OPENROUTER_MODEL: str = "openrouter/free"
     OPENROUTER_REASONING_EFFORT: str = ""
+    DEEPSEEK_API_KEY: str = ""
+    DEEPSEEK_MODEL: str = "deepseek-flash"
     YUKASSA_SHOP_ID: str = ""
     YUKASSA_SECRET_KEY: str = ""
     RETURN_URL: str = "http://localhost:5173/"
@@ -38,17 +40,25 @@ class Config(BaseSettings):
 
     @property
     def ai_model(self):
-        return 'openrouter:' + self.OPENROUTER_MODEL if self.AI_PROVIDER == 'openrouter' else self.GROQ_MODEL
+        if self.AI_PROVIDER == 'openrouter':
+            return 'openrouter:' + self.OPENROUTER_MODEL
+        if self.AI_PROVIDER == 'deepseek':
+            return 'deepseek:' + self.DEEPSEEK_MODEL
+        return self.GROQ_MODEL
 
     @property
     def ai_key(self):
-        return self.OPENROUTER_API_KEY if self.AI_PROVIDER == 'openrouter' else self.GROQ_API_KEY
+        if self.AI_PROVIDER == 'openrouter':
+            return self.OPENROUTER_API_KEY
+        if self.AI_PROVIDER == 'deepseek':
+            return self.DEEPSEEK_API_KEY
+        return self.GROQ_API_KEY
 
     def validate_private(self):
         if self.OPENROUTER_REASONING_EFFORT not in ('', 'none', 'minimal', 'low', 'medium', 'high'):
             raise ValueError('Invalid OPENROUTER_REASONING_EFFORT')
-        if self.AI_PROVIDER not in ('groq', 'openrouter'):
-            raise ValueError('AI_PROVIDER must be groq or openrouter')
+        if self.AI_PROVIDER not in ('groq', 'openrouter', 'deepseek'):
+            raise ValueError('AI_PROVIDER must be groq, openrouter or deepseek')
         if len(self.ai_model) > 80:
             raise ValueError('AI model identifier must fit 80 characters')
         if len(self.PROTOTYPE_KEY) < 32:

@@ -1,3 +1,4 @@
+import { AdminOverview } from "./AdminOverview";
 import { PrototypeApi, errorText, money, statuses } from "./prototypeApi";
 import React, { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -40,16 +41,18 @@ import {
   LogIn,
   LogOut,
 } from "lucide-react";
-import { useUserStore } from "../store/useUserStore";
-import { ChromeButton, ChromeTitle, ChromeTheme } from "./Chrome";
+import {useUserStore} from "../store/useUserStore";
+import {ChromeButton, ChromeTitle, ChromeTheme} from "./Chrome";
+import {Avatar, AVATAR_PRESETS, croppedAvatar} from './Avatar';
 import { AiOrb } from "./AiOrb";
+import { HeroParticles } from "./HeroParticles";
 import {RecoveryNotice} from './RecoveryNotice';
 import {MaterialSwitch} from './MaterialSwitch';
 import { PricingCarousel } from "./LandingCarousels";
-import { WorkSamples } from "./WorkSamples";
-import {
 import { DocumentStack } from "./DocumentStack";
 import { PlatformStats } from "./PlatformStats";
+import { WorkSamples } from "./WorkSamples";
+import {
   FeaturedCard,
   ProcessSteps,
   UniversityBands,
@@ -78,7 +81,7 @@ function ThemeToggle({ theme, toggle }: { theme: Theme; toggle: () => void }) {
 }
 
 type WorkType = "abstract" | "coursework" | "vkr";
-type Page = "home" | "create" | "library" | "profile" | "referrals";
+type Page = "home" | "create" | "library" | "profile" | "referrals" | "admin";
 type Chapter = { title: string; sections: string[] };
 type Work = {
   id: string;
@@ -113,7 +116,7 @@ const TYPES = [
     caption: "Коротко и по делу",
     features: [
       "До 10 страниц",
-      "Титульный лист и источники",
+      "4 источника в списке литературы",
       "Оформление по ГОСТу",
     ],
   },
@@ -127,7 +130,7 @@ const TYPES = [
     features: [
       "До 25 страниц",
       "Таблицы, формулы и расчёты",
-      "Редактирование структуры",
+      "10 источников в списке литературы",
     ],
   },
   {
@@ -140,7 +143,7 @@ const TYPES = [
     features: [
       "До 80 страниц",
       "Три главы и приложения",
-      "Расширенная библиография",
+      "20 источников в списке литературы",
     ],
   },
 ];
@@ -158,7 +161,7 @@ const demoTitle = "Искусственный интеллект в банков
 const FAQ = [
   [
     "Что я получу в итоге?",
-    "Редактируемый файл Word с титульным листом, содержанием, основным текстом и списком источников. Word и PDF доступны 24 часа после завершения. Сохраните оба файла.",
+    "Редактируемый файл Word с титульным листом, содержанием, основным текстом и списком источников. Word и PDF доступны 90 дней после завершения. Сохраните оба файла.",
   ],
   [
     "Можно использовать требования моего вуза?",
@@ -208,19 +211,21 @@ function Modal({
   title,
   children,
   wide = false,
+  glass = false,
 }: {
   open: boolean;
   onClose: () => void;
   title: string;
   children: React.ReactNode;
   wide?: boolean;
+  glass?: boolean;
 }) {
   return (
     <Dialog.Root open={open} onOpenChange={(value) => !value && onClose()}>
       <Dialog.Portal>
-        <Dialog.Overlay className="dialog-overlay" />
+        <Dialog.Overlay className={glass ? "dialog-overlay auth-glass-overlay" : "dialog-overlay"} />
         <Dialog.Content
-          className={`dialog-content ${wide ? "dialog-wide" : ""}`}
+          className={`dialog-content ${wide ? "dialog-wide" : ""} ${glass ? "auth-glass-panel" : ""}`}
           aria-describedby={undefined}
         >
           <div className="dialog-heading">
@@ -479,7 +484,7 @@ function Home({
               <span>Без подписки</span>
             </div>
           </div>
-          <AiOrb theme={theme} />
+          <HeroParticles theme={theme} />
         </section>
         <section id="how" className="process-section">
           <div className="wrap process-grid">
@@ -595,13 +600,13 @@ function Home({
             </div>
           </div>
         </section>
+        <DocumentStack />
         <WorkSamples />
+        <PlatformStats />
         <section id="pricing" className="pricing-section">
           <div className="wrap">
             <div className="section-topline">
-        <DocumentStack />
               <div>
-        <PlatformStats />
                 <div className="eyebrow">03 — СТОИМОСТЬ</div>
                 <h2>
                   Одна работа.
@@ -747,7 +752,15 @@ export default function Studio() {
   const [account, setAccount] = useState<any>(null);
   const [catalog, setCatalog] = useState<any>(null);
   const [activeDoc, setActiveDoc] = useState<any>(null);
-  const [docId, setDocId] = useState<string | null>(() => sessionStorage.getItem('studio-delivery-document'));
+  const [docId, setDocId] = useState<string | null>(() => sessionStorage.getItem('studio-guest-plan') || sessionStorage.getItem('studio-delivery-document'));
+  const [guestId, setGuestId] = useState(() => sessionStorage.getItem('studio-guest-plan'));
+  const [isAdmin, setIsAdmin] = useState(false);
+  const authDestination = useRef<Page | 'checkout' | null>(null);
+  const documentPath = (id: string) => (id === guestId ? '/guest-plans/' : '/documents/') + id;
+  const discardGuest = () => {
+    sessionStorage.removeItem('studio-guest-plan');
+    setGuestId(null);
+  };
   const [signedIn, setSignedIn] = useState(false);
   const [authChecked, setAuthChecked] = useState(false);
   const [authName, setAuthName] = useState('');
@@ -782,12 +795,14 @@ export default function Studio() {
   const [rewrite, setRewrite] = useState("");
   const [rewriteNote, setRewriteNote] = useState("");
   const topicRef = useRef<HTMLTextAreaElement>(null);
+  const avatarInput = useRef<HTMLInputElement>(null);
   const savedGeneration = useRef(false);
   const { user, updateProfile, updateTitleDefaults, toggleLinkedAccount } =
     useUserStore();
   const [profile, setProfile] = useState({
     name: user.name,
     email: user.email,
+    avatar: user.avatar,
     ...user.titleDefaults,
   });
   const selectedType = TYPES.find((item) => item.id === form.type)!;
@@ -802,7 +817,6 @@ export default function Studio() {
   const planJob=activeDoc?.jobs?.find((j:any)=>j.kind==='plan');
   const planLoading=planPending&&!connectionLost;
   const generationFailed = ['failed','paused','cancelled'].includes(generationJob?.status)||activeDoc?.state==='expired'||(generationJob?.status==='completed'&&!activeDoc?.delivery_id)||connectionLost||generationJob?.recovery?.stalled;
-  const generationWaiting = generationJob?.status==='retry';
   const generationComplete=activeDoc?.state==='completed'&&!!activeDoc?.delivery_id;
   const generationThresholds = [5,75,85,100];
   useEffect(() => {
@@ -864,17 +878,18 @@ export default function Studio() {
   const clearSession = () => {
     setConnectionLost(false);
     setStepRaw(1);setReachedStep(1);adoptedStage.current={id:'',stage:1};
-    api.csrf='';setSignedIn(false);setWorks([]);setAccount(null);setActiveDoc(null);setDocId(null);
+    api.csrf='';setSignedIn(false);setIsAdmin(false);discardGuest();setPage('create');setWorks([]);setAccount(null);setActiveDoc(null);setDocId(null);
     setChapters([]);setApproval(null);setProgress(0);setPlanPending(false);
     sessionStorage.removeItem('studio-delivery-document');
-    useUserStore.setState({user:{...user,id:'',name:'',email:'',credits:0,referralCode:'',referrals:[],referralSignups:0,referralEarnedCredits:0,titleDefaults:{university:'',faculty:'',department:'',specialty:'',city:'',course:'',group:'',studentName:'',supervisor:''}}});
+    useUserStore.setState({user:{...user,id:'',name:'',email:'',avatar:'',credits:0,referralCode:'',referrals:[],referralSignups:0,referralEarnedCredits:0,titleDefaults:{university:'',faculty:'',department:'',specialty:'',city:'',course:'',group:'',studentName:'',supervisor:''}}});
   };
   api.expired = () => {clearSession();setModal('login');};
   const applyUser = (u:any) => {
     const defaults = {university:'',faculty:'',department:'',specialty:'',city:'',course:'',group:'',studentName:'',supervisor:'',...u.title_defaults};
     const name = u.name || u.email.split('@')[0];
-    updateProfile({id:u.id,email:u.email,name,credits:0,referrals:[],titleDefaults:defaults});
-    setProfile({name,email:u.email,...defaults});setSignedIn(true);
+    const avatar = u.avatar || '';
+    updateProfile({id:u.id,email:u.email,name,avatar,credits:0,referrals:[],titleDefaults:defaults});
+    setProfile({name,email:u.email,avatar,...defaults});setSignedIn(true);setIsAdmin(u.is_admin === true);
   };
   const logout = async () => {
     setBusy(true);setError('');try {await api.request('/auth/logout','POST');clearSession();setModal(null);setNotice('Вы вышли из аккаунта');}
@@ -882,9 +897,16 @@ export default function Studio() {
   };
   const saveProfile = async (e:React.FormEvent) => {
     e.preventDefault();setBusy(true);setError('');
-    try {const {name,email,...title_defaults}=profile;
-      const r=await api.request<any>('/auth/profile','PUT',{name,title_defaults});applyUser(r.user);await refreshLibrary();setNotice('Изменения сохранены');
+    try {const {name,email,avatar,...title_defaults}=profile;
+      const r=await api.request<any>('/auth/profile','PUT',{name,avatar,title_defaults});applyUser(r.user);await refreshLibrary();setNotice('Изменения сохранены');
     }catch(e){setError(errorText(e));}finally{setBusy(false);}
+  };
+  const uploadAvatar = async (file?: File | null) => {
+    if (!file) return;
+    setBusy(true);setError('');
+    try {const avatar=await croppedAvatar(file);setProfile(p=>({...p,avatar}));setNotice('Аватар готов. Нажмите «Сохранить изменения».');}
+    catch(e){setError(e instanceof Error ? e.message : 'Не удалось обработать фото');}
+    finally{setBusy(false);}
   };
   const refreshLibrary = async () => {
     const result = await api.request<any>('/documents');
@@ -921,18 +943,29 @@ export default function Studio() {
     api.request<any>('/catalog').then(setCatalog).catch(e=>setError(errorText(e)));
     api.request<any>('/auth/me').then(async r=>{
       api.csrf=r.csrf_token;applyUser(r.user);await refreshLibrary();
-      if(docId) {adopt(await api.request('/documents/'+docId));setPage('create');}
-    }).catch(()=>clearSession()).finally(()=>setAuthChecked(true));
+      if(docId && !guestId) {
+        try {adopt(await api.request('/documents/'+docId));setPage('create');}
+        catch {setDocId(null);sessionStorage.removeItem('studio-delivery-document');}
+      }
+    }).catch(()=> {
+      if(!guestId && docId){setDocId(null);sessionStorage.removeItem('studio-delivery-document');}
+    }).finally(()=>setAuthChecked(true));
+    if (guestId) {
+      setPage('create');
+      api.request('/guest-plans/'+guestId).then(adopt).catch(() => {
+        discardGuest();setDocId(null);
+      });
+    }
     const ref = new URLSearchParams(location.search).get('ref');
     if(ref) api.request('/referrals/capture/'+encodeURIComponent(ref)).catch(()=>{});
   },[]);
   useEffect(() => {
-    if(!docId || !api.csrf) return;
+    if(!docId || (!api.csrf && docId !== guestId)) return;
     let disposed=false;
     let failures=0;
     let timer: ReturnType<typeof setTimeout>;
     const poll = async () => {try {
-      const d = await api.request<any>('/documents/'+docId);
+      const d = await api.request<any>(documentPath(docId));
       if(disposed) return;
       failures=0;
       adopt(d);
@@ -941,7 +974,7 @@ export default function Studio() {
     } catch(e) {if(!disposed) {failures+=1;setConnectionLost(true);if(failures<3)timer=setTimeout(poll,5000);}}};
     poll();
     return ()=>{disposed=true;clearTimeout(timer);};
-  },[docId,signedIn,activeDoc?.order?.id,pollRevision]);
+  },[docId,guestId,signedIn,activeDoc?.order?.id,pollRevision]);
   useEffect(()=>{const online=()=>setPollRevision(v=>v+1);window.addEventListener('online',online);return()=>window.removeEventListener('online',online);},[]);
   const input = () => ({topic:form.title,doc_type:form.type,pages:form.pages,chapters:form.chapters,
     subject:form.subject,notes:form.notes,include_materials:!!form.include_materials,anonymized:true,input_version:catalog?.version});
@@ -949,12 +982,16 @@ export default function Studio() {
   const switchAuth = (mode:'login'|'register'|'verify') => {setAuthMode(mode);setError('');setConfirmPassword('');};
   const signIn = async () => {
     const r=await api.request<any>('/auth/login','POST',{email:authEmail.trim(),password:authPassword});
+    if (signedIn && user.id !== r.user.id && !guestId) clearSession();
     api.csrf=r.csrf_token;setAuthPassword('');setConfirmPassword('');applyUser(r.user);
-    setDocId(null);setActiveDoc(null);setChapters([]);setStep(1);setProgress(0);adoptedOutline.current=null;
-    sessionStorage.removeItem('studio-delivery-document');
     const cleanAuthUrl = new URL(location.href);cleanAuthUrl.searchParams.delete('auth');
     history.replaceState(null,'',cleanAuthUrl);
-    await refreshLibrary();setModal(null);setAuthMode('login');
+    const destination = authDestination.current;
+    authDestination.current = null;
+    setModal(null);setAuthMode('login');
+    void refreshLibrary().catch(() => {});
+    if (destination === 'checkout') await checkout();
+    else if (destination && destination !== 'admin') setPage(destination);
   };
   const authenticate = async (e:React.FormEvent) => {
     e.preventDefault();setError('');
@@ -979,6 +1016,7 @@ export default function Studio() {
     } finally {setBusy(false);}
   };
   const start = (type: WorkType = "coursework", topic = "") => {
+    discardGuest();
     setConnectionLost(false);
     setReachedStep(1);adoptedStage.current={id:'',stage:1};
     if (page === "home") setSidebarOpen(matchMedia("(min-width: 901px)").matches);
@@ -999,6 +1037,13 @@ export default function Studio() {
     setPage("create");
   };
   const navigate = (next: Page) => {
+    if (next === 'admin' && !isAdmin) return;
+    if (next !== 'home' && next !== 'create' && !api.csrf) {
+      if (!authChecked) return;
+      authDestination.current = next;
+      switchAuth('login');setModal('login');
+      return;
+    }
     if (page !== "home" && matchMedia("(max-width: 700px)").matches) setSidebarOpen(false);
     if (page === "home" && next !== "home") setSidebarOpen(matchMedia("(min-width: 901px)").matches);
     if (next === "create" && !form.title) start();
@@ -1007,13 +1052,13 @@ export default function Studio() {
   const updateForm = (patch: Partial<FormData>) => {
     if(activeDoc?.order || planPending) return;
     setReachedStep(1);setChapters([]);adoptedStage.current={id:'',stage:1};
-    if(docId){setDocId(null);setActiveDoc(null);sessionStorage.removeItem("studio-delivery-document");}
+    if(docId){discardGuest();setDocId(null);setActiveDoc(null);sessionStorage.removeItem("studio-delivery-document");}
     setForm((old) => ({ ...old, ...patch, pages:Math.max(5+(patch.chapters??old.chapters),patch.pages??old.pages) }));
     if (patch.title !== undefined && patch.title.trim().length >= 5)
       setError("");
   };
   const openWork = async (work:Work) => {
-    if(work.status==='ready') return;
+    if(work.serverState==='expired') return;
     try {const d=await api.request<any>('/documents/'+work.id);setReachedStep(1);setDocId(work.id);adopt(d);setStep(d.jobs.some((j:any)=>j.kind==='document')?3:(d.plan||d.jobs.some((j:any)=>j.kind==='plan'))?2:1);setPage('create');}
     catch(e){setError(errorText(e));}
   };
@@ -1026,19 +1071,23 @@ export default function Studio() {
     }catch(e){setError(errorText(e));}finally{setBusy(false);}
   };
   const requestInitialPlan = async () => {
-    if(!requireLogin()) return;setBusy(true);setError('');setPlanPending(true);setStep(2);
+    if(!authChecked)return;setBusy(true);setError('');setPlanPending(true);setStep(2);
     try {
       if(docId && activeDoc?.plan){setStep(2);setPlanPending(false);return;}
-      const d=docId ? await api.request<any>('/documents/'+docId+(activeDoc?.state==='failed'?'/retry':'/generate-plan'),'POST') : await api.request<any>('/documents','POST',input());
-      const id=d.document_id||d.id;
-      setDocId(id);sessionStorage.setItem('studio-delivery-document',id);
-      adopt(await api.request('/documents/'+id));setPollRevision(v=>v+1);
+      const guest = !api.csrf || !!guestId;
+      const endpoint = guest ? '/guest-plans' : docId ? '/documents/'+docId+(activeDoc?.state==='failed'?'/retry':'/generate-plan') : '/documents';
+      const d = await api.request<any>(endpoint,'POST',guest || !docId ? input() : undefined);
+      const id = d.document_id || d.id;
+      if (guest) {
+        setGuestId(id);sessionStorage.setItem('studio-guest-plan',id);
+      } else sessionStorage.setItem('studio-delivery-document',id);
+      setDocId(id);setPollRevision(v=>v+1);
     }catch(e){setPlanPending(false);setError(errorText(e));}finally{setBusy(false);}
   };
   const makePlan = (event:React.FormEvent) => {event.preventDefault();void requestInitialPlan();};
   const changeMaterials = async (enabled:boolean) => {
     if(activeDoc?.order||planPending||busy)return;
-    if(!docId||!activeDoc?.plan){setForm(old=>({...old,include_materials:enabled}));return;}
+    if(guestId||!docId||!activeDoc?.plan){setForm(old=>({...old,include_materials:enabled}));return;}
     setBusy(true);setError('');
     try{const d=await api.request<any>('/documents/'+docId+'/options','PUT',{include_materials:enabled});setForm(old=>({...old,include_materials:enabled}));setApproval(null);adopt(d);}
     catch(e){setError(errorText(e));}finally{setBusy(false);}
@@ -1054,18 +1103,33 @@ export default function Studio() {
   };
   const refreshStatus = async () => {
     if(!docId||busy)return;setBusy(true);setError('');
-    try{adopt(await api.request('/documents/'+docId));setPollRevision(v=>v+1);}catch{setConnectionLost(true);}finally{setBusy(false);}
+    try{adopt(await api.request(documentPath(docId)));setPollRevision(v=>v+1);}catch{setConnectionLost(true);}finally{setBusy(false);}
   };
   const copyParameters = () => {
+    discardGuest();
     setDocId(null);setActiveDoc(null);setChapters([]);setPlanPending(false);setConnectionLost(false);setError('');setProgress(0);
     sessionStorage.removeItem('studio-delivery-document');adoptedOutline.current=null;adoptedSettings.current=null;adoptedStage.current={id:'',stage:1};
     setStepRaw(1);setReachedStep(1);setPage('create');
   };
-  const recoveryProps=(job:any)=>({job,order:activeDoc?.order,networkLost:connectionLost,error:error||((activeDoc?.state==='expired'||(job?.kind==='document'&&job?.status==='completed'&&!activeDoc?.delivery_id))?'Срок хранения файлов истёк. В библиотеке осталась запись; можно создать новый черновик с прежними параметрами.':''),busy,hasPlan:!!activeDoc?.plan,
-    onRetry:()=>job?void recover('retry'):void requestInitialPlan(),onRefresh:()=>void refreshStatus(),onCancel:()=>setModal('cancel-generation'),
+  const recoveryProps=(job:any)=>({job:guestId && job?.recovery ? {...job,recovery:{...job.recovery,can_cancel:false,can_restart:false,can_retry:job.recovery.stopped}} : job,order:activeDoc?.order,networkLost:connectionLost,error:error||((activeDoc?.state==='expired'||(job?.kind==='document'&&job?.status==='completed'&&!activeDoc?.delivery_id))?'Срок хранения файлов истёк. В библиотеке осталась запись; можно создать новый черновик с прежними параметрами.':''),busy,hasPlan:!!activeDoc?.plan,
+    onRetry:()=>job&&!guestId?void recover('retry'):void requestInitialPlan(),onRefresh:()=>void refreshStatus(),onCancel:()=>setModal('cancel-generation'),
     onRestart:()=>void recover('restart'),onBack:()=>setStep(1),onNew:copyParameters});
   const checkout = async () => {
-    setBusy(true);try {
+    if (!docId || !authChecked) return;
+    if (!api.csrf) {
+      authDestination.current = 'checkout';
+      switchAuth('login');setModal('login');
+      return;
+    }
+    setBusy(true);setError('');
+    try {
+      if (guestId === docId) {
+        await api.request('/guest-plans/'+docId+'/claim','POST');
+        discardGuest();
+        sessionStorage.setItem('studio-delivery-document',docId);
+      }
+      if (activeDoc?.settings?.include_materials !== !!form.include_materials)
+        await api.request('/documents/'+docId+'/options','PUT',{include_materials:!!form.include_materials});
       await api.request('/documents/'+docId+'/plan','PUT',{chapters});
       const q=await api.request<any>('/documents/'+docId+'/approve','POST');
       setApproval(q);setPaymentMethod('cash');setError('');setForm(old=>({...old,chapters:chapters.length}));await refreshLibrary();setModal('payment');
@@ -1083,9 +1147,19 @@ export default function Studio() {
       items.map((item, j) => (j === i ? { ...item, ...patch } : item)),
     );
   const deliveryUrl = (kind:string,inline=false) => `/api/v1/deliveries/${activeDoc?.delivery_id}/${kind}${inline?'?inline=true':''}`;
+  // Same rule as the server: the saved file is named after the work itself.
+  const fileName = (kind: string) => {
+    const base = (activeDoc?.topic || "Работа")
+      .replace(/[\\/:*?"<>|]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim()
+      .slice(0, 120)
+      .replace(/[ .]+$/, "");
+    return `${base || "Работа"}.${kind}`;
+  };
   const download = async () => {
     if(!activeDoc?.delivery_id) {setError('Срок выдачи истёк или файлы ещё не готовы');return;}
-    const a=document.createElement('a');a.href=deliveryUrl(format);a.download=`gostdoc.${format}`;a.click();setModal(null);
+    const a=document.createElement('a');a.href=deliveryUrl(format);a.download=fileName(format);a.click();setModal(null);
   };
   return (
     <ChromeTheme.Provider value={theme}>
@@ -1094,7 +1168,7 @@ export default function Studio() {
           theme={theme}
           toggleTheme={toggleTheme}
           start={start}
-          library={() => navigate("library")}
+          library={() => navigate(api.csrf ? "library" : "create")}
           preview={() => {
             setDocumentPage(1);
             setModal("preview");
@@ -1115,13 +1189,7 @@ export default function Studio() {
                   disabled={!authChecked}
                   onClick={() => signedIn ? navigate("profile") : setModal("login")}
                 >
-                  {signedIn ? <span className="avatar" aria-hidden="true">
-                    {user.name.trim()
-                      .split(" ")
-                      .map((v) => v[0])
-                      .slice(0, 2)
-                      .join("")}
-                  </span> : <LogIn size={18} aria-hidden="true"/>}
+                  {signedIn ? <Avatar value={user.avatar} name={user.name} className="avatar-user"/> : <LogIn size={18} aria-hidden="true"/>}
                   <span>
                     <b>{signedIn ? user.name : authChecked ? "Войти или создать аккаунт" : "Проверяем вход…"}</b>
                     {signedIn && <small title={user.email}>{user.email}</small>}
@@ -1156,6 +1224,10 @@ export default function Studio() {
                     {item.id === "library" && <small>{works.length}</small>}
                   </ChromeButton>
                 ))}
+                {isAdmin && <ChromeButton className={`side-link ${page === "admin" ? "active" : ""}`}
+                  aria-current={page === "admin" ? "page" : undefined} onClick={() => navigate("admin")}>
+                  <Settings2 size={19}/><span>Админ-панель</span>
+                </ChromeButton>}
               </nav>
               <div className="sidebar-bottom">
                 <div className="balance-box">
@@ -1256,6 +1328,7 @@ export default function Studio() {
                 <p>{page==='referrals' ? 'Ваша ссылка, приглашения и бонусы появятся после входа.' : 'Работы и личные данные доступны только в вашем аккаунте. Создайте его, чтобы сохранять планы и возвращаться к ним.'}</p>
                 <div className="gate-actions"><ChromeButton disabled={!authChecked} className="button button-accent" onClick={()=>{switchAuth('login');setModal('login');}}>Войти</ChromeButton><ChromeButton disabled={!authChecked} className="button button-outline" onClick={()=>{switchAuth('register');setModal('login');}}>Создать аккаунт</ChromeButton></div>
               </section>}
+              {page === "admin" && isAdmin && <AdminOverview api={api}/> }
               {page === "create" && (
                 <>
                   <div className="page-heading">
@@ -1477,7 +1550,7 @@ export default function Studio() {
                             </div>
                           </div>
                         </div>
-                        <p className="quiet-note volume-note">В объём входят титульный лист, содержание и источники. Минимум {minPages} страниц при {form.chapters} главах.</p>
+                        <p className="quiet-note volume-note">Объём ориентировочный: страницы распределяются по тексту. В него входят титульный лист, содержание и источники. Минимум {minPages} страниц при {form.chapters} главах.</p>
                         {activeDoc?.order && <p className="quiet-note">Заказ уже запущен. Параметры и план доступны для просмотра.</p>}
                         <MaterialSwitch checked={!!form.include_materials} disabled={busy} onChange={value=>void changeMaterials(value)}/>
                         <details className="additional-settings">
@@ -1500,10 +1573,10 @@ export default function Studio() {
                           </div>
                         </details>
                         <div className="form-action">
-                          <ChromeButton type="button" className="button button-outline draft-action" onClick={saveDraft}>Сохранить черновик <Download size={17}/></ChromeButton>
+                          {signedIn && !guestId && <ChromeButton type="button" className="button button-outline draft-action" onClick={saveDraft}>Сохранить черновик <Download size={17}/></ChromeButton>}
                           <ChromeButton
                             className="button button-accent"
-                            disabled={busy || activeDoc?.state === "planning"}
+                            disabled={!authChecked || busy || planPending}
                             type="submit"
                           >
                             {busy || activeDoc?.state === "planning" ? "Составляем AI-план…" : "Составить план бесплатно"} <ArrowRight size={17} />
@@ -1643,7 +1716,7 @@ export default function Studio() {
                           <span>{planLoading?<Loader2 className="spin" size={15}/>:"—"}</span> Список источников
                         </div>
                         </fieldset>
-                        <div className="outline-footer"><ChromeButton type="button" disabled={planPending || busy || !!activeDoc?.order || !chapters.length} className="button button-outline draft-action" onClick={saveDraft}>Сохранить черновик <Download size={17}/></ChromeButton>
+                        <div className="outline-footer">{signedIn && !guestId && <ChromeButton type="button" disabled={planPending || busy || !!activeDoc?.order || !chapters.length} className="button button-outline draft-action" onClick={saveDraft}>Сохранить черновик <Download size={17}/></ChromeButton>}
                           <ChromeButton
                             className="text-button"
                             onClick={() => setStep(1)}
@@ -1663,18 +1736,18 @@ export default function Studio() {
                           Нажмите на название, чтобы изменить его. Добавьте
                           нужные параграфы, уберите лишнее.
                         </p>
-                        <ChromeButton type="button" className="button button-outline full-width regenerate-plan-button" disabled={busy||planPending||connectionLost||!activeDoc?.can_regenerate_plan} onClick={()=>void recover('regenerate-plan')}><RefreshCw size={16}/>{activeDoc?.plan_regenerations?'Перегенерация использована':'Перегенерировать бесплатно'}</ChromeButton>
-                        <small>Одна бесплатная перегенерация на черновик. Ручные правки бесплатны.</small>
-                        {planPending&&!connectionLost&&<ChromeButton type="button" className="text-button" disabled={busy} onClick={()=>setModal('cancel-generation')}>Отменить подготовку</ChromeButton>}
+                        {!guestId && <><ChromeButton type="button" className="button button-outline full-width regenerate-plan-button" disabled={busy||planPending||connectionLost||!activeDoc?.can_regenerate_plan} onClick={()=>void recover('regenerate-plan')}><RefreshCw size={16}/>{activeDoc?.plan_regenerations?'Перегенерация использована':'Перегенерировать бесплатно'}</ChromeButton>
+                        <small>Одна бесплатная перегенерация на черновик. Ручные правки бесплатны.</small></>}
+                        {planPending&&!guestId&&!connectionLost&&<ChromeButton type="button" className="text-button" disabled={busy} onClick={()=>setModal('cancel-generation')}>Отменить подготовку</ChromeButton>}
                         </section>
                         <section className="plan-order-summary" aria-label="Стоимость работы"><h4>Ваш заказ</h4>
-                          <dl><div><dt>Тип работы</dt><dd>{tier.label}</dd></div><div><dt>Объём</dt><dd>{form.pages} страниц</dd></div><div><dt>Структура</dt><dd>{chapters.length||form.chapters} главы</dd></div><div><dt>Формат</dt><dd>Word и PDF</dd></div></dl>
+                          <dl><div><dt>Тип работы</dt><dd>{tier.label}</dd></div><div><dt>Целевой объём</dt><dd>{form.pages} страниц</dd></div><div><dt>Структура</dt><dd>{chapters.length||form.chapters} главы</dd></div><div><dt>Формат</dt><dd>Word и PDF</dd></div></dl>
                           <MaterialSwitch checked={!!form.include_materials} disabled={busy||planPending||!!activeDoc?.order||!chapters.length} onChange={value=>void changeMaterials(value)}/>
                           <div className="plan-price-row"><span>Работа</span><b>{money(basePrice)} ₽</b></div>
                           {materialsPrice>0&&<div className="plan-price-row"><span>Материалы · 10%</span><b>+{money(materialsPrice)} ₽</b></div>}
                           <div className="plan-price-total"><span>Итого</span><strong>{money(activeDoc?.order?.amount_kopecks??totalPrice)} ₽</strong></div>
                           <small>Цена подтверждается до оплаты. При продолжении остановленного заказа повторная оплата не нужна.</small>
-                          <ChromeButton type="button" className="button button-accent plan-checkout-button" disabled={busy||planPending||!chapters.length} onClick={()=>activeDoc?.order?setStep(3):checkout()}>{activeDoc?.order?'К генерации':'Оплатить и перейти к генерации'}<ArrowRight size={17}/></ChromeButton>
+                          <ChromeButton type="button" className="button button-accent plan-checkout-button" disabled={!authChecked||busy||planPending||!chapters.length} onClick={()=>activeDoc?.order?setStep(3):checkout()}>{activeDoc?.order?'К генерации':'Оплатить и перейти к генерации'}<ArrowRight size={17}/></ChromeButton>
                         </section>
                       </aside>
                     </div>
@@ -1723,7 +1796,7 @@ export default function Studio() {
                               className={
                                 progress >= generationThresholds[i]
                                   ? "done"
-                                  : !generationFailed && !generationWaiting && progress >= (i ? generationThresholds[i-1] : 0)
+                                  : !generationFailed && progress >= (i ? generationThresholds[i-1] : 0)
                                     ? "working"
                                     : ""
                               }
@@ -1731,7 +1804,7 @@ export default function Studio() {
                               <span>
                                 {progress >= generationThresholds[i] ? (
                                   <Check size={14} />
-                                ) : !generationFailed && !generationWaiting && progress >= (i ? generationThresholds[i-1] : 0) ? (
+                                ) : !generationFailed && progress >= (i ? generationThresholds[i-1] : 0) ? (
                                   <Loader2 className="spin" size={14} />
                                 ) : (
                                   `0${i + 1}`
@@ -1748,12 +1821,12 @@ export default function Studio() {
                           >
                             Посмотреть PDF <ArrowRight size={17} />
                           </ChromeButton><ChromeButton className="button button-outline" onClick={() => setModal("download")}><Download size={17}/> Скачать работу</ChromeButton></div>
-                        ) : !generationFailed && !generationWaiting ? (
+                        ) : !generationFailed ? (
                           <p className="muted small">
-                            {generationJob?.status==='queued'?'Заказ в очереди. Продолжим автоматически.':'Подготавливаем следующий раздел. Уже готовое сохранено.'}
+                            {generationJob?.status==='queued'?'Заказ в очереди. Продолжим автоматически.':progress >= 95 ? 'Оформляем Word и PDF. Текст работы сохранён.' : 'Подготавливаем следующий раздел. Уже готовое сохранено.'}
                           </p>
                         ) : null}
-                        {!generationFailed&&!generationWaiting&&generationJob?.recovery?.can_cancel&&<ChromeButton type="button" className="text-button" disabled={busy} onClick={()=>setModal('cancel-generation')}>Отменить подготовку</ChromeButton>}
+                        {!generationFailed&&generationJob?.recovery?.can_cancel&&<ChromeButton type="button" className="text-button" disabled={busy} onClick={()=>setModal('cancel-generation')}>Отменить подготовку</ChromeButton>}
                       </div>
                     </div>
                   )}
@@ -1852,7 +1925,7 @@ export default function Studio() {
                           <div className="work-row" key={work.id}>
                             <ChromeButton
                               className="work-title"
-                              disabled={work.status === 'ready'}
+                              disabled={work.serverState === 'expired'}
                               onClick={() => openWork(work)}
                             >
                               <span
@@ -1868,7 +1941,7 @@ export default function Studio() {
                                 </small>
                               </span>
                             </ChromeButton>
-                            <span className="work-meta">{work.pages ? `${work.pages} стр. заказано` : "Объём не указан"}{work.actualPages ? ` / ${work.actualPages} в PDF` : ""}</span>
+                            <span className="work-meta">{work.pages ? `${work.pages} стр. целевой объём` : "Объём не указан"}{work.actualPages ? ` / ${work.actualPages} в PDF` : ""}</span>
                             <span className="work-meta">{work.date}</span>
                             <span className={`work-status ${work.status}`}>
                               <span />
@@ -1965,6 +2038,97 @@ export default function Studio() {
                           ? "Личные данные"
                           : "Данные для титульного листа"}
                       </h2>
+                      {accountTab === "personal" && (
+                        <div className="avatar-field">
+                          <div className="avatar-field-head">
+                            <Avatar
+                              value={profile.avatar}
+                              name={profile.name}
+                              className="avatar-large"
+                            />
+                            <div>
+                              <b>Аватар</b>
+                              <small>
+                                Виден в рабочем пространстве и в профиле.
+                              </small>
+                            </div>
+                          </div>
+                          <div
+                            className="avatar-presets"
+                            role="radiogroup"
+                            aria-label="Аватар из коллекции"
+                          >
+                            {AVATAR_PRESETS.map((preset) => {
+                              const active =
+                                profile.avatar === `preset:${preset.id}`;
+                              return (
+                                <ChromeButton
+                                  key={preset.id}
+                                  type="button"
+                                  role="radio"
+                                  aria-checked={active}
+                                  aria-label={preset.label}
+                                  title={preset.label}
+                                  className={
+                                    active ? "avatar-chip active" : "avatar-chip"
+                                  }
+                                  style={
+                                    {
+                                      "--avatar-hue": preset.hue,
+                                    } as React.CSSProperties
+                                  }
+                                  onClick={() =>
+                                    setProfile((p) => ({
+                                      ...p,
+                                      avatar: `preset:${preset.id}`,
+                                    }))
+                                  }
+                                >
+                                  <span aria-hidden="true">{preset.emoji}</span>
+                                </ChromeButton>
+                              );
+                            })}
+                          </div>
+                          <div className="avatar-actions">
+                            <ChromeButton
+                              type="button"
+                              className="button button-outline"
+                              disabled={busy}
+                              onClick={() => avatarInput.current?.click()}
+                            >
+                              <Upload size={16} aria-hidden="true" /> Загрузить
+                              фото
+                            </ChromeButton>
+                            {profile.avatar && (
+                              <ChromeButton
+                                type="button"
+                                className="text-button"
+                                onClick={() =>
+                                  setProfile((p) => ({ ...p, avatar: "" }))
+                                }
+                              >
+                                Убрать аватар
+                              </ChromeButton>
+                            )}
+                            <input
+                              ref={avatarInput}
+                              type="file"
+                              accept="image/png,image/jpeg,image/webp"
+                              hidden
+                              onChange={(e) => {
+                                const file = e.target.files?.[0];
+                                e.target.value = "";
+                                uploadAvatar(file);
+                              }}
+                            />
+                          </div>
+                          <p className="quiet-note">
+                            Готовые эмодзи — в один клик. Своё фото обрежется до
+                            круга и сохранится после нажатия «Сохранить
+                            изменения».
+                          </p>
+                        </div>
+                      )}
                       {(accountTab === "personal"
                         ? [
                             ["name", "Ваше имя"],
@@ -2114,7 +2278,7 @@ export default function Studio() {
               )}
             </main>
             {error && page !== 'create' && <p className="form-error" role="alert">{error}</p>}
-            {activeDoc?.delivery_id && step === 3 && <p className="quiet-note">Сохраните оба файла до {new Date(activeDoc.expires*1000).toLocaleString("ru-RU")}. Заказано {form.pages}, фактически {activeDoc.actual_pages} стр. в PDF.</p>}
+            {activeDoc?.delivery_id && step === 3 && <p className="quiet-note">Сохраните оба файла до {new Date(activeDoc.expires*1000).toLocaleString("ru-RU")}. Целевой объём {form.pages}, фактически {activeDoc.actual_pages} стр. в PDF.</p>}
             <footer className="workspace-footer">
               <span>ГОСТ docx © 2026</span>
               <span>Большая работа начинается с маленького шага.</span>
@@ -2196,7 +2360,7 @@ export default function Studio() {
           ))}
         </div>
         <div className="quiet-note">
-          Сохраните Word и PDF. Выдача действует 24 часа после завершения.
+          Сохраните Word и PDF. Выдача действует 90 дней после завершения.
         </div>
         {error && (
           <p className="form-error" role="alert">
@@ -2238,11 +2402,11 @@ export default function Studio() {
           <ChromeButton type="button" className="button button-ink" disabled={busy} onClick={logout}><LogOut size={17} aria-hidden="true"/>{busy?'Выходим…':'Выйти'}</ChromeButton>
         </div>
       </Modal>
-      <Modal open={modal === 'login'} onClose={()=>setModal(null)} title={authMode==='register'?'Создать аккаунт':authMode==='verify'?'Подтвердить почту':'Войти в аккаунт'}>
+      <Modal glass open={modal === 'login'} onClose={()=>{authDestination.current=null;setModal(null);}} title={authMode==='register'?'Создать аккаунт':authMode==='verify'?'Подтвердить почту':'Войти в аккаунт'}>
         <form onSubmit={authenticate} className="auth-form">
           <p className="modal-description">{authMode==='register' ? ('Сохраняйте планы, следите за работами и приглашайте друзей.' + (catalog?.mock_email ? ' В тестовом режиме почта подтверждается автоматически.' : ' После регистрации подтвердите почту.')) : 'Ваши работы, настройки и бонусы в одном месте.'}</p>
           {authMode!=='verify' ? <>
-            {authMode==='register' && <div className="field-group"><label htmlFor="register-name">Логин / имя</label><FeaturedCard theme={theme}><input id="register-name" autoComplete="nickname" required maxLength={80} value={authName} onChange={e=>setAuthName(e.target.value)} placeholder="Как к вам обращаться"/></FeaturedCard></div>}
+            {authMode==='register' && <div className="field-group"><label htmlFor="register-name">Имя (необязательно)</label><FeaturedCard theme={theme}><input id="register-name" autoComplete="nickname" maxLength={80} value={authName} onChange={e=>setAuthName(e.target.value)} placeholder="Как к вам обращаться"/></FeaturedCard></div>}
             <div className="field-group"><label htmlFor="login-email">Email</label><FeaturedCard theme={theme}><input id="login-email" type="email" autoComplete="username" required maxLength={254} value={authEmail} onChange={e=>setAuthEmail(e.target.value)}/></FeaturedCard></div>
             <div className="field-group"><label htmlFor="login-password">Пароль</label><FeaturedCard theme={theme}><input id="login-password" type="password" autoComplete={authMode==='register'?'new-password':'current-password'} required minLength={12} maxLength={128} value={authPassword} onChange={e=>setAuthPassword(e.target.value)}/></FeaturedCard>{authMode==='register' && <small>От 12 символов.</small>}</div>
             {authMode==='register' && <div className="field-group"><label htmlFor="confirm-password">Повторите пароль</label><FeaturedCard theme={theme}><input id="confirm-password" type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={confirmPassword} onChange={e=>setConfirmPassword(e.target.value)}/></FeaturedCard></div>}
@@ -2258,7 +2422,7 @@ export default function Studio() {
         </form>
       </Modal>
       <Modal open={modal === 'payment'} onClose={()=>setModal(null)} title="Оплатить и начать генерацию">
-        <div className="payment-summary"><span className="aside-mark"><FileText size={24}/></span><div><strong>{tier.label}</strong><p>{form.pages} страниц · Word и PDF</p></div><b>{money(approval?.price_kopecks || 0)} ₽</b></div>
+        <div className="payment-summary"><span className="aside-mark"><FileText size={24}/></span><div><strong>{tier.label}</strong><p>Целевой объём: {form.pages} стр. · Word и PDF</p></div><b>{money(approval?.price_kopecks || 0)} ₽</b></div>
         <p className="payment-test"><Check size={17}/> Тестовая оплата: деньги не списываются</p>
         <fieldset className="payment-methods"><legend>Способ оплаты</legend>
           <ChromeButton type="button" aria-pressed={paymentMethod==='cash'} className={paymentMethod==='cash'?'selected':''} disabled={busy} onClick={()=>setPaymentMethod('cash')}><CreditCard size={23}/><strong>Рубли</strong><b>{money(approval?.price_kopecks || 0)} ₽</b><small>Без ввода банковской карты</small></ChromeButton>
@@ -2266,7 +2430,7 @@ export default function Studio() {
         </fieldset>
         {!!account?.debt ? <p className="quiet-note">Оплата кредитами недоступна: есть бонусный долг.</p> : (account?.available || 0)<(approval?.price_kopecks || 0) && <p className="quiet-note">Для оплаты кредитами не хватает {money((approval?.price_kopecks || 0)-(account?.available || 0))}. Можно выбрать рубли.</p>}
         <div className="payment-total"><span>Итого</span><strong>{money(approval?.price_kopecks || 0)} {paymentMethod==='cash'?'₽':'кредитов'}</strong></div>
-        <p className="quiet-note">После подтверждения начнётся генерация по вашему плану. Готовые файлы доступны для скачивания 24 часа.</p>
+        <p className="quiet-note">После подтверждения начнётся генерация по вашему плану. Готовые файлы доступны для скачивания 90 дней.</p>
         {error && <p role="alert" className="form-error">{error}</p>}
         <ChromeButton className="button button-accent full-width" disabled={busy} onClick={pay}>{busy?'Запускаем…':paymentMethod==='cash'?'Оплатить тестово и начать':'Списать кредиты и начать'}<ArrowRight size={17}/></ChromeButton>
       </Modal>

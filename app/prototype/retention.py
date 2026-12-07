@@ -1,16 +1,22 @@
 """Backups contain financial history and metadata, never generated bodies/files."""
 import json
 from sqlalchemy import select
-from .models import DB, Base, now
+from .models import DB, Base, Document, now
 
 
 def metadata_backup(destination):
     tables = {}
     with DB() as db:
         db.connection(execution_options={"isolation_level":"REPEATABLE READ"})
+        guest_documents = select(Document.id).where(Document.user_id.is_(None))
         for table in Base.metadata.sorted_tables:
             rows = []
-            for row in db.execute(select(table)).mappings():
+            query = select(table)
+            if table.name == 'gd_documents':
+                query = query.where(table.c.user_id.is_not(None))
+            elif table.name == 'gd_jobs':
+                query = query.where(table.c.document_id.not_in(guest_documents))
+            for row in db.execute(query).mappings():
                 data = dict(row)
                 if table.name == 'gd_documents':
                     data['title_data'] = {}

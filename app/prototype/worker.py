@@ -43,7 +43,8 @@ def fenced(db, id, token):
 def reserve_call(db, job):
     if job.charged+CALL_RESERVE > job.budget:
         raise ProviderError('job_token_budget_exhausted')
-    minute = counter(db, f'tpm:{now()//60}')
+    minute_key = f'tpm:{now()//60}'
+    minute = counter(db, minute_key)
     if minute.value+CALL_RESERVE > cfg.TPM:
         raise ProviderError('local_token_rate_limit', True, 61-now()%60)
     minute.value += CALL_RESERVE
@@ -54,6 +55,7 @@ def reserve_call(db, job):
     job.charged += CALL_RESERVE
     job.heartbeat = now()
     job.lease_until = now()+180
+    return minute_key
 
 
 def fail(id, token, exc):
@@ -64,7 +66,11 @@ def fail(id, token, exc):
         if exc.code == 'lease_lost':
             return
         job.error = exc.code
-        if getattr(exc,'diagnostics',None): job.metrics={**job.metrics,'last_error':exc.diagnostics}
+        diagnostics = exc.diagnostics
+        if exc.code in ('invalid_document_content','ai_section_too_long'):
+            diagnostics = {'code':exc.code,'stage':job.stage,**diagnostics}
+        if diagnostics:
+            job.metrics = {**job.metrics,'last_error':diagnostics}
         job.heartbeat = now()
         job.lease_until = 0
         if exc.code == 'local_token_rate_limit':
@@ -111,7 +117,7 @@ def run_one(provider=None):
                     raise ProviderError('checkpoint_inconsistent')
             job.stage = key
             if key not in ('validation','docx','pdf'):
-                reserve_call(db,job)
+                minute_key = reserve_call(db,job)
             topic, plan = doc.topic, doc.approved_plan or {}
             active_provider = provider or ai_provider(model=job.model)
             steps = dict(job.steps)
@@ -121,13 +127,28 @@ def run_one(provider=None):
             if job.kind != 'plan':
                 settings = documents.generation_settings(settings,plan,key,job.units or None)
                 word_limit = round(settings['target_words']*1.15)
-                settings['target_words'] = max(20,round(settings['target_words']*(0.65**job.attempts)))
+                last_error = job.metrics.get('last_error') or {}
+                if last_error.get('stage') == key:
+                    if last_error.get('code') == 'ai_section_too_long':
+                        settings['target_words'] = max(20,round(settings['target_words']*(0.65**max(1,job.attempts))))
+                    repair = {
+                        'missing_table': 'Предыдущая попытка пропустила обязательную таблицу. Заполни поле table.',
+                        'unexpected_material': 'Предыдущая попытка добавила материал неподходящего типа. Используй только разрешённый тип.',
+                        'oversized_table': 'Умести таблицу в десять строк и пять столбцов. Не более 100 символов в ячейке.',
+                        'bibliography_count': 'Исправь число источников. Каждый источник должен встречаться один раз.',
+                        'section_schema': 'Проверь структуру JSON и типы полей по образцу. paragraphs должен содержать строки с текстом.',
+                    }.get(last_error.get('category'))
+                    if repair:
+                        settings['repair_instruction'] = repair
             started = time.monotonic()
             result, usage = active_provider.generate(topic,plan.get('chapters',[]),heading,settings=settings)
             # Charge known usage even if content needs a bounded repair attempt.
             with DB.begin() as db:
                 saved_job = fenced(db,id,token)
-                saved_job.charged -= max(0,CALL_RESERVE-usage)
+                unused = max(0,CALL_RESERVE-usage)
+                saved_job.charged -= unused
+                if unused:
+                    counter(db,minute_key).value -= unused
                 saved_job.usage += usage
                 saved_job.metrics = {**saved_job.metrics,key:{'tokens':usage,'seconds':round(time.monotonic()-started,3)}}
             if key == 'plan':
@@ -135,17 +156,27 @@ def run_one(provider=None):
                 if len(result['chapters']) != settings.get('chapters',2):
                     raise ProviderError('chapter_count_mismatch',True,15)
             else:
-                result = documents.Content.model_validate(result).checked().model_dump()
+                if not settings.get('allow_footnote') and isinstance(result,dict):
+                    result.pop('footnote', None)
+                try:
+                    result = documents.Content.model_validate(result).checked().model_dump()
+                except (ValueError, ValidationError):
+                    raise ProviderError('invalid_document_content',True,15,{'category':'section_schema'}) from None
                 materials=[name for name in ('table','formula','listing') if result.get(name)]
                 if materials and materials!=[settings.get('material_kind','none')]:
-                    raise ProviderError('invalid_document_content',True,15)
+                    raise ProviderError('invalid_document_content',True,15,{'category':'unexpected_material'})
                 if settings.get('material_kind')=='table' and not result.get('table'):
-                    raise ProviderError('invalid_document_content',True,15)
-                if result.get('table') and (len(result['table']['headers'])>3 or len(result['table']['rows'])>3 or
+                    raise ProviderError('invalid_document_content',True,15,{'category':'missing_table'})
+                if result.get('table') and (len(result['table']['headers'])>5 or len(result['table']['rows'])>10 or
                     any(len(cell)>100 for row in result['table']['rows'] for cell in row)):
-                    raise ProviderError('invalid_document_content',True,15)
+                    raise ProviderError('invalid_document_content',True,15,{'category':'oversized_table'})
                 from .layout import content_paragraphs
                 paragraphs = content_paragraphs(result,heading)
+                if settings.get('source_count'):
+                    import re
+                    references = {re.sub(r'^\d+[.)]\s+', '', p).strip().casefold() for p in paragraphs}
+                    if len(paragraphs) != settings['source_count'] or len(references) != len(paragraphs):
+                        raise ProviderError('invalid_document_content',True,15,{'category':'bibliography_count'})
                 if sum(len(p) for p in paragraphs) < 80:
                     raise ProviderError('ai_section_empty',True,15)
                 if sum(len(p.split()) for p in paragraphs) > word_limit:
@@ -165,6 +196,7 @@ def run_one(provider=None):
                     doc.state = 'generating'
                     job.state = 'queued'
                 job.error = None
+                job.metrics = {name: value for name,value in job.metrics.items() if name != 'last_error'}
                 job.attempts = 0
                 job.retry_at,job.lease_until,job.heartbeat = 0,0,now()
         elif key == 'validation':
@@ -191,7 +223,8 @@ def run_one(provider=None):
                 saved = db.scalar(select(Document).where(Document.id == job.document_id).with_for_update())
                 saved.pdf_path,saved.pdf_hash,saved.actual_pages = doc.pdf_path,doc.pdf_hash,doc.actual_pages
                 saved.file_hash,saved.file_bytes = doc.file_hash,doc.file_bytes
-                saved.delivery_id,saved.expires = uid(),now()+86400
+                saved.file_path = doc.file_path
+                saved.delivery_id,saved.expires = uid(),now()+documents.DELIVERY_TTL
                 documents.read(saved)
                 documents.read_pdf(saved)
                 order = db.scalar(select(Order).where(Order.id == job.order_id).with_for_update())
@@ -216,7 +249,7 @@ def run_one(provider=None):
     except ProviderError as exc:
         fail(id,token,exc)
     except (ValueError, ValidationError, StopIteration):
-        fail(id,token,ProviderError('invalid_document_content',True,15))
+        fail(id,token,ProviderError('invalid_document_content',True,15,{'category':'assembly'}))
     except Exception:
         # Do not log provider payloads, user text, tokens, or database URLs.
         fail(id,token,ProviderError('worker_internal_error',True,30))

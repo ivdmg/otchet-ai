@@ -1,5 +1,6 @@
 """Current checkout-to-download contract: explicit AI double, real Word/PDF converter."""
 from app.prototype.config import cfg
+from app.prototype.models import now
 from app.prototype.worker import run_one
 from .helpers import signup, TestAI
 from .test_studio_v2 import approved
@@ -18,6 +19,7 @@ def test_mock_checkout_real_word_pdf_and_owner_download(client, monkeypatch):
         if not run_one(TestAI()): break
     snapshot = client.get(f'/api/v1/documents/{document_id}').json()
     assert snapshot['state'] == 'completed', snapshot['jobs']
+    assert 89 * 86400 < snapshot['expires'] - now() <= 90 * 86400
     job = next(j for j in snapshot['jobs'] if j['kind'] == 'document')
     assert job['percent'] == 100
     delivery_id = snapshot['delivery_id']

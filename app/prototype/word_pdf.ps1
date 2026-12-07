@@ -33,11 +33,21 @@ try {
     $word.AutomationSecurity = 3
     $word.Options.UpdateLinksAtOpen = $false
     $document = $word.Documents.Open($Source, $false, $false, $false)
-    # PAGEREF-based contents works without Word outline headings/collapse controls.
+    # Word parses custom TOC style lists using the Windows list separator.
+    $separator = (Get-Culture).TextInfo.ListSeparator
+    foreach ($field in $document.Fields) {
+        if ($field.Type -eq 13) {
+            $code = $field.Code.Text
+            $styles = 'GostSection,1,GostChapter,1,GostSubsection,2'
+            if ($code.Contains($styles)) { $field.Code.Text = $code.Replace($styles, $styles.Replace(',', $separator)) }
+        }
+    }
+    foreach ($toc in $document.TablesOfContents) { $toc.Update() }
     [void]$document.Fields.Update()
     $document.Repaginate()
     [void]$document.Fields.Update()
     $document.Repaginate()
+    foreach ($toc in $document.TablesOfContents) { $toc.UpdatePageNumbers() }
     $document.Save()
     $document.ExportAsFixedFormat($Target, 17)
 } finally {

@@ -1,6 +1,7 @@
-"""Local operator commands. No HTTP admin/credit grant endpoint exists."""
+"""Local operator commands for the private installation."""
 import argparse
 import json
+import os
 import secrets
 import shutil
 import subprocess
@@ -45,6 +46,7 @@ def main():
     sub = parser.add_subparsers(dest='command',required=True)
     sub.add_parser('status')
     sub.add_parser('seed')
+    sub.add_parser('create-admin')
     recover = sub.add_parser('recover-converter')
     recover.add_argument('--job',required=True)
     sub.add_parser('mature-seed')
@@ -72,6 +74,25 @@ def main():
     args = parser.parse_args()
     if args.command == 'seed':
         seed()
+    elif args.command == 'create-admin':
+        state_dir = Path(os.environ.get('LOCALAPPDATA') or Path.home()/'.local'/'state')
+        target = state_dir / 'GostDoc' / 'admin-login.json'
+        email = 'admin@gostdoc.example.org'
+        password = secrets.token_urlsafe(32)
+        target.parent.mkdir(parents=True,exist_ok=True)
+        if target.exists():
+            raise SystemExit('Admin credential file already exists: '+str(target.resolve()))
+        with DB.begin() as db:
+            if db.scalar(select(User.id).where((User.email == email) | User.is_admin)):
+                raise SystemExit('Admin or reserved email already exists. No account was changed.')
+            admin = User(email=email,password=password_hash(password),verified=True,
+                         is_admin=True,profile_data={'name':'admin'})
+            db.add(admin)
+            db.flush()
+            db.add(BonusAccount(user_id=admin.id))
+            with target.open('x',encoding='utf-8') as file:
+                json.dump({'email':email,'password':password},file)
+        print('Local admin credentials: '+str(target.resolve()))
     elif args.command == 'status':
         with DB() as db:
             print(json.dumps({'mode':cfg.APP_ENV,'db':'PostgreSQL','storage':cfg.STORAGE,

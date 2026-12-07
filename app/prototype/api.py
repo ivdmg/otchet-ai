@@ -7,7 +7,9 @@ from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from sqlalchemy import func, select, delete
-from sqlalchemy.exc import IntegrityError
+from sqlalchemy.exc import IntegrityError, SQLAlchemyError
+from starlette.concurrency import run_in_threadpool
+from . import admin
 from .auth import (current_user, digest, get_db, issue_token, owned,
                    password_hash, password_ok)
 from .config import cfg
@@ -42,9 +44,17 @@ async def private_gate(request: Request, call_next):
     if length > 32768:
         return JSONResponse({'detail':'request_too_large'},413)
     result = await call_next(request)
+    if request.url.path.startswith('/api/v1/') and not request.url.path.startswith('/api/v1/admin/'):
+        try:
+            await run_in_threadpool(admin.record_request, result.status_code)
+        except SQLAlchemyError:
+            pass
     result.headers['Cache-Control'] = 'no-store'
     result.headers['X-Content-Type-Options'] = 'nosniff'
     return result
+
+
+app.include_router(admin.router)
 
 
 app.add_middleware(CORSMiddleware,allow_origins=cfg.ORIGINS.split(','),allow_credentials=True,
@@ -75,7 +85,7 @@ def rate(db, request, kind, maximum=20):
 
 
 def profile(user):
-    return {'id':user.id,'email':user.email,'verified':user.verified,'referral_code':user.referral_code, **(user.profile_data or {})}
+    return {'id':user.id,'email':user.email,'verified':user.verified,'referral_code':user.referral_code, **(user.profile_data or {}), 'is_admin':user.is_admin}
 
 
 @app.post('/api/v1/auth/register',status_code=201)
@@ -191,7 +201,7 @@ def referral_cookie(code: str,request: Request,response: Response,db=Depends(get
 
 @app.get('/api/v1/catalog')
 def catalog():
-    return {'mode':'sandbox','version':VERSION,'types':CATALOG,'chapters':[2,3], 'minimum_pages_by_chapters':{'2':7,'3':8}, 'retention_hours':24,
+    return {'mode':'sandbox','version':VERSION,'types':CATALOG,'chapters':[2,3], 'minimum_pages_by_chapters':{'2':7,'3':8}, 'retention_hours':documents.DELIVERY_TTL // 3600,
             'front_matter_included':True,'cashback_bps':cfg.CASHBACK_BPS,
             'mock_email':cfg.MOCK_EMAIL and cfg.APP_ENV == 'development',
             'materials_surcharge_bps':MATERIALS_BPS,
@@ -207,7 +217,8 @@ def quote(body: Draft):
 
 def reserve_budget(db,amount):
     if not cfg.ai_key:
-        raise HTTPException(503,'openrouter_key_missing' if cfg.AI_PROVIDER == 'openrouter' else 'groq_key_missing')
+        missing = {'openrouter':'openrouter_key_missing','deepseek':'deepseek_key_missing'}.get(cfg.AI_PROVIDER,'groq_key_missing')
+        raise HTTPException(503,missing)
     if not limit(db,f'admission:{now()//86400}',cfg.DAILY_TOKENS,amount):
         raise HTTPException(429,'daily_ai_budget_reserved')
 
@@ -215,7 +226,7 @@ def reserve_budget(db,amount):
 def job_view(job,doc,order=None):
     from .recovery import view
     recovery=view(job,doc,order)
-    return {'id':job.id,'document_id':job.document_id,'order_id':job.order_id,'kind':job.kind,'provider':'openrouter' if job.model.startswith('openrouter:') else 'groq','model':job.model.removeprefix('openrouter:'),
+    return {'id':job.id,'document_id':job.document_id,'order_id':job.order_id,'kind':job.kind,'provider':'openrouter' if job.model.startswith('openrouter:') else 'deepseek' if job.model.startswith('deepseek:') else 'groq','model':job.model.removeprefix('openrouter:').removeprefix('deepseek:'),
             'status':job.state,**documents.progress(job,doc),'heartbeat':job.heartbeat,
             'retry_at':job.retry_at or None,'error':job.error,'attempts':job.attempts,
             'recovery':recovery,'manual_retries':job.manual_retries,
@@ -271,7 +282,7 @@ def create_draft(body: Draft,request: Request,user=Depends(current_user),db=Depe
                              Document.state.in_(['planning','plan_ready','approved'])))
     if unpaid >= 2:
         raise HTTPException(409,'too_many_unpaid_drafts')
-    if db.scalar(select(func.count()).select_from(Document)) >= cfg.MAX_DOCS:
+    if db.scalar(select(func.count()).select_from(Document).where(Document.user_id.is_not(None))) >= cfg.MAX_DOCS:
         raise HTTPException(409,'personal_storage_limit')
     rate(db,request,'plan',10)
     if not limit(db,f'plans-hour:{user.id}:{now()//3600}',cfg.PLAN_HOURLY):
@@ -286,6 +297,58 @@ def create_draft(body: Draft,request: Request,user=Depends(current_user),db=Depe
     db.add(job)
     db.commit()
     return {'document_id':doc.id,'job_id':job.id,'status':'planning'}
+
+
+def guest_signature(id):
+    return hmac.digest(cfg.PROTOTYPE_KEY.encode(), ('guest-plan:'+id).encode(), 'sha256').hex()
+
+
+def guest_document(db, id, request):
+    if not hmac.compare_digest(request.cookies.get('gd_guest_plan',''), guest_signature(id)):
+        raise HTTPException(404,'not_found')
+    query = select(Document).where(Document.id == id, Document.user_id.is_(None), Document.expires > now())
+    doc = db.scalar(query)
+    if not doc:
+        raise HTTPException(404,'not_found')
+    return doc
+
+
+@app.post('/api/v1/guest-plans',status_code=202)
+def guest_plan(body: Draft,request: Request,response: Response,db=Depends(get_db)):
+    rate(db,request,'guest-plan',3)
+    reserve_budget(db,7000)
+    doc = Document(topic=body.topic,doc_type=body.doc_type,settings=body.model_dump(),expires=now()+86400)
+    db.add(doc)
+    db.flush()
+    db.add(Job(document_id=doc.id,kind='plan',budget=7000))
+    db.commit()
+    response.set_cookie('gd_guest_plan',guest_signature(doc.id),max_age=86400,httponly=True,
+                        secure=cfg.COOKIE_SECURE,samesite='strict',path='/api/v1/guest-plans/'+doc.id)
+    return {'document_id':doc.id}
+
+
+@app.get('/api/v1/guest-plans/{id}')
+def guest_plan_status(id: str,request: Request,db=Depends(get_db)):
+    return doc_view(db,guest_document(db,id,request))
+
+
+@app.post('/api/v1/guest-plans/{id}/claim')
+def claim_guest_plan(id: str,request: Request,user=Depends(current_user),db=Depends(get_db)):
+    if not hmac.compare_digest(request.cookies.get('gd_guest_plan',''), guest_signature(id)):
+        raise HTTPException(404,'not_found')
+    doc = db.scalar(select(Document).where(Document.id == id).with_for_update())
+    if doc and doc.user_id == user.id:
+        return doc_view(db,doc)
+    if not doc or doc.user_id is not None or doc.expires <= now():
+        raise HTTPException(404,'not_found')
+    if doc.state != 'plan_ready':
+        raise HTTPException(409,'plan_not_ready')
+    counter(db,'draft-admission')
+    if db.scalar(select(func.count()).select_from(Document).where(Document.user_id.is_not(None))) >= cfg.MAX_DOCS:
+        raise HTTPException(409,'personal_storage_limit')
+    doc.user_id,doc.expires = user.id,None
+    db.commit()
+    return doc_view(db,doc)
 
 
 @app.put('/api/v1/documents/{id}/plan')
@@ -454,7 +517,7 @@ def retry_document(id:str,user=Depends(current_user),db=Depends(get_db)):
     job.attempts,job.state,job.error,job.retry_at,job.lease_until,job.attempt_token=0,'queued',None,0,0,None
     job.heartbeat=now()
     doc.state='planning' if job.kind=='plan' else 'generating'
-    doc.expires=None
+    doc.expires=now()+86400 if job.kind=='document' else None
     if order: order.state='queued'
     db.commit()
     return doc_view(db,doc)
@@ -486,7 +549,7 @@ def restart_from_plan(id:str,user=Depends(current_user),db=Depends(get_db)):
         copy=db.get(Document,previous)
         if copy and copy.state!='archived': return doc_view(db,copy)
     counter(db,'draft-admission')
-    if db.scalar(select(func.count()).select_from(Document))>=cfg.MAX_DOCS:
+    if db.scalar(select(func.count()).select_from(Document).where(Document.user_id.is_not(None)))>=cfg.MAX_DOCS:
         raise HTTPException(409,'personal_storage_limit')
     unpaid=db.scalar(select(func.count()).select_from(Document).where(Document.user_id==user.id,Document.state.in_(['draft','planning','plan_ready','approved'])))
     if unpaid>=2: raise HTTPException(409,'too_many_unpaid_drafts')
@@ -530,9 +593,13 @@ def delivery(id: str,format: str,inline: bool=False,user=Depends(current_user),d
         data = documents.read_pdf(doc) if format == 'pdf' else documents.read(doc)
     except (FileNotFoundError,ValueError):
         raise HTTPException(503,'artifact_integrity_error') from None
+    # The saved file carries the work's own title, in Russian, per RFC 5987.
+    from urllib.parse import quote
+    name = documents.download_name(doc, format)
+    disposition = ('inline' if inline and format=='pdf' else 'attachment')+'; filename="document.'+format+'"'
     return Response(data,media_type='application/pdf' if format=='pdf' else
                     'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-                    headers={'Content-Disposition':f'{"inline" if inline and format=="pdf" else "attachment"}; filename="gostdoc.{format}"'})
+                    headers={'Content-Disposition': disposition+"; filename*=UTF-8''"+quote(name)})
 
 
 

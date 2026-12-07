@@ -40,6 +40,17 @@ def view(job, doc, order=None):
             can_retry = pending in ('validation','docx','pdf') or job.budget-job.charged>=3500
     message=MESSAGES.get(job.error,'Подготовка остановлена. Ваши настройки сохранены; выберите дальнейшее действие.') if stopped or job.error else (
         'Нет обновлений от сервиса обработки. Заказ сохранён. Можно проверить статус или отменить его.' if stalled else '')
+    if job.error == 'invalid_document_content':
+        category = (job.metrics.get('last_error') or {}).get('category')
+        message = {
+            'missing_table':'Модель пропустила обязательную таблицу.',
+            'unexpected_material':'Модель добавила материал, который не предусмотрен для этого раздела.',
+            'oversized_table':'Таблица от модели превышает допустимый размер.',
+            'bibliography_count':'Модель вернула неполный список источников или повторила позиции.',
+            'section_schema':'Ответ модели по этому разделу не прошёл проверку формата.',
+            'assembly':'Сервер не смог собрать документ на текущем этапе.',
+        }.get(category,'Ответ по одному из разделов не прошёл проверку.')
+        message += ' Готовые разделы сохранены.'
     if job.kind=='plan' and stopped:
         reason={'ai_access_denied':'AI-сервис отклонил запрос плана.', 'ai_daily_limit':'Дневная квота AI-сервиса исчерпана.',
                 'ai_timeout':'AI-сервис не ответил вовремя.'}.get(job.error,'Не удалось получить план от AI-сервиса.')

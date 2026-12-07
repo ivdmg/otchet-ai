@@ -93,7 +93,9 @@ export class PrototypeApi {
       if (response.status === 401 && path != "/auth/login" && path != "/auth/me") this.expired();
       throw new ApiError(
         response.status,
-        typeof data.detail === "string" ? data.detail : "validation_error",
+        typeof data.detail === "string" ? data.detail :
+          path.startsWith("/auth/") && Array.isArray(data.detail) && data.detail.some((field: { loc?: string[] }) => field.loc?.includes("email"))
+            ? "invalid_email" : "validation_error",
         Number(data.retry_after || response.headers.get("Retry-After") || 0),
       );
     }
@@ -159,6 +161,8 @@ export function errorText(e: unknown) {
       groq_key_missing:
         "На backend не настроен GROQ_API_KEY. Настоящий AI-план пока недоступен.",
       openrouter_key_missing: "На сервере не настроен ключ OpenRouter. AI-генерация пока недоступна.",
+      deepseek_key_missing:
+        "На backend не настроен ключ DeepSeek. Впишите его в .env (DEEPSEEK_API_KEY) и перезапустите сервер.",
       ai_credits_required: "На балансе AI-провайдера недостаточно средств. Генерация остановлена.",
       ai_rate_limit: "AI-сервис временно ограничил запросы. Можно повторить позже; настройки сохранены.",
       ai_daily_limit: "Дневная квота AI-сервиса исчерпана. Вернитесь позже — настройки сохранены.",
@@ -193,6 +197,8 @@ export function errorText(e: unknown) {
         "Подтвердите email токеном из локального mail sink.",
       insufficient_bonus_or_debt:
         "Не хватает доступных бонусов или есть бонусный долг. Можно оплатить рублями.",
+      invalid_email: "Введите адрес в формате name@example.org. Некоторые тестовые домены не принимаются.",
+      admin_required: "Эта страница доступна только администратору.",
       validation_error:
         "Проверьте поля: тема 8–400 символов, пароль 12–128, план 2–3 главы с 1–4 уникальными параграфами по 3–160 символов.",
       email_exists: "Этот email уже зарегистрирован.",

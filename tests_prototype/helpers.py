@@ -21,6 +21,9 @@ class TestAI:
         self.calls.append(step)
         if step == 'plan':
             return {'chapters':[{'title':'Теоретические основы','sections':['Основные понятия']},{'title':'Практическое применение','sections':['Методы проверки']}]},400
+        if settings and settings.get('source_count'):
+            return {'paragraphs':[f'Тестовый источник {index+1}. Учебные данные, 2026.'
+                                  for index in range(settings['source_count'])], 'table':None},600
         return {'paragraphs':[step+': '+PARAGRAPH],'table':None},600
 
 

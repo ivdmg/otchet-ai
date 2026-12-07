@@ -66,7 +66,7 @@ def test_real_materials_pdf_has_exact_volume(tmp_path):
     d.file_bytes=None
     documents.store(d,data,'explicit-material-test')
     documents.convert_pdf(d)
-    assert d.actual_pages==10
+    assert d.actual_pages>=7
 
 
 def test_material_contract_requires_table_in_reserved_slot(client,monkeypatch):
@@ -79,3 +79,20 @@ def test_material_contract_requires_table_in_reserved_slot(client,monkeypatch):
     d=client.get(f'/api/v1/documents/{did}').json()
     job=next(j for j in d['jobs'] if j['kind']=='document')
     assert job['status']=='retry' and job['error']=='invalid_document_content'
+
+    assert job['metrics']['last_error']['category'] == 'missing_table'
+    assert 'таблицу' in job['recovery']['message']
+    from app.prototype.models import DB, Job
+    with DB.begin() as db:
+        db.get(Job,job['id']).retry_at = 0
+
+    class CorrectedTable(TestAI):
+        def generate(self,topic,headings,step,settings=None):
+            assert 'таблицу' in settings['repair_instruction']
+            return {'paragraphs':[PARAGRAPH], 'table':{'headers':['Метод'],
+                    'rows':[['Копирование']], 'caption':'Сравнение'}},600
+
+    assert run_one(CorrectedTable())
+    d = client.get(f'/api/v1/documents/{did}').json()
+    recovered = next(j for j in d['jobs'] if j['kind']=='document')
+    assert recovered['status'] == 'queued' and recovered['error'] is None

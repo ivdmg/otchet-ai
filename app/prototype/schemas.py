@@ -15,6 +15,8 @@ class Credentials(Input):
 class ProfileInput(Input):
     name: str = Field(default="", max_length=80)
     title_defaults: dict[str, str] = Field(default_factory=dict, max_length=12)
+    # Either a curated preset ("preset:fox") or a small client-cropped image.
+    avatar: str = Field(default="", max_length=20000)
 
     @field_validator("title_defaults")
     @classmethod
@@ -23,6 +25,18 @@ class ProfileInput(Input):
         if set(value) - allowed or any(len(v) > 300 for v in value.values()):
             raise ValueError("invalid_title_defaults")
         return value
+
+    @field_validator("avatar")
+    @classmethod
+    def validate_avatar(cls, value):
+        value = value.strip()
+        if not value:
+            return ""
+        if re.fullmatch(r"preset:[a-z]{2,20}", value):
+            return value
+        if re.fullmatch(r"data:image/(?:png|jpeg|webp);base64,[A-Za-z0-9+/=]{40,}", value):
+            return value
+        raise ValueError("invalid_avatar")
 
 
 class Register(Credentials):

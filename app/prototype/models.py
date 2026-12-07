@@ -24,6 +24,7 @@ class User(Base):
     profile_data: Mapped[dict] = mapped_column(JSON, default=dict)
     email: Mapped[str] = mapped_column(String(254), unique=True)
     password: Mapped[str] = mapped_column(Text)
+    is_admin: Mapped[bool] = mapped_column(Boolean, default=False, server_default='false')
     verified: Mapped[bool] = mapped_column(Boolean, default=False)
     referral_code: Mapped[str] = mapped_column(String(64), unique=True, default=uid)
     created: Mapped[int] = mapped_column(BigInteger, default=now)
@@ -49,7 +50,7 @@ class AuthToken(Base):
 class Document(Base):
     __tablename__ = "gd_documents"
     id: Mapped[str] = mapped_column(String(36), primary_key=True, default=uid)
-    user_id: Mapped[str] = mapped_column(ForeignKey("gd_users.id"), index=True)
+    user_id: Mapped[str | None] = mapped_column(ForeignKey("gd_users.id"), index=True)
     topic: Mapped[str] = mapped_column(String(400))
     doc_type: Mapped[str] = mapped_column(String(20))
     settings: Mapped[dict] = mapped_column(JSON, default=dict)

@@ -41,7 +41,8 @@ class Groq:
         self.model = model or cfg.GROQ_MODEL
 
     def generate(self, topic, headings, step, settings=None, preflight=False):
-        settings = settings or {}
+        settings = dict(settings or {})
+        repair_instruction = settings.pop("repair_instruction", "")
         if not self.api_key:
             raise ProviderError(self.key_error)
         # No email, name, account, title-page or payment fields cross this boundary.
@@ -58,25 +59,47 @@ class Groq:
                            f'Цель раздела: примерно {settings.get("target_words",250)} русских слов. '
                            f'Не превышай {round(settings.get("target_words",250)*1.15)} слов: раздел имеет фиксированный бюджет страницы. '
                            'Не добавляй заголовок раздела в paragraphs: оформление и заголовок добавит сервер. '
-                           'В библиографии каждый источник верни отдельным элементом paragraphs, без повторения названия списка. '
                            'Не повторяй другие разделы. Соблюдай предмет и требования. '
                            'Не придумывай статистику, DOI и цитаты. '
                            'Верни JSON {"paragraphs":["текст",...],"table":null}. '
                            'Не добавляй дополнительные поля без разрешения ниже. '
-                           'Для библиографии указывай известные реальные источники, отметь необходимость проверки сведений. '
                            f'Текущий раздел: {step}. Утверждённый план: {json.dumps(headings, ensure_ascii=False)}')
+            if settings.get('source_count'):
+                instruction += (' Это раздел библиографии: каждый источник — отдельный элемент массива paragraphs, '
+                                'без повторения названия списка, без нумерации. Формат: Автор(ы) или организация. '
+                                'Название. Город: Издательство, год. — либо для статей: Автор. Название. Журнал, год. '
+                                'Указывай правдоподобные библиографические описания по теме. '
+                                'Это единственное место работы, где допускаются источники литературы.')
+            else:
+                instruction += (' В этом разделе источники литературы ЗАПРЕЩЕНЫ: не вставляй список источников, '
+                                'библиографию, фамилии авторов с инициалами, названия изданий и журналов, годы, DOI, URL, '
+                                'пометки «требует проверки», «выходные данные», «по данным литературы», фразы о том, '
+                                'что сведения надо сверить с первоисточниками. Список использованных источников '
+                                'существует в работе ровно один раз — отдельным разделом в самом конце. '
+                                'Не пиши метакомментариев о подготовке раздела, о литературе и не оценивай '
+                                'достоверность собственных сведений.')
             material=settings.get('material_kind','none')
             if material=='table':
-                instruction+=' Обязательно добавь одну содержательную компактную таблицу: table={"headers":[...],"rows":[[...]],"caption":"..."}, максимум 3 столбца и 3 строки, ячейки до 100 символов. Без выдуманных числовых результатов: можно сравнить понятия или методы.'
+                instruction+=' Обязательно добавь в поле table одну содержательную компактную таблицу: table={"headers":[...],"rows":[[...]],"caption":"..."}. Структуру выбирай по смыслу данных: до 5 столбцов и до 10 строк, не подгоняй под 3×3, ячейки до 100 символов. Без выдуманных числовых результатов: можно сопоставить понятия, методы, признаки. Не пиши таблицу, её заголовок и подпись в paragraphs и не используй Markdown-таблицы.'
             elif material=='formula':
-                instruction+=' Если уместно, добавь formula={"expression":"x = a + b","symbols":["x - пояснение"]}. Простая линейная формула без LaTeX, до 3 пояснений. table=null.'
+                instruction+=' Тема допускает формализацию, поэтому добавь в поле formula одну расчётную зависимость: formula={"expression":"x = a + b","symbols":["x - пояснение"]}. Простая формула без LaTeX, до 3 пояснений. table=null. Не вставляй формулу, её номер и пояснения в paragraphs.'
             elif material=='listing':
-                instruction+=' Если это уместно для темы, добавь listing={"language":"python","caption":"Название примера","code":"код"}. Не более 8 строк, 72 символов на строку. Код - учебный пример, не выполняй его. table=null.'
+                instruction+=' Тема предполагает программирование, поэтому добавь в поле listing один учебный пример: listing={"language":"python","caption":"Название примера","code":"код"}. Не более 8 строк, 72 символов на строку. Код не выполняй и не вставляй его в paragraphs. table=null.'
             else:
-                instruction+=' Таблицы, формулы и листинги в этом разделе не разрешены. Верни только paragraphs и table=null.'
+                instruction+=' Таблицы, формулы и листинги в этом разделе не разрешены: верни только paragraphs и table=null. Если тема гуманитарная, медицинская, правовая или педагогическая, не добавляй формулы и программный код — они неуместны.'
+            if settings.get('allow_footnote'):
+                instruction += (' Если полезно пояснить термин, добавь одно поле footnote={"anchor":"точный термин из paragraphs",'
+                                '"text":"краткое пояснение до 180 символов"}. Без маркеров в самом тексте.')
+            if settings.get('source_count'):
+                instruction += (f' Верни ровно {settings["source_count"]} разных источников, по одному в каждой строке массива paragraphs. '
+                                'Без нумерации, вводного текста и комментариев. Укажи автора или организацию, название и год, если известен.')
+            if material=='formula':
+                instruction += ' Заполняй поле formula в корне JSON. Не вставляй formula={...}, LaTeX или код формулы в paragraphs.'
             output = min(2400,max(1000,int(settings.get("target_words",250)*3.5)))
         from .catalog import CATALOG
         from .token_limits import bounded_output
+        if repair_instruction:
+            instruction += ' ' + repair_instruction
         messages = [{'role':'system','content':instruction},
                     {'role':'user','content':json.dumps({'topic':topic,'settings':settings}, ensure_ascii=False)}]
         output = bounded_output(messages,output,CATALOG.get(settings.get('doc_type','abstract'),CATALOG['abstract']))
@@ -145,11 +168,35 @@ class OpenRouter(Groq):
         return {'reasoning':{'effort':effort}} if effort else {}
 
 
+class DeepSeek(Groq):
+    endpoint = 'https://api.deepseek.com/chat/completions'
+    output_parameter = 'max_tokens'
+
+    def __init__(self, transport=None, model=None):
+        super().__init__(transport, model or cfg.DEEPSEEK_MODEL)
+
+    @property
+    def api_key(self):
+        return cfg.DEEPSEEK_API_KEY
+
+    @property
+    def key_error(self):
+        return 'deepseek_key_missing'
+
+    def reasoning_parameters(self):
+        # DeepSeek enables thinking mode by default (effort=high), which burns the
+        # whole max_tokens budget on reasoning and returns empty content. Non-thinking
+        # mode is required for deterministic JSON output within the token budget.
+        return {'reasoning_effort': 'none'}
+
+
 def ai_provider(model=None):
     # Persist the provider with each job; a config switch cannot reroute old jobs.
     model = model or cfg.ai_model
     if model.startswith('openrouter:'):
         return OpenRouter(model=model.removeprefix('openrouter:'))
+    if model.startswith('deepseek:'):
+        return DeepSeek(model=model.removeprefix('deepseek:'))
     return Groq(model=model)
 
 

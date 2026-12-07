@@ -1,0 +1,40 @@
+.hero-particle-scene {
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+}
+.hero-particle-orb {
+  position: relative;
+  display: block;
+  width: min(100%, 510px);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.hero-particle-orb:not([data-ready])::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border-radius: 42% 54% 44% 55%;
+  background: radial-gradient(circle at 32% 24%, #f9b47f, #d37340 48%, #6f321e 85%);
+  mask-image: radial-gradient(circle, #000 53%, transparent 60%);
+  mask-size: 5px 5px;
+  transform: rotate(-22deg);
+}
+.hero-particle-orb canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.hero-particle-orb:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -5px;
+}
+@media (max-width: 700px) {
+  .hero-particle-orb { width: min(100%, 350px); }
+}
