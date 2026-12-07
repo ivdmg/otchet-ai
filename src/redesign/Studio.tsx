@@ -48,6 +48,8 @@ import {MaterialSwitch} from './MaterialSwitch';
 import { PricingCarousel } from "./LandingCarousels";
 import { WorkSamples } from "./WorkSamples";
 import {
+import { DocumentStack } from "./DocumentStack";
+import { PlatformStats } from "./PlatformStats";
   FeaturedCard,
   ProcessSteps,
   UniversityBands,
@@ -597,7 +599,9 @@ function Home({
         <section id="pricing" className="pricing-section">
           <div className="wrap">
             <div className="section-topline">
+        <DocumentStack />
               <div>
+        <PlatformStats />
                 <div className="eyebrow">03 — СТОИМОСТЬ</div>
                 <h2>
                   Одна работа.
