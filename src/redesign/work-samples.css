@@ -1,0 +1,45 @@
+.sample-folders {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding: 0 20px 24px;
+}
+
+.sample-folder-slot {
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+}
+
+.sample-folder-slot .gf-back {
+  background: linear-gradient(138deg, #535353 0%, #303030 46%, #171717 100%);
+}
+
+.sample-folder-slot .gf-tint {
+  background: linear-gradient(180deg, #f8f9fbb3 0%, #fbfbfdd9 48%, #fdfdfef5 100%);
+}
+
+.sample-folder-slot .gf-sheet-head {
+  align-items: start;
+  white-space: normal;
+}
+
+.sample-folder-slot .gf-sheet-name {
+  line-height: 1.22;
+}
+
+.sample-folder-slot .gf-lines {
+  top: 54px;
+}
+
+@media (max-width: 900px) {
+  .sample-folders {
+    grid-template-columns: minmax(0, 340px);
+    justify-content: center;
+    gap: 0;
+  }
+}
+
+.sample-folder-slot .gf-root:not([data-open]):not(:hover):not(:focus-within) {
+  --gf-lift: 42px;
+}

@@ -593,7 +593,7 @@ function Home({
             </div>
           </div>
         </section>
-        <WorkSamples theme={theme} />
+        <WorkSamples />
         <section id="pricing" className="pricing-section">
           <div className="wrap">
             <div className="section-topline">

@@ -1,35 +1,79 @@
-import React, { useRef, useState } from "react";
-import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from "lucide-react";
+import { useLayoutEffect, useRef, useState } from "react";
 
-import { useSmallScreen } from "./LandingCarousels";
-import { ChromeButton } from "./Chrome";
+import GlassFolder, { ART_PRESETS } from "../components/ui/glass-folder-cards";
+import "./work-samples.css";
 
-const examples = [
-  { id: "coursework", kind: "Курсовая работа", topic: "Искусственный интеллект в банковской сфере", discipline: "Экономика", year: "2026", pages: 10 },
-  { id: "abstract", kind: "Реферат", topic: "Цифровая культура современного общества", discipline: "Культурология", year: "2026", pages: 12 },
-  { id: "thesis", kind: "Дипломная работа", topic: "Развитие электронной коммерции", discipline: "Менеджмент", year: "2026", pages: 20 },
-  { id: "marketing", kind: "Курсовая работа", topic: "Маркетинг в социальных сетях", discipline: "Маркетинг", year: "2026", pages: 15 },
-  { id: "ecology", kind: "Реферат", topic: "Экология современного города", discipline: "Экология", year: "2026", pages: 8 },
-  { id: "aviation", kind: "Курсовая работа", topic: "Цифровые технологии в гражданской авиации", discipline: "Авиатранспорт", year: "2026", pages: 18 },
+const folderArtwork = {
+  ...ART_PRESETS.aurora,
+  colors: ["#a8a6a3", "#777572", "#434240", "#171717", "#252525", "#575757", "#92918f"],
+};
+
+const folders = [
+  {
+    label: "Курсовые работы",
+    countLabel: "3 работы",
+    files: [
+      { id: "coursework", title: "Искусственный интеллект в банковской сфере" },
+      { id: "marketing", title: "Маркетинг в социальных сетях" },
+      { id: "aviation", title: "Цифровые технологии в гражданской авиации" },
+    ],
+  },
+  {
+    label: "Рефераты",
+    countLabel: "2 работы",
+    files: [
+      { id: "abstract", title: "Цифровая культура современного общества" },
+      { id: "ecology", title: "Экология современного города" },
+    ],
+  },
+  {
+    label: "Дипломные работы",
+    countLabel: "1 работа",
+    files: [{ id: "thesis", title: "Развитие электронной коммерции" }],
+  },
 ];
 
-export function WorkSamples({theme: _theme}: {theme: "dark" | "light"}) {
-  const [expanded, setExpanded] = useState(false);
-  const small = useSmallScreen();
-  const track = useRef<HTMLDivElement>(null);
-  const scroll = (direction: number) => {
-    const width = track.current?.querySelector(".work-sample-card")?.getBoundingClientRect().width || 280;
-    const el = track.current;
-    const next = (el?.scrollLeft || 0) + direction * (width + 18);
-    const end = (el?.scrollWidth || 0) - (el?.clientWidth || 0);
-    el?.scrollTo({ left: next > end + 4 ? 0 : next < -4 ? end : next, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-  };
-  return <section className="work-samples wrap" id="examples" aria-label="Примеры работ">
-    <div className="samples-heading"><h2>Примеры оформления.</h2><div className="sample-arrows"><button className="icon-button" aria-label="Предыдущий пример" onClick={() => scroll(-1)}><ChevronLeft size={20}/></button><button className="icon-button" aria-label="Следующий пример" onClick={() => scroll(1)}><ChevronRight size={20}/></button></div></div>
-    <div className={`samples-track ${expanded && !small ? "samples-expanded" : ""}`} ref={track} id="work-samples-list">{examples.slice(0, small || expanded ? 6 : 3).map(example => <div className="sample-document" key={example.id}><div className="work-sample-card" aria-label={`Образец оформления: ${example.topic}`}>
-      <div className="sample-preview"><div className="sample-cover" aria-hidden="true"><div className="sample-cover-top">ОБРАЗЕЦ УЧЕБНОЙ РАБОТЫ<br/><span>Дисциплина: {example.discipline}</span></div><div className="sample-cover-center"><b>{example.kind.toUpperCase()}</b><span>на тему:</span><strong>«{example.topic}»</strong></div><div className="sample-cover-author">Пример оформления<br/>Титульный лист</div><div className="sample-cover-year">Москва — {example.year}</div></div></div>
-      <div className="sample-info"><span className="sample-kind">{example.kind}</span><h3>{example.topic}</h3><div className="sample-card-bottom"><span>Визуальный образец</span></div></div>
-    </div></div>)}</div>
-    {!small && <div className="samples-more"><ChromeButton className="button button-outline" aria-expanded={expanded} aria-controls="work-samples-list" onClick={() => { setExpanded(!expanded); if (track.current) { track.current.scrollLeft = 0; if (expanded) requestAnimationFrame(() => track.current?.scrollIntoView({ block: "start", behavior: "auto" })); } }}>{expanded ? "Свернуть" : "Показать больше"}{expanded ? <ChevronUp size={17}/> : <ChevronDown size={17}/>}</ChromeButton></div>}
-  </section>;
+export function WorkSamples() {
+  const firstSlot = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState(280);
+
+  useLayoutEffect(() => {
+    const slot = firstSlot.current;
+    if (!slot) return;
+
+    const resize = () => setWidth(Math.min(340, slot.clientWidth));
+    resize();
+    const observer = new ResizeObserver(resize);
+    observer.observe(slot);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <section className="work-samples wrap" id="examples" aria-labelledby="examples-heading">
+      <div className="samples-heading">
+        <h2 id="examples-heading">Примеры оформления.</h2>
+      </div>
+      <div className="sample-folders">
+        {folders.map(({ label, countLabel, files }, index) => (
+          <div className="sample-folder-slot" key={label} ref={index === 0 ? firstSlot : undefined}>
+            <GlassFolder
+              label={label}
+              meta={countLabel}
+              tone="light"
+              art={folderArtwork}
+              action="none"
+              labelPlacement="bottom-left"
+              width={width}
+              appearDelay={index * 100}
+              files={files.map(({ id, title }) => ({
+                name: title,
+                meta: "PDF",
+                href: `${import.meta.env.BASE_URL}samples/${id}-example.pdf`,
+              }))}
+            />
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }
