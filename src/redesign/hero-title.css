@@ -1,7 +1,11 @@
+.hero-copy {
+  container-type: inline-size;
+}
+
 .hero h1.landing-particle-title {
   position: relative;
   font-family: "Golos Text", "Segoe UI", sans-serif;
-  font-size: clamp(40px, 5.1vw, 72px);
+  font-size: min(9cqi, 72px);
   font-weight: 600;
   letter-spacing: -.066em;
   line-height: 1.08;
@@ -9,20 +13,22 @@
 
 .hero-title-line {
   display: block;
+  white-space: nowrap;
+  margin: -.13em -.16em -.19em;
+  padding: .13em .16em .19em;
+  background: var(--title-chrome);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   --title-chrome: linear-gradient(167deg, #f6f8fd 10%, #afbacb 40%, #f7f9fe 51%, #9aa8bb 82%);
 }
 
 :root[data-theme="light"] .hero-title-line {
-  --title-chrome: linear-gradient(167deg, #303a4b 12%, #677589 41%, #3b4658 53%, #566478 86%);
+  --title-chrome: linear-gradient(176deg, #131416 14%, #1c1e20 34%, #414346 46%, #242628 54%, #111214 80%);
 }
 
 .hero-title-word {
   display: inline-block;
   white-space: pre;
-  color: var(--text);
-  background: var(--title-chrome);
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 
 .hero-title-particles {
@@ -36,20 +42,23 @@
 }
 
 .landing-particle-title[data-particle-reveal] .hero-title-line {
-  animation: landing-title-settle 2.05s ease-in-out both;
+  animation: landing-title-settle var(--hero-title-duration, 980ms) linear var(--hero-title-delay, 0ms) both;
 }
 
 @keyframes landing-title-settle {
-  0%, 25% { opacity: 0; filter: blur(7px); }
-  70% { opacity: .55; filter: blur(2px); }
-  100% { opacity: 1; filter: blur(0); }
-}
-
-@media (max-width: 700px) {
-  .hero h1.landing-particle-title { font-size: clamp(34px, 9.8vw, 56px); }
+  0%, 40% { opacity: 0; }
+  72% { opacity: .58; }
+  100% { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .landing-particle-title[data-particle-reveal] .hero-title-line { animation: none; }
   .hero-title-particles { display: none; }
+}
+
+@media (forced-colors: active) {
+  .hero-title-line {
+    background: none;
+    -webkit-text-fill-color: CanvasText;
+  }
 }

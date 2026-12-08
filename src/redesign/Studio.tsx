@@ -1,7 +1,5 @@
-import { WorkspaceBackdrop } from "./WorkspaceBackdrop";
-import { AdminOverview } from "./AdminOverview";
 import { PrototypeApi, errorText, money, statuses } from "./prototypeApi";
-import React, { useEffect, useRef, useState } from "react";
+import React, { lazy, Suspense, useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import {
   ArrowUpRight,
@@ -47,7 +45,8 @@ import {ChromeButton, ChromeTheme} from "./Chrome";
 import { HeroTitle } from "./HeroTitle";
 import {Avatar, AVATAR_PRESETS, croppedAvatar} from './Avatar';
 import { AiOrb } from "./AiOrb";
-import { HeroParticles } from "./HeroParticles";
+import { HeroOrb } from "./HeroOrb";
+import "./hero-intro.css";
 import {RecoveryNotice} from './RecoveryNotice';
 import {MaterialSwitch} from './MaterialSwitch';
 import { PricingCarousel } from "./LandingCarousels";
@@ -59,6 +58,9 @@ import {
   ProcessSteps,
   UniversityBands,
 } from "./LandingMotion";
+
+const WorkspaceBackdrop = lazy(() => import("./WorkspaceBackdrop").then(({ WorkspaceBackdrop }) => ({ default: WorkspaceBackdrop })));
+const AdminOverview = lazy(() => import("./AdminOverview").then(({ AdminOverview }) => ({ default: AdminOverview })));
 
 type Theme = "dark" | "light";
 function ThemeToggle({ theme, toggle }: { theme: Theme; toggle: () => void }) {
@@ -404,12 +406,14 @@ function Home({
   preview,
   theme,
   toggleTheme,
+  animateHero,
 }: {
   start: (type?: WorkType, title?: string) => void;
   library: () => void;
   preview: () => void;
   theme: Theme;
   toggleTheme: () => void;
+  animateHero: boolean;
 }) {
   const [topic, setTopic] = useState("");
   const [type, setType] = useState<WorkType>("coursework");
@@ -436,50 +440,50 @@ function Home({
         </div>
       </header>
       <main>
-        <section className="hero wrap">
+        <section className={`hero hero-intro wrap${animateHero ? " hero-intro-animate" : ""}`}>
+          <HeroOrb />
           <div className="hero-copy">
-            <HeroTitle theme={theme} />
-            <form
-              className="hero-start"
-              onSubmit={(e) => {
-                e.preventDefault();
-                start(type, topic);
-              }}
-            >
-              <div className="type-switch" role="group" aria-label="Тип работы">
-                {TYPES.map((item) => (
-                  <ChromeButton
-                    type="button"
-                    key={item.id}
-                    aria-pressed={type === item.id}
-                    className={type === item.id ? "selected" : ""}
-                    onClick={() => setType(item.id)}
-                  >
-                    {item.label}
-                  </ChromeButton>
-                ))}
+            <HeroTitle animate={animateHero} />
+            <div className="hero-intro-controls">
+              <form
+                className="hero-start"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  start(type, topic);
+                }}
+              >
+                <div className="type-switch" role="group" aria-label="Тип работы">
+                  {TYPES.map((item) => (
+                    <button
+                      type="button"
+                      key={item.id}
+                      aria-pressed={type === item.id}
+                      className={type === item.id ? "selected" : ""}
+                      onClick={() => setType(item.id)}
+                    >
+                      <span>{item.label}</span>
+                    </button>
+                  ))}
+                </div>
+                <div className="topic-entry">
+                  <input
+                    aria-label="Тема работы"
+                    placeholder="О чём ваша работа?"
+                    value={topic}
+                    onChange={(e) => setTopic(e.target.value)}
+                  />
+                  <button className="button button-accent" type="submit">
+                    Начать <ArrowUpRight size={19} />
+                  </button>
+                </div>
+              </form>
+              <div className="hero-note">
+                <span>От 199 ₽ за работу</span>
+                <span className="dot-separator" />
+                <span>Без подписки</span>
               </div>
-              <div className="hero-input-effect"><FeaturedCard theme={theme}>
-              <div className="topic-entry">
-                <input
-                  aria-label="Тема работы"
-                  placeholder="О чём ваша работа?"
-                  value={topic}
-                  onChange={(e) => setTopic(e.target.value)}
-                />
-                <ChromeButton className="button button-accent" type="submit">
-                  Начать <ArrowUpRight size={19} />
-                </ChromeButton>
-              </div>
-              </FeaturedCard></div>
-            </form>
-            <div className="hero-note">
-              <span>От 199 ₽ за работу</span>
-              <span className="dot-separator" />
-              <span>Без подписки</span>
             </div>
           </div>
-          <HeroParticles theme={theme} />
         </section>
         <section id="how" className="process-section">
           <div className="wrap process-grid">
@@ -727,6 +731,7 @@ export default function Studio() {
     }
   };
   const [page, setPage] = useState<Page>("home");
+  const leftLanding = useRef(false);
   const currentPage = useRef(page);
   currentPage.current = page;
   const [sidebarOpen, setSidebarOpen] = useState(() => matchMedia("(min-width: 901px)").matches);
@@ -838,6 +843,7 @@ export default function Studio() {
   }, [page, step]);
   useEffect(() => {
     if (page === "home") setSidebarOpen(matchMedia("(min-width: 901px)").matches);
+    else leftLanding.current = true;
   }, [page]);
   useEffect(() => {
     if (!sidebarOpen) return;
@@ -1162,6 +1168,7 @@ export default function Studio() {
         <Home
           theme={theme}
           toggleTheme={toggleTheme}
+          animateHero={!leftLanding.current}
           start={start}
           library={() => navigate(api.csrf ? "library" : "create")}
           preview={() => {
@@ -1173,7 +1180,7 @@ export default function Studio() {
         <div
           className={`workspace ${sidebarOpen ? "workspace-panel-open" : ""}`}
         >
-          <WorkspaceBackdrop />
+          <Suspense fallback={null}><WorkspaceBackdrop /></Suspense>
           {sidebarOpen && (
             <aside
               className="sidebar"
@@ -1324,7 +1331,7 @@ export default function Studio() {
                 <p>{page==='referrals' ? 'Ваша ссылка, приглашения и бонусы появятся после входа.' : 'Работы и личные данные доступны только в вашем аккаунте. Создайте его, чтобы сохранять планы и возвращаться к ним.'}</p>
                 <div className="gate-actions"><ChromeButton disabled={!authChecked} className="button button-accent" onClick={()=>{switchAuth('login');setModal('login');}}>Войти</ChromeButton><ChromeButton disabled={!authChecked} className="button button-outline" onClick={()=>{switchAuth('register');setModal('login');}}>Создать аккаунт</ChromeButton></div>
               </section>}
-              {page === "admin" && isAdmin && <AdminOverview api={api}/> }
+              {page === "admin" && isAdmin && <Suspense fallback={null}><AdminOverview api={api} /></Suspense> }
               {page === "create" && (
                 <>
                   <div className="page-heading">

@@ -1,5 +1,6 @@
 import { LiquidMetal, liquidMetalPresets } from "@paper-design/shaders-react";
 import { useEffect, useState } from "react";
+import "./workspace-glass.css";
 
 function PlatinumShader() {
   const [speed, setSpeed] = useState<number | null>(null);
