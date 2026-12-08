@@ -52,10 +52,6 @@
 .featured-card-frame .price-card {
   height: 100%;
 }
-:root:not([data-theme="light"]) .work-type-picker button.selected {
-  background: var(--surface);
-  border-color: #b17b5e;
-}
 :root:not([data-theme="light"]) .side-link.active {
   background: transparent;
 }

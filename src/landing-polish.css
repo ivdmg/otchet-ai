@@ -432,9 +432,6 @@ html { scrollbar-gutter: stable; }
  .sidebar-account .sidebar-guest, .sidebar-account.is-signed-in .sidebar-user { padding-right: 0; }
 }
 .sidebar > .new-work { width: 100%; margin-bottom: 30px; }
-.generator-input-effect, .generator-input-effect .featured-card-frame, .generator-input-effect .beam-surface { width: 100%; height: auto; min-width: 0; }
-.generator-input-effect textarea, .generator-input-effect input { position: relative; z-index: 1; display: block; width: 100%; background: var(--field-bg); border-radius: 7px; }
-.generator-input-effect:focus-within textarea, .generator-input-effect:focus-within input { border-color: var(--accent); }
 .chapter-heading { gap: 8px; }
 .chapter-heading > input { flex: 1; min-width: 0; }
 .chapter-toggle { flex: 0 0 34px; width: 34px; height: 34px; }
@@ -451,10 +448,6 @@ html { scrollbar-gutter: stable; }
  .chapter-heading .chapter-actions { margin-left: auto; }
  .chapter-toggle { order: 0; }
 }
-/* Put the library's inner-light layers above the field fill, as on the hero. */
-.generator-input-effect textarea, .generator-input-effect input { z-index: 0; background: var(--surface); }
-.generator-input-effect [data-beam] { isolation: isolate; }
-.generator-input-effect textarea:focus, .generator-input-effect input:focus { background: var(--surface); }
 /* Distinct surfaces without bringing back a permanent card border. */
 :root:not([data-theme="light"]) .pricing-grid .price-featured { background: #1a1e25; box-shadow: 0 16px 42px #00000024; }
 :root[data-theme="light"] .pricing-grid .price-card { background: #ffffffc9; }

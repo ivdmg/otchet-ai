@@ -1,3 +1,4 @@
+import { WorkspaceBackdrop } from "./WorkspaceBackdrop";
 import { AdminOverview } from "./AdminOverview";
 import { PrototypeApi, errorText, money, statuses } from "./prototypeApi";
 import React, { useEffect, useRef, useState } from "react";
@@ -42,7 +43,8 @@ import {
   LogOut,
 } from "lucide-react";
 import {useUserStore} from "../store/useUserStore";
-import {ChromeButton, ChromeTitle, ChromeTheme} from "./Chrome";
+import {ChromeButton, ChromeTheme} from "./Chrome";
+import { HeroTitle } from "./HeroTitle";
 import {Avatar, AVATAR_PRESETS, croppedAvatar} from './Avatar';
 import { AiOrb } from "./AiOrb";
 import { HeroParticles } from "./HeroParticles";
@@ -436,14 +438,7 @@ function Home({
       <main>
         <section className="hero wrap">
           <div className="hero-copy">
-            <h1>
-              <ChromeTitle />
-              <br />
-              <em>
-                Без лишней
-                <br className="desktop-break" /> работы.
-              </em>
-            </h1>
+            <HeroTitle theme={theme} />
             <form
               className="hero-start"
               onSubmit={(e) => {
@@ -1178,6 +1173,7 @@ export default function Studio() {
         <div
           className={`workspace ${sidebarOpen ? "workspace-panel-open" : ""}`}
         >
+          <WorkspaceBackdrop />
           {sidebarOpen && (
             <aside
               className="sidebar"
@@ -1427,7 +1423,6 @@ export default function Studio() {
                               >
                                 <item.icon size={21} />
                                 <span>{item.label}</span>
-                                {form.type === item.id && <Check size={14} />}
                               </ChromeButton>
                             ))}
                           </div>
@@ -1436,7 +1431,6 @@ export default function Studio() {
                           <label htmlFor="work-topic">
                             Тема работы <span>*</span>
                           </label>
-                          <div className="generator-input-effect"><FeaturedCard theme={theme}>
                           <textarea
                             id="work-topic"
                             ref={topicRef}
@@ -1450,7 +1444,6 @@ export default function Studio() {
                             aria-invalid={Boolean(error)}
                             aria-describedby={error ? "topic-error" : undefined}
                           />
-                          </FeaturedCard></div>
                           <div className="field-help">
                             <span>
                               Чем точнее тема, тем полезнее результат.
@@ -1471,7 +1464,6 @@ export default function Studio() {
                           <label htmlFor="work-subject">
                             Предмет <small>необязательно</small>
                           </label>
-                          <div className="generator-input-effect"><FeaturedCard theme={theme}>
                           <input
                             id="work-subject"
                             maxLength={200}
@@ -1480,16 +1472,17 @@ export default function Studio() {
                             onChange={(e) =>
                               updateForm({ subject: e.target.value })
                             }
-                          />                          </FeaturedCard></div>
+                          />
                         </div>
                         <div className="form-two-col">
                           <div className="field-group">
                             <label htmlFor="work-pages">
-                              Объём <small>страниц</small>
+                              Объём страниц
                             </label>
                             <div className="number-input">
                               <ChromeButton
                                 type="button"
+                                metal="rect"
                                 aria-label="Уменьшить объём"
                                 disabled={form.pages <= minPages}
                                 onClick={() =>
@@ -1517,6 +1510,7 @@ export default function Studio() {
                               />
                               <ChromeButton
                                 type="button"
+                                metal="rect"
                                 aria-label="Увеличить объём"
                                 disabled={form.pages >= (catalog?.types?.[form.type]?.max_pages || 10)}
                                 onClick={() =>
@@ -1534,6 +1528,7 @@ export default function Studio() {
                             <div className="segmented">
                               {[2, 3].map((count) => (
                                 <ChromeButton
+                                  metal="rect"
                                   key={count}
                                   type="button"
                                   className={
@@ -1559,7 +1554,6 @@ export default function Studio() {
                           </summary>
                           <div className="field-group">
                             <label htmlFor="work-notes">Ваши пожелания</label>
-                            <div className="generator-input-effect"><FeaturedCard theme={theme}>
                             <textarea
                               id="work-notes"
                               maxLength={4000}
@@ -1569,7 +1563,7 @@ export default function Studio() {
                                 updateForm({ notes: e.target.value })
                               }
                               placeholder="Что важно учесть в работе?"
-                            />                            </FeaturedCard></div>
+                            />
                           </div>
                         </details>
                         <div className="form-action">
@@ -1836,9 +1830,7 @@ export default function Studio() {
                 <>
                   <div className="page-heading">
                     <div>
-                      <div className="eyebrow">ЛИЧНАЯ БИБЛИОТЕКА</div>
-                      <h1>Ваши работы.</h1>
-                      <p>Черновики и журнал завершённых работ.</p>
+                      <h1>Ваши работы</h1>
                     </div>
                     <ChromeButton
                       className="button button-accent"
@@ -1855,12 +1847,11 @@ export default function Studio() {
                       </strong>
                     </div>
                     <div>
-                      <span>Завершены</span>
+                      <span>Всего сгенерировано страниц</span>
                       <strong>
                         {works
-                          .filter((w) => w.status === "ready")
-                          .length.toString()
-                          .padStart(2, "0")}
+                          .reduce((total, work) => total + (work.status === "ready" ? work.actualPages ?? 0 : 0), 0)
+                          .toLocaleString("ru-RU")}
                       </strong>
                     </div>
                     <div>
@@ -1869,12 +1860,6 @@ export default function Studio() {
                         {user.credits}
                         <small>кредитов</small>
                       </strong>
-                      <ChromeButton
-                        className="text-button"
-                        onClick={() => setModal(api.csrf ? "topup" : "login")}
-                      >
-                        Пополнить <ArrowUpRight size={15} />
-                      </ChromeButton>
                     </div>
                   </div>
                   <div className="library-tools">
@@ -1887,6 +1872,8 @@ export default function Studio() {
                         <ChromeButton
                           className={filter === id ? "active" : ""}
                           key={id}
+                          metal="rect"
+                          aria-pressed={filter === id}
                           onClick={() => setFilter(id)}
                         >
                           {label}
@@ -1991,22 +1978,13 @@ export default function Studio() {
                       </div>
                     )}
                   </div>
-                  <div className="library-bottom-note">
-                    <FileText size={17} />
-                    <span>Первый шаг к новой работе — всего одна тема.</span>
-                    <ChromeButton className="text-button" onClick={() => start()}>
-                      Начать <ArrowRight size={16} />
-                    </ChromeButton>
-                  </div>
                 </>
               )}
               {page === "profile" && signedIn && (
                 <>
                   <div className="page-heading">
                     <div>
-                      <div className="eyebrow">ЛИЧНЫЙ КАБИНЕТ</div>
-                      <h1>Знакомство в деталях.</h1>
-                      <p>Заполните один раз. Используйте в каждой работе.</p>
+                      <h1>Мой профиль</h1>
                     </div>
                   </div>
                   <div className="profile-layout">
@@ -2167,7 +2145,7 @@ export default function Studio() {
                       {accountTab === "personal" && <div className="account-settings">
                         <div className="field-group"><label htmlFor="account-email">Текущая почта</label><input id="account-email" type="email" value={user.email} readOnly autoComplete="email"/></div>
                         <details className="account-detail"><summary>Изменить почту <ChevronDown size={17}/></summary><div className="field-group"><label htmlFor="new-account-email">Новая почта</label><input id="new-account-email" type="email" autoComplete="off" value={pendingEmail} onChange={e=>setPendingEmail(e.target.value)} placeholder="name@example.ru"/></div><p className="quiet-note">На новый адрес потребуется отправить письмо с подтверждением. Сейчас доступен только интерфейс.</p><ChromeButton type="button" className="button button-outline" disabled={!pendingEmail.includes("@")} onClick={()=>setNotice("Демо: отправка подтверждения почты пока не подключена")}>Подтвердить новую почту</ChromeButton></details>
-                        <details className="account-detail"><summary>Изменить пароль <ChevronDown size={17}/></summary><div className="field-group"><label htmlFor="current-password">Текущий пароль</label><input id="current-password" type="password" autoComplete="current-password"/></div><div className="field-group"><label htmlFor="new-password">Новый пароль</label><input id="new-password" type="password" autoComplete="new-password" minLength={8}/></div><div className="field-group"><label htmlFor="confirm-password">Повторите новый пароль</label><FeaturedCard theme={theme}><input id="confirm-password" type="password" autoComplete="new-password"/></FeaturedCard></div><p className="quiet-note">Не менее 8 символов. Изменение пароля подключим позже.</p><ChromeButton type="button" className="button button-outline" onClick={()=>setNotice("Демо: изменение пароля пока не подключено")}>Обновить пароль</ChromeButton><ChromeButton type="button" className="text-button recovery-link" onClick={()=>setModal("reset-password")}>Не помню текущий пароль</ChromeButton></details>
+                        <details className="account-detail"><summary>Изменить пароль <ChevronDown size={17}/></summary><div className="field-group"><label htmlFor="current-password">Текущий пароль</label><input id="current-password" type="password" autoComplete="current-password"/></div><div className="field-group"><label htmlFor="new-password">Новый пароль</label><input id="new-password" type="password" autoComplete="new-password" minLength={8}/></div><div className="field-group"><label htmlFor="confirm-password">Повторите новый пароль</label><input id="confirm-password" type="password" autoComplete="new-password"/></div><p className="quiet-note">Не менее 8 символов. Изменение пароля подключим позже.</p><ChromeButton type="button" className="button button-outline" onClick={()=>setNotice("Демо: изменение пароля пока не подключено")}>Обновить пароль</ChromeButton><ChromeButton type="button" className="text-button recovery-link" onClick={()=>setModal("reset-password")}>Не помню текущий пароль</ChromeButton></details>
                         <ChromeButton type="button" className="text-button recovery-link" onClick={()=>setModal("reset-password")}>Забыли пароль?</ChromeButton>
                       </div>}
                       <ChromeButton disabled={busy} className="button button-ink" type="submit">
@@ -2213,9 +2191,7 @@ export default function Studio() {
                 <>
                   <div className="page-heading">
                     <div>
-                      <div className="eyebrow">ВМЕСТЕ ПРОЩЕ</div>
-                      <h1>Хорошим делятся.</h1>
-                      <p>Приглашайте друзей и получайте кредиты на работы.</p>
+                      <h1 className="referrals-heading">Хорошим делятся.</h1>
                     </div>
                   </div>
                   <div className="referral-hero">
@@ -2385,8 +2361,8 @@ export default function Studio() {
         </ChromeButton>
       </Modal>
       <Modal open={modal === 'topup'} onClose={()=>setModal(null)} title="Ваши кредиты">
-        <p>Доступно {money(account?.available || 0)}. В резерве {money(account?.reserved || 0)}. Долг {money(account?.debt || 0)}.</p>
-        <p>Кредиты начисляются за успешные рублёвые заказы и приглашения. Покупка, вывод и передача недоступны.</p>
+        <p>Доступно {money(account?.available || 0)}.</p>
+        <p>Кредиты начисляются за успешные рублёвые заказы и приглашения.</p>
       </Modal>
       <Modal open={modal === 'cancel-generation'} onClose={()=>{if(!busy)setModal(null);}} title="Отменить подготовку?">
         <p className="modal-description">Подготовка будет остановлена. Параметры и сохранённый план останутся доступны. Для оплаченного заказа оформим возврат или освободим зарезервированные кредиты.</p>
