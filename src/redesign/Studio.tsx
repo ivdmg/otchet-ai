@@ -877,6 +877,10 @@ export default function Studio() {
     if(d.state==='expired') setError('Срок выдачи истёк. Файлы и текст удалены; сохранена только запись о работе.');
   };
   useEffect(() => {
+    if (import.meta.env.VITE_DEMO_MODE === 'true') {
+      setAuthChecked(true);
+      return;
+    }
     const requestedAuth = new URLSearchParams(location.search).get('auth');
     if(requestedAuth==='login' || requestedAuth==='register') {setAuthMode(requestedAuth);setModal('login');}
     api.request<any>('/catalog').then(setCatalog).catch(e=>setError(errorText(e)));

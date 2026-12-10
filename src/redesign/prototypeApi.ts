@@ -75,6 +75,9 @@ export class PrototypeApi {
     body?: unknown,
     signal?: AbortSignal,
   ): Promise<T> {
+    if (import.meta.env.VITE_DEMO_MODE === "true") {
+      throw new ApiError(503, "demo_mode");
+    }
     const response = await fetch(`/api/v1${path}`, {
       method,
       credentials: "include",
@@ -158,6 +161,7 @@ export const statuses: Record<string, string> = {
 export function errorText(e: unknown) {
   if (e instanceof ApiError) {
     const map: Record<string, string> = {
+      demo_mode: "Это демо интерфейса. Генерация, вход и оплата здесь недоступны.",
       groq_key_missing:
         "На backend не настроен GROQ_API_KEY. Настоящий AI-план пока недоступен.",
       openrouter_key_missing: "На сервере не настроен ключ OpenRouter. AI-генерация пока недоступна.",

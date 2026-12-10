@@ -174,8 +174,8 @@ export const HeroOrb = memo(function HeroOrb() {
   return (
     <div ref={orbRef} className="hero-liquid-orb" aria-hidden="true">
       <picture>
-        <source media="(max-width: 560px)" srcSet="/hero-orb-mobile.webp" />
-        <img src="/hero-orb.webp" width="960" height="960" alt="" fetchPriority="high" />
+        <source media="(max-width: 560px)" srcSet={`${import.meta.env.BASE_URL}hero-orb-mobile.webp`} />
+        <img src={`${import.meta.env.BASE_URL}hero-orb.webp`} width="960" height="960" alt="" fetchPriority="high" />
       </picture>
       <canvas ref={canvasRef} />
     </div>
