@@ -6,6 +6,8 @@ precision highp float;
 out vec4 O;
 uniform float time;
 uniform float lightTheme;
+uniform float fieldScale;
+uniform float beamWidth;
 uniform vec2 resolution;
 #define FC gl_FragCoord.xy
 #define R resolution
@@ -16,7 +18,10 @@ float pattern(vec2 uv) {
   float d=.0;
   for (float i=.0; i<3.; i++) {
     uv.x+=sin(T*(1.+i)+uv.y*1.5)*.2;
-    d+=.005/max(abs(uv.x),.001);
+    float distanceToRay = abs(uv.x);
+    // Narrow the actual ray profile and suppress its long halo on phones.
+    float halo = exp(-distanceToRay * (1. - beamWidth) * 8.);
+    d+=.005 * beamWidth * halo / (max(distanceToRay,.001)*fieldScale);
   }
   return d;	
 }
@@ -25,7 +30,7 @@ vec3 scene(vec2 uv) {
   uv=vec2(atan(uv.x,uv.y)*2./6.28318,-log(max(length(uv),.001))+T);
   for (float i=.0; i<3.; i++) {
     int k=int(mod(i,3.));
-    col[k]+=pattern(uv+i*6./MN);
+    col[k]+=pattern(uv+i*6.*beamWidth/MN);
   }
   return col;
 }
@@ -33,10 +38,13 @@ void main() {
   vec2 uv=(FC-.5*R)/MN;
   vec3 col=vec3(0);
   uv.y+=R.x>R.y?.5:.5*(R.y/R.x);
+  uv *= fieldScale;
   col+=scene(uv);
   col = 1. - exp(-max(col, vec3(0.)) * .65);
   vec3 dark = vec3(.012,.014,.018) + col * vec3(.72,.8,.94);
-  vec3 light = vec3(.94,.955,.98) - col * vec3(.24,.22,.15);
+  // The same RGB light field on white: darken its core and retain the
+  // original channel fringes instead of introducing a second rainbow palette.
+  vec3 light = vec3(.96,.97,.985) - pow(col, vec3(.78)) * vec3(.72,.76,.82);
   O=vec4(mix(dark,light,lightTheme),1.);
 }`;
 const VERTEX = `#version 300 es
@@ -82,20 +90,24 @@ export function AetherBackground() {
     const resolution = gl.getUniformLocation(program, "resolution");
     const time = gl.getUniformLocation(program, "time");
     const theme = gl.getUniformLocation(program, "lightTheme");
+    const fieldScale = gl.getUniformLocation(program, "fieldScale");
+    const beamWidth = gl.getUniformLocation(program, "beamWidth");
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     let visible = false, frame = 0, last = 0, elapsed = 2.4;
     const draw = () => {
       gl.useProgram(program);
       gl.uniform2f(resolution, canvas.width, canvas.height);
       gl.uniform1f(time, elapsed);
+      gl.uniform1f(fieldScale, canvas.clientWidth <= 680 ? 1.8 : 1);
+      gl.uniform1f(beamWidth, canvas.clientWidth <= 680 ? .24 : 1);
       gl.uniform1f(theme, document.documentElement.dataset.theme === "light" ? 1 : 0);
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     };
     const tick = (now: number) => {
       frame = 0;
       if (!visible || document.hidden || motion.matches) return;
-      if (!last || now - last >= 1000 / 30) {
-        elapsed += last ? Math.min((now - last) / 1000, .1) * .28 : 0;
+      if (!last || now - last >= 1000 / 60) {
+        elapsed += last ? Math.min((now - last) / 1000, .1) * .085 : 0;
         last = now;
         draw();
       }

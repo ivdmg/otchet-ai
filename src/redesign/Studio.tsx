@@ -493,7 +493,7 @@ function Home({
             </Suspense>
           </div>
         </section>
-        <AetherSection start={() => start()} />
+        <AetherSection />
         <section id="how" className="process-section">
           <div className="wrap process-grid">
             <div>
