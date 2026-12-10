@@ -56,7 +56,6 @@ import { PlatformStats } from "./PlatformStats";
 import { WorkSamples } from "./WorkSamples";
 import {
   FeaturedCard,
-  ProcessSteps,
   UniversityBands,
 } from "./LandingMotion";
 
@@ -494,30 +493,6 @@ function Home({
           </div>
         </section>
         <AetherSection />
-        <section id="how" className="process-section">
-          <div className="wrap process-grid">
-            <div>
-              <div className="eyebrow light">01 — ПРОЦЕСС</div>
-              <h2>
-                Вы задаёте тему.
-                <br />
-                <em>Мы берём рутину.</em>
-              </h2>
-              <p className="section-lead">
-                От первой мысли до последней сноски.
-                <br />
-                Три шага, всё под контролем.
-              </p>
-              <ChromeButton
-                className="text-button light-text"
-                onClick={() => start()}
-              >
-                Создать работу <ArrowUpRight size={20} />
-              </ChromeButton>
-            </div>
-            <ProcessSteps />
-          </div>
-        </section>
         <UniversityBands />
         <section id="format" className="format-section wrap">
           <div className="section-topline">

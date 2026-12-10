@@ -1,0 +1,42 @@
+.home-page .university-section { padding-block: 88px 96px; }
+.home-page .university-heading { margin-bottom: 38px; }
+.home-page .university-heading h2 {
+  font-size: clamp(26px, 3.2vw, 42px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.05em;
+  background: linear-gradient(167deg, #f6f8fd 10%, #afbacb 40%, #f7f9fe 51%, #9aa8bb 82%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+:root[data-theme="light"] .home-page .university-heading h2 {
+  background: none;
+  color: #202735;
+  -webkit-text-fill-color: currentColor;
+}
+.home-page .university-bands { overflow: visible; }
+.home-page .university-track {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  transform: none;
+  scroll-behavior: auto;
+  scrollbar-width: none;
+  cursor: grab;
+  touch-action: pan-x pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  overscroll-behavior-x: contain;
+}
+.home-page .university-track::-webkit-scrollbar { display: none; }
+.home-page .university-track[data-dragging] { cursor: grabbing; }
+.home-page .university-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.home-page .university-group { flex: 0 0 auto; }
+@media (max-width: 680px) {
+  .home-page .university-section { padding-block: 64px 72px; }
+  .home-page .university-heading { margin-bottom: 30px; }
+}
+@media (forced-colors: active) {
+  .home-page .university-heading h2 { background: none; -webkit-text-fill-color: CanvasText; }
+}

@@ -1,4 +1,5 @@
 import { UniversityMark } from "./UniversityMark";
+import "./university-bands.css";
 import React, { lazy, Suspense, useEffect, useRef, useState } from "react";
 import {
   ArrowUpRight,
@@ -151,21 +152,27 @@ export function UniversityBands() {
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     let frame = 0;
     let visible = false;
+    const tracks = Array.from(element.querySelectorAll<HTMLElement>(".university-track")).map(track => ({
+      track, previousAuto: null as number | null, interacting: false,
+    }));
     const update = () => {
       frame = 0;
-      if (motion.matches) {
-        element.style.setProperty("--university-shift", "0px");
-        return;
-      }
+      if (motion.matches) return;
       const bounds = element.getBoundingClientRect();
       const progress = Math.max(
         0,
         Math.min(1, (innerHeight - bounds.top) / (innerHeight + bounds.height)),
       );
-      element.style.setProperty(
-        "--university-shift",
-        `${Math.round(progress * 240)}px`,
-      );
+      tracks.forEach((state, index) => {
+        const auto = index === 0 ? 65 + progress * 240 : 400 - progress * 240;
+        // Add only the page-scroll delta, preserving any manual displacement.
+        if (!state.interacting) {
+          state.track.scrollLeft = state.previousAuto === null
+            ? auto
+            : state.track.scrollLeft + auto - state.previousAuto;
+        }
+        state.previousAuto = auto;
+      });
     };
     const onScroll = () => {
       if (visible && !frame && !motion.matches)
@@ -176,12 +183,42 @@ export function UniversityBands() {
       if (visible) update();
     });
     observer.observe(element);
+    const cleanups = tracks.map(state => {
+      const { track } = state;
+      let drag: { id: number; x: number; scroll: number } | null = null;
+      const down = (event: PointerEvent) => {
+        state.interacting = true;
+        if (event.pointerType !== "mouse" || event.button !== 0) return;
+        drag = { id: event.pointerId, x: event.clientX, scroll: track.scrollLeft };
+        track.setPointerCapture(event.pointerId);
+        track.dataset.dragging = "true";
+        event.preventDefault();
+        track.focus({ preventScroll: true });
+      };
+      const move = (event: PointerEvent) => {
+        if (drag?.id === event.pointerId) track.scrollLeft = drag.scroll - (event.clientX - drag.x);
+      };
+      const up = () => { drag = null; state.interacting = false; delete track.dataset.dragging; };
+      track.addEventListener("pointerdown", down);
+      track.addEventListener("pointermove", move);
+      track.addEventListener("pointerup", up);
+      track.addEventListener("pointercancel", up);
+      track.addEventListener("lostpointercapture", up);
+      return () => {
+        track.removeEventListener("pointerdown", down);
+        track.removeEventListener("pointermove", move);
+        track.removeEventListener("pointerup", up);
+        track.removeEventListener("pointercancel", up);
+        track.removeEventListener("lostpointercapture", up);
+      };
+    });
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
     motion.addEventListener("change", update);
     update();
     return () => {
       observer.disconnect();
+      cleanups.forEach(cleanup => cleanup());
       cancelAnimationFrame(frame);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
@@ -199,6 +236,9 @@ export function UniversityBands() {
         {universityRows.map((row, index) => (
           <div
             className={`university-track university-track-${index}`}
+            role="region"
+            aria-label={`Университеты, ряд ${index + 1}. Можно прокручивать`}
+            tabIndex={0}
             key={index}
           >
             {[0, 1].map((copy) => (

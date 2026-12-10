@@ -10,7 +10,7 @@ const features = [
 
 export function AetherSection() {
   return (
-    <section className="aether-section" aria-labelledby="aether-heading">
+    <section id="how" className="aether-section" aria-labelledby="aether-heading">
       <Suspense fallback={null}><AetherBackground /></Suspense>
       <div className="aether-shade" aria-hidden="true" />
       <div className="aether-content">
