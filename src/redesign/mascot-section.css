@@ -56,3 +56,6 @@
 .chrome-robot-canvas { display: block; width: min(390px, 100%); aspect-ratio: 1; }
 .chrome-robot-fallback { width: 210px; height: 190px; margin: 70px 0; display: grid; place-items: center; border: 12px solid #9fa8ba; border-radius: 45px; background: #161e2b; box-shadow: inset 0 2px 8px #0008, 0 10px 24px #0002; }
 .chrome-robot-fallback span { color: #b7fff1; font-size: 46px; text-shadow: 0 0 14px #72ebd9; }
+
+.chrome-robot-canvas { cursor: pointer; border-radius: 24px; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+.chrome-robot-canvas:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }

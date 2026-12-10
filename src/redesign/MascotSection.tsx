@@ -17,7 +17,6 @@ export function MascotSection() {
           <Suspense fallback={<div className="mascot-section-placeholder" aria-label="Маскот загружается" />}>
             <ChromeRobot />
           </Suspense>
-          <span className="mascot-section-hint">Подвигайте курсором</span>
         </div>
       </div>
     </section>

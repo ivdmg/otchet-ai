@@ -45,8 +45,7 @@ import {ChromeButton, ChromeTheme} from "./Chrome";
 import { HeroTitle } from "./HeroTitle";
 import {Avatar, AVATAR_PRESETS, croppedAvatar} from './Avatar';
 import { AiOrb } from "./AiOrb";
-import { HeroOrb } from "./HeroOrb";
-import { MascotSection } from "./MascotSection";
+import "./chrome-robot.css";
 import "./hero-intro.css";
 import {RecoveryNotice} from './RecoveryNotice';
 import {MaterialSwitch} from './MaterialSwitch';
@@ -59,6 +58,8 @@ import {
   ProcessSteps,
   UniversityBands,
 } from "./LandingMotion";
+
+const ChromeRobot = lazy(() => import("../components/ui/ChromeRobot"));
 
 const WorkspaceBackdrop = lazy(() => import("./WorkspaceBackdrop").then(({ WorkspaceBackdrop }) => ({ default: WorkspaceBackdrop })));
 const AdminOverview = lazy(() => import("./AdminOverview").then(({ AdminOverview }) => ({ default: AdminOverview })));
@@ -442,7 +443,6 @@ function Home({
       </header>
       <main>
         <section className={`hero hero-intro wrap${animateHero ? " hero-intro-animate" : ""}`}>
-          <HeroOrb />
           <div className="hero-copy">
             <HeroTitle animate={animateHero} />
             <div className="hero-intro-controls">
@@ -485,8 +485,13 @@ function Home({
               </div>
             </div>
           </div>
+          <div className="hero-robot">
+            <div className="hero-robot-halo" aria-hidden="true" />
+            <Suspense fallback={<div className="hero-robot-placeholder" />}>
+              <ChromeRobot />
+            </Suspense>
+          </div>
         </section>
-        <MascotSection />
         <section id="how" className="process-section">
           <div className="wrap process-grid">
             <div>

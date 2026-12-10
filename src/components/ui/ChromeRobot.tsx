@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 
-/** A code-built chrome companion. Only its neck and eyes track the pointer. */
+/** A code-built chrome companion. Only its head and eyes move; the torso stays still. */
 export default function ChromeRobot() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [failed, setFailed] = useState(false);
@@ -20,7 +20,7 @@ export default function ChromeRobot() {
     renderer.toneMappingExposure = 1.25;
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(29, 1, 0.1, 30);
-    camera.position.set(0, 1.25, 7.5);
+    camera.position.set(0, 1.25, 6.3);
     camera.lookAt(0, 1.18, 0);
     const pmrem = new THREE.PMREMGenerator(renderer);
     const room = new RoomEnvironment();
@@ -151,11 +151,18 @@ export default function ChromeRobot() {
     scene.add(shadow);
 
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    const touchScreen = matchMedia("(hover: none), (pointer: coarse)");
+    let nextGlanceAt = 0;
     let visible = true;
     let frame = 0;
     let last = 0;
     let targetX = 0, targetY = 0;
     let nodAt = -10000;
+    let nodStopAt = -10000;
+    let nodOffset = 0;
+    let nodVelocity = 0;
+    let previousNodOffset = 0;
+    let blinkAt = -10000;
     let activeControl: Element | null = null;
     const controls = ".hero-start .topic-entry input, .hero-start .topic-entry button";
     const syncTheme = () => {
@@ -180,39 +187,78 @@ export default function ChromeRobot() {
       const dt = last ? Math.min((now - last) / 1000, 0.05) : 1 / 60;
       last = now;
       const reduced = motion.matches;
-      const ease = 1 - Math.exp(-dt * 7);
+      const mobile = touchScreen.matches;
+      if (mobile && !reduced && now >= nextGlanceAt) {
+        targetX = (Math.random() * 2 - 1) * 0.85;
+        targetY = (Math.random() * 2 - 1) * 0.65;
+        nextGlanceAt = now + 2200 + Math.random() * 2600;
+      }
+      const ease = 1 - Math.exp(-dt * (mobile ? 1.8 : 7));
       const elapsed = (now - nodAt) / 1000;
-      // Two enthusiastic nods, with a soft arrival and finish.
-      const nod = !reduced && elapsed >= 0 && elapsed < 1.35
-        ? Math.sin(elapsed / 1.35 * Math.PI * 4) * Math.sin(elapsed / 1.35 * Math.PI) * 0.32
+      // Smooth envelopes bring both the angle and its speed to rest.
+      const nodding = elapsed >= 0 && elapsed < 1.6;
+      const fadeIn = THREE.MathUtils.smootherstep(elapsed, 0, 0.18);
+      const fadeOut = 1 - THREE.MathUtils.smootherstep(elapsed, 0.85, 1.6);
+      const release = 1 - THREE.MathUtils.smootherstep((now - nodStopAt) / 1000, 0, 0.4);
+      const nod = !reduced && !mobile && nodding
+        ? Math.sin(elapsed * Math.PI * 5.2) * fadeIn * fadeOut * release * 0.4
         : 0;
+      // A critically damped spring preserves momentum even when hover ends
+      // or focus enters the input, instead of abruptly resetting the angle.
+      const omega = 24;
+      const displacement = nodOffset - nod;
+      const springStep = (nodVelocity + omega * displacement) * dt;
+      const decay = Math.exp(-omega * dt);
+      nodOffset = nod + (displacement + springStep) * decay;
+      nodVelocity = (nodVelocity - omega * springStep) * decay;
+      if (reduced || mobile) { nodOffset = 0; nodVelocity = 0; }
       head.rotation.y += ((reduced ? 0 : targetX * 0.24) - head.rotation.y) * ease;
-      const pitchEase = 1 - Math.exp(-dt * (elapsed < 1.6 ? 20 : 7));
-      head.rotation.x += ((reduced ? 0 : -targetY * 0.13 + nod) - head.rotation.x) * pitchEase;
+      const pitchEase = 1 - Math.exp(-dt * (mobile ? 1.8 : 7));
+      // Smooth the tracking separately so the nod can retain its own velocity.
+      const trackedPitch = head.rotation.x - previousNodOffset;
+      head.rotation.x = trackedPitch + ((reduced ? 0 : -targetY * 0.13) - trackedPitch) * pitchEase + nodOffset;
+      previousNodOffset = nodOffset;
       eyes.position.x += ((reduced ? 0 : targetX * 0.035) - eyes.position.x) * ease;
-      const blinkPhase = (now / 1000) % 5.3;
-      const blink = !reduced && blinkPhase < 0.16 ? 1 - Math.sin(blinkPhase / 0.16 * Math.PI) * 0.91 : 1;
+      const automaticPhase = (now / 1000) % 3;
+      const clickPhase = (now - blinkAt) / 1000;
+      const blinkPhase = clickPhase >= 0 && clickPhase < 0.2
+        ? clickPhase
+        : !reduced ? automaticPhase : 1;
+      const blink = blinkPhase < 0.2 ? 1 - Math.sin(blinkPhase / 0.2 * Math.PI) * 0.95 : 1;
       pupils.forEach(eye => { eye.scale.y = blink; });
       draw();
-      if (!reduced) frame = requestAnimationFrame(tick);
+      if (!reduced || clickPhase < 0.22) frame = requestAnimationFrame(tick);
     }
     function wake() {
       if (!frame && visible && !document.hidden) { last = 0; frame = requestAnimationFrame(tick); }
     }
     const pointer = (event: PointerEvent) => {
-      if (event.pointerType === "touch") return;
+      if (event.pointerType === "touch" || touchScreen.matches) return;
       const rect = canvas.getBoundingClientRect();
       targetX = THREE.MathUtils.clamp((event.clientX - rect.left - rect.width / 2) / Math.max(rect.width, 1), -1, 1);
       targetY = THREE.MathUtils.clamp((rect.top + rect.height / 2 - event.clientY) / Math.max(rect.height, 1), -1, 1);
       const control = event.target instanceof Element ? event.target.closest(controls) : null;
-      if (control && control !== activeControl) nodAt = performance.now();
+      if (control && control !== activeControl && !document.activeElement?.matches(".hero-start .topic-entry input")) {
+        nodAt = performance.now();
+        nodStopAt = Infinity;
+      }
+      if (!control && activeControl) nodStopAt = performance.now();
       activeControl = control;
       wake();
     };
-    const focus = (event: FocusEvent) => {
-      if (event.target instanceof Element && event.target.matches(controls)) { nodAt = performance.now(); wake(); }
+    const stopNod = (event: Event) => {
+      if (event.target instanceof Element && event.target.closest(controls)) {
+        nodStopAt = Math.min(nodStopAt, performance.now());
+        wake();
+      }
     };
-    const leave = () => { targetX = targetY = 0; activeControl = null; };
+    const blinkOnClick = () => { blinkAt = performance.now(); wake(); };
+    const blinkOnKey = (event: KeyboardEvent) => {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); blinkOnClick(); }
+    };
+    canvas.addEventListener("click", blinkOnClick);
+    canvas.addEventListener("keydown", blinkOnKey);
+    const leave = () => { targetX = targetY = 0; activeControl = null; nodStopAt = performance.now(); };
     const visibility = () => { if (document.hidden) { cancelAnimationFrame(frame); frame = 0; } else wake(); };
     const observer = new IntersectionObserver(entries => {
       visible = entries[0].isIntersecting;
@@ -225,18 +271,24 @@ export default function ChromeRobot() {
     themes.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     window.addEventListener("pointermove", pointer, { passive: true });
     document.documentElement.addEventListener("pointerleave", leave);
-    document.addEventListener("focusin", focus);
+    document.addEventListener("focusin", stopNod);
+    document.addEventListener("pointerdown", stopNod, { passive: true });
     document.addEventListener("visibilitychange", visibility);
     motion.addEventListener("change", wake);
+    touchScreen.addEventListener("change", wake);
     resize(); syncTheme(); wake();
     return () => {
       cancelAnimationFrame(frame);
       observer.disconnect(); sizes.disconnect(); themes.disconnect();
+      canvas.removeEventListener("click", blinkOnClick);
+      canvas.removeEventListener("keydown", blinkOnKey);
       window.removeEventListener("pointermove", pointer);
       document.documentElement.removeEventListener("pointerleave", leave);
-      document.removeEventListener("focusin", focus);
+      document.removeEventListener("focusin", stopNod);
+      document.removeEventListener("pointerdown", stopNod);
       document.removeEventListener("visibilitychange", visibility);
       motion.removeEventListener("change", wake);
+      touchScreen.removeEventListener("change", wake);
       geometries.forEach(geometry => geometry.dispose());
       materials.forEach(material => material.dispose());
       shadowGeometry.dispose(); shadowMaterial.dispose(); shadowTexture.dispose();
@@ -246,5 +298,5 @@ export default function ChromeRobot() {
 
   return failed ? (
     <div className="chrome-robot-fallback" role="img" aria-label="Робот-помощник"><span>▮ ▮</span></div>
-  ) : <canvas ref={canvasRef} className="chrome-robot-canvas" role="img" aria-label="Хромированный робот-помощник со светящимися глазами" />;
+  ) : <canvas ref={canvasRef} className="chrome-robot-canvas" role="button" tabIndex={0} aria-label="Робот-помощник — нажмите, чтобы он моргнул" />;
 }
