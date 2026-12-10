@@ -35,7 +35,28 @@
   color: var(--ink-700);
   transition: background-color 150ms ease, color 150ms ease;
 }
-.hero-intro .type-switch button.selected { background: var(--ink-950); color: var(--paper-100); border-color: transparent; }
+/* Switch the label and metal surface together: gradients cannot interpolate
+   with a solid background, so a color transition would flash on theme change. */
+.hero-intro .type-switch button.selected {
+  background: var(--ink-950);
+  color: var(--paper-100);
+  border-color: transparent;
+  font-weight: 600;
+  transition: none;
+}
+:root:not([data-theme="light"]) .hero-intro .type-switch button.selected {
+  color: #141a25;
+  border-color: #e4e9f4b3;
+  background:
+    linear-gradient(115deg, transparent 12%, #c1e9ed38 26%, #d2bff132 30%, transparent 36%, transparent 71%, #e8cda830 79%, transparent 86%),
+    linear-gradient(174deg, #f8faff 0%, #dce1ec 17%, #a5aebf 39%, #8d97aa 47%, #d8deea 52%, #f5f7fc 63%, #b8c2d3 82%, #838da0 100%);
+  box-shadow:
+    inset 0 1px 1px #ffffff,
+    inset 1px 0 2px #ffffffa6,
+    inset 0 -2px 3px #34415b66,
+    0 2px 5px #00000052;
+  text-shadow: 0 1px 0 #ffffff73;
+}
 .hero-intro .type-switch button:not(.selected):hover { background: var(--paper-200); }
 .hero-intro .type-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .hero-intro .topic-entry {

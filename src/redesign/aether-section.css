@@ -1,0 +1,84 @@
+.aether-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 100svh;
+  display: grid;
+  align-items: center;
+  padding-block: clamp(80px, 12vh, 132px);
+  background: #080c15;
+  border-block: 1px solid var(--line);
+  color: #eef2fa;
+}
+.aether-background, .aether-shade { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; }
+.aether-background { z-index: -3; }
+.aether-glass-grid {
+  --glass-tile: clamp(160px, 20vw, 300px);
+  position: absolute;
+  z-index: -2;
+  top: calc(var(--glass-tile) * -.4);
+  left: calc(var(--glass-tile) * -.45);
+  width: calc(100% + var(--glass-tile) * 2);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, var(--glass-tile));
+  grid-auto-rows: var(--glass-tile);
+  gap: 1px;
+  pointer-events: none;
+}
+.aether-glass-tile {
+  border-radius: 12px;
+  border: 1px solid #ffffff27;
+  background: linear-gradient(145deg, #ffffff04, #0000000a);
+  -webkit-backdrop-filter: blur(.7px);
+  backdrop-filter: blur(.7px);
+  box-shadow: inset 1px 1px 2px #ffffff57, inset -1px -1px 2px #ffffff17, inset 0 0 22px #ffffff08, 0 0 2px #000000cc;
+}
+.aether-glass-tile:nth-child(3n) { box-shadow: inset 1px 1px 4px #ffffff73, inset -1px -1px 3px #ffffff24, inset 0 0 24px #ffffff0a, 0 0 2px #000000cc; }
+.aether-shade { background: linear-gradient(180deg, #05070a0a, #05070a24 45%, #05070a0a); }
+
+.aether-content { display: flex; flex-direction: column; align-items: center; gap: 42px; }
+.aether-heading { text-shadow: 0 2px 20px #00000066; text-align: center; max-width: 720px; }
+.aether-heading .eyebrow { color: #bac9e3; }
+.aether-heading h2 { font-size: clamp(38px, 5.2vw, 70px); letter-spacing: -.055em; font-weight: 500; line-height: 1.08; margin: 22px 0; }
+.aether-heading h2 span { color: #bac8e3; }
+.aether-heading > p { max-width: 510px; margin: 0 auto; line-height: 1.7; font-size: 15px; color: #c4cede; }
+.aether-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; width: 100%; }
+.aether-card {
+  padding: clamp(22px, 2.6vw, 36px);
+  text-shadow: 0 2px 15px #000000b3;
+}
+.aether-card-top { display: flex; align-items: center; justify-content: space-between; color: #c2d3f0; margin-bottom: 32px; }
+.aether-card-top span { font-size: 11px; letter-spacing: .12em; opacity: .7; }
+.aether-card h3 { font-size: clamp(18px, 1.9vw, 24px); font-weight: 500; letter-spacing: -.03em; margin: 0 0 12px; }
+.aether-card p { color: #c4cede; font-size: 14px; line-height: 1.75; margin: 0; }
+.aether-cta { display: inline-flex; align-items: center; gap: 16px; padding: 15px 23px; border-radius: 14px; border: 1px solid #ffffff45; background: linear-gradient(180deg, #ffffff20, #ffffff08); color: inherit; font-size: 14px; font-weight: 500; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: background-color .18s ease; }
+.aether-cta:hover { background-color: #ffffff18; }
+.aether-cta:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+:root[data-theme="light"] .aether-section { background: #edf2fb; color: #182237; }
+:root[data-theme="light"] .aether-shade { background: #f7f8fb10; }
+:root[data-theme="light"] .aether-glass-tile {
+  border-color: #66799626;
+  background: linear-gradient(145deg, #ffffff18, #b0bed10a);
+  box-shadow: inset 1px 1px 3px #ffffff, inset -1px -1px 3px #6b819333, inset 0 0 24px #ffffff28, 0 0 2px #6d819133;
+}
+:root[data-theme="light"] .aether-heading .eyebrow,
+:root[data-theme="light"] .aether-heading h2 span { color: #506180; }
+:root[data-theme="light"] .aether-heading > p,
+:root[data-theme="light"] .aether-card p { color: #45536b; }
+:root[data-theme="light"] .aether-card { text-shadow: 0 1px 12px #ffffffb3; }
+:root[data-theme="light"] .aether-card-top { color: #445a80; }
+:root[data-theme="light"] .aether-cta { border-color: #556b8f40; background: linear-gradient(180deg, #ffffffb3, #ffffff66); }
+:root[data-theme="light"] .aether-cta:hover { background-color: #ffffff; }
+@media (max-width: 680px) {
+  .aether-section { padding-block: 72px 56px; }
+  .aether-content { gap: 28px; }
+  .aether-heading h2 { font-size: clamp(34px, 9.5vw, 48px); }
+  .aether-heading > p { font-size: 14px; }
+  .aether-cards { grid-template-columns: 1fr; gap: 12px; }
+  .aether-card { padding: 21px 23px; border-radius: 20px; }
+  .aether-card-top { margin-bottom: 16px; }
+  .aether-card h3 { font-size: 20px; }
+  .aether-card p { font-size: 13px; }
+}
+
+:root[data-theme="light"] .aether-heading { text-shadow: 0 1px 15px #ffffff80; }

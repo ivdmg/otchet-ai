@@ -43,6 +43,7 @@ import {
 import {useUserStore} from "../store/useUserStore";
 import {ChromeButton, ChromeTheme} from "./Chrome";
 import { HeroTitle } from "./HeroTitle";
+import { AetherSection } from "./AetherSection";
 import {Avatar, AVATAR_PRESETS, croppedAvatar} from './Avatar';
 import { AiOrb } from "./AiOrb";
 import "./chrome-robot.css";
@@ -492,6 +493,7 @@ function Home({
             </Suspense>
           </div>
         </section>
+        <AetherSection start={() => start()} />
         <section id="how" className="process-section">
           <div className="wrap process-grid">
             <div>
