@@ -102,3 +102,15 @@
 @media (max-width: 680px) {
   .aether-antiplagiarism::before, .aether-antiplagiarism::after { display: none; }
 }
+
+.aether-gost-accent {
+  margin-top: 18px;
+  padding: 13px 16px;
+  border-radius: 10px;
+  background: var(--button-bg);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+  text-shadow: none;
+}

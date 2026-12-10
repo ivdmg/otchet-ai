@@ -3,9 +3,9 @@ import "./aether-section.css";
 
 const AetherBackground = lazy(() => import("../components/ui/aether-background").then(module => ({ default: module.AetherBackground })));
 const features = [
-  { number: "01", title: "Сначала — структура", text: "План, главы и логика работы. Посмотрите, как будет устроен ваш текст, до генерации." },
-  { number: "02", title: "Всё на своих местах", text: "Поля, отступы, шрифты и список источников. Оформление становится частью процесса." },
-  { number: "03", title: "Результат — в Word", text: "Скачайте готовый документ. Дополняйте, редактируйте и доводите работу до своего результата." },
+  { number: "01", title: "Расскажите о задаче", text: "Укажите тему работы и количество страниц." },
+  { number: "02", title: "Утвердите план", text: "Нейросеть бесплатно сгенерирует план, вам останется только утвердить." },
+  { number: "03", title: "Заберите работу", text: "Скачайте работу в формате Word или PDF.", accent: "Всё оформление будет автоматически настроено по ГОСТу." },
 ];
 
 export function AetherSection() {
@@ -40,11 +40,12 @@ export function AetherSection() {
           </div>
         </div>
         <div className="aether-cards">
-          {features.map(({ number, title, text }) => (
+          {features.map(({ number, title, text, accent }) => (
             <article className="aether-card aether-glass-tile" key={number}>
               <div className="aether-card-top"><span>{number}</span></div>
               <h3>{title}</h3>
               <p>{text}</p>
+              {accent && <div className="aether-gost-accent">{accent}</div>}
             </article>
           ))}
         </div>
