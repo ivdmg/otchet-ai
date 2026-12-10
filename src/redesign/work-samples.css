@@ -12,7 +12,9 @@
 }
 
 .sample-folder-slot .gf-back {
-  background: linear-gradient(138deg, #535353 0%, #303030 46%, #171717 100%);
+  background:
+    linear-gradient(132deg, #f8faff 0%, #bcc4d3 22%, #646b7c 39%, #e9edf6 57%, #fff 68%, #8e97ac 84%, #d7dce7 100%);
+  box-shadow: inset 0 1px 2px #fff, inset 0 -12px 24px #505b752e;
 }
 
 .sample-folder-slot .gf-tint {

@@ -452,3 +452,11 @@ html { scrollbar-gutter: stable; }
 :root:not([data-theme="light"]) .pricing-grid .price-featured { background: #1a1e25; box-shadow: 0 16px 42px #00000024; }
 :root[data-theme="light"] .pricing-grid .price-card { background: #ffffffc9; }
 :root[data-theme="light"] .pricing-grid .price-featured { background: #fff; box-shadow: 0 14px 38px #293c5414; }
+
+/* Landing accents share the exact primary action colour in each theme. */
+.home-page {
+  --accent: var(--button-bg);
+  --clay-600: var(--button-bg);
+  --clay-100: color-mix(in srgb, var(--button-bg) 16%, var(--surface));
+  --clay-700: color-mix(in srgb, var(--button-bg) 86%, #000);
+}

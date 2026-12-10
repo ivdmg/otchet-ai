@@ -1,12 +1,7 @@
 import { useLayoutEffect, useRef, useState } from "react";
 
-import GlassFolder, { ART_PRESETS } from "../components/ui/glass-folder-cards";
+import GlassFolder from "../components/ui/glass-folder-cards";
 import "./work-samples.css";
-
-const folderArtwork = {
-  ...ART_PRESETS.aurora,
-  colors: ["#a8a6a3", "#777572", "#434240", "#171717", "#252525", "#575757", "#92918f"],
-};
 
 const folders = [
   {
@@ -60,11 +55,11 @@ export function WorkSamples() {
               label={label}
               meta={countLabel}
               tone="light"
-              art={folderArtwork}
+              art="none"
               action="none"
               labelPlacement="bottom-left"
               width={width}
-              appearDelay={index * 100}
+              appear={false}
               files={files.map(({ id, title }) => ({
                 name: title,
                 meta: "PDF",

@@ -51,6 +51,7 @@ import "./hero-intro.css";
 import {RecoveryNotice} from './RecoveryNotice';
 import {MaterialSwitch} from './MaterialSwitch';
 import { PricingCarousel } from "./LandingCarousels";
+import { GostPage } from "./GostPage";
 import { DocumentStack } from "./DocumentStack";
 import { PlatformStats } from "./PlatformStats";
 import { WorkSamples } from "./WorkSamples";
@@ -494,55 +495,13 @@ function Home({
         </section>
         <AetherSection />
         <UniversityBands />
+        <DocumentStack />
         <section id="format" className="format-section wrap">
-          <div className="section-topline">
-            <div className="eyebrow">02 — ВНИМАНИЕ К ДЕТАЛЯМ</div>
-            <span className="small-index">A4 · 210 × 297 ММ</span>
-          </div>
           <div className="format-grid">
-            <div
-              className="format-schema"
-              data-active={detail}
-              role="img"
-              aria-label="Схема оформления: поля, типографика и таблицы по ГОСТу"
-            >
-              <div className="schema-sheet">
-                <div className="schema-ruler">
-                  <span>30 мм</span>
-                  <i />
-                  <span>15 мм</span>
-                </div>
-                <div className="schema-text-area">
-                  <div className="schema-title">СТРУКТУРА РАБОТЫ</div>
-                  <div className="schema-lines">
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                  <div className="schema-lines">
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                  <div className="schema-table">
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                  <div className="schema-page">01</div>
-                </div>
-                <span className="schema-mark">1,25 см ↗</span>
-              </div>
-            </div>
+            <GostPage active={detail} />
             <div className="format-copy">
               <h2>
-                Не просто текст.
-                <br />
-                <em>Работа в форме.</em>
+                Оформление <em>по ГОСТу</em>
               </h2>
               <p className="section-lead">
                 Больше никаких вечеров с линейкой Word.
@@ -583,14 +542,12 @@ function Home({
             </div>
           </div>
         </section>
-        <DocumentStack />
         <WorkSamples />
         <PlatformStats />
         <section id="pricing" className="pricing-section">
           <div className="wrap">
             <div className="section-topline">
               <div>
-                <div className="eyebrow">03 — СТОИМОСТЬ</div>
                 <h2>
                   Одна работа.
                   <br />
@@ -643,11 +600,8 @@ function Home({
         </section>
         <section className="faq-section wrap">
           <div>
-            <div className="eyebrow">04 — ЕСТЬ ВОПРОСЫ?</div>
             <h2>
-              По делу.
-              <br />
-              <em>Без мелкого шрифта.</em>
+              Остались вопросы?
             </h2>
             <span className="faq-ornament" aria-hidden="true">
               ?
@@ -670,7 +624,7 @@ function Home({
             <div className="eyebrow">ОСВОБОДИТЕ ВЕЧЕР ДЛЯ СЕБЯ</div>
             <h2>Начнём с вашей темы?</h2>
           </div>
-          <ChromeButton className="button button-ink" onClick={() => start()}>
+          <ChromeButton className="button button-accent" onClick={() => start()}>
             Создать работу <ArrowUpRight size={21} />
           </ChromeButton>
         </section>
