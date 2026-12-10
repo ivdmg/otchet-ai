@@ -878,6 +878,14 @@ export default function Studio() {
   };
   useEffect(() => {
     if (import.meta.env.VITE_DEMO_MODE === 'true') {
+      setCatalog({
+        types: Object.fromEntries(TYPES.map(item => [item.id, {
+          default_pages: item.pages,
+          max_pages: item.pages,
+          price: item.price * 100,
+        }])),
+        materials_surcharge_bps: 1000,
+      });
       setAuthChecked(true);
       return;
     }
