@@ -46,6 +46,7 @@ import { HeroTitle } from "./HeroTitle";
 import {Avatar, AVATAR_PRESETS, croppedAvatar} from './Avatar';
 import { AiOrb } from "./AiOrb";
 import { HeroOrb } from "./HeroOrb";
+import { MascotSection } from "./MascotSection";
 import "./hero-intro.css";
 import {RecoveryNotice} from './RecoveryNotice';
 import {MaterialSwitch} from './MaterialSwitch';
@@ -485,6 +486,7 @@ function Home({
             </div>
           </div>
         </section>
+        <MascotSection />
         <section id="how" className="process-section">
           <div className="wrap process-grid">
             <div>
