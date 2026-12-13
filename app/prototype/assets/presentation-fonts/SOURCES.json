@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/google/fonts",
+  "commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+  "license": "SIL Open Font License 1.1; see per-family OFL files",
+  "fonts": [
+    {
+      "file": "Manrope-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/manrope/Manrope%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 400
+      }
+    },
+    {
+      "file": "Manrope-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/manrope/Manrope%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 700
+      }
+    },
+    {
+      "file": "GolosText-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/golostext/GolosText%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 400
+      }
+    },
+    {
+      "file": "GolosText-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/golostext/GolosText%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 700
+      }
+    },
+    {
+      "file": "Prata-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/prata/Prata-Regular.ttf"
+    },
+    {
+      "file": "IBMPlexMono-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ibmplexmono/IBMPlexMono-Regular.ttf"
+    },
+    {
+      "file": "IBMPlexMono-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ibmplexmono/IBMPlexMono-Bold.ttf"
+    }
+  ],
+  "eot": {
+    "format": "Embedded OpenType 0x00020001, Flags=0, full uncompressed TTF, empty RootString; fsType=0",
+    "primary_specifications": [
+      "https://www.w3.org/submissions/EOT/",
+      "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oe376/1663dabc-5d98-463f-889e-bcd9b77c3d34"
+    ],
+    "builder": "compile_eot.py"
+  }
+}

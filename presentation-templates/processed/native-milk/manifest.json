@@ -1,0 +1,1883 @@
+{
+  "id": "native-milk",
+  "name": "Мягкая редакция",
+  "service_slides": [],
+  "exclude_slides": [
+    9
+  ],
+  "cover_slide": 1,
+  "closing_slide": 10,
+  "data_slides": [],
+  "semantic_keywords": [
+    "продукты",
+    "питание",
+    "молоко",
+    "ферма",
+    "редакционный"
+  ],
+  "vector_slide_policy": {
+    "1": "milk-themed illustrations; retain only if new slide concerns dairy/food; otherwise replace in same bounds",
+    "3": "farm/dairy process imagery is topic-specific",
+    "4": "milk varieties and product imagery is topic-specific",
+    "6": "plant-based milk imagery is topic-specific",
+    "7": "source percentage must be replaced with provided number or a structural count, never kept"
+  },
+  "notes": "Bugaki + The Youngest Serif + Work Sans. Town & Co. и контакты повторяются в группах.9 — контакты, исключён. Декоративные фигуры сохраняются, но молочная продукция/ферма не должна сохраняться на посторонних темах.",
+  "fonts": [
+    "Bugaki",
+    "The Youngest Serif",
+    "Work Sans"
+  ],
+  "colors": [
+    "001C59",
+    "FDF9F2",
+    "1D56CF",
+    "000000",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D",
+    "9BBB59",
+    "8064A2",
+    "4BACC6",
+    "F79646"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image1.png",
+    "ppt/media/image5.png",
+    "ppt/media/image16.png"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [],
+  "semantic_media": {},
+  "font_fallbacks": {
+    "Bugaki": "Prata",
+    "The Youngest Serif": "Prata",
+    "Work Sans": "Golos Text"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "cdfb3371607307520e57dcb0561d3d2d768d67a8cd24f8575658cd7fdddb6d92",
+  "slide_count": 10,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон7.pptx",
+  "fingerprint": "658a3b81aff169a38e5ca0096c76a3a604371f34bc8b7955ac172f6101e102e8",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Milk & Nutrition",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 367.47,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            8095011,
+            4768478,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Discovering The World of Milk",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 631.0,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6959099,
+            8115300,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 17,
+          "sample": "The Benefits of Milk",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 428.36,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            5915630,
+            8095011,
+            5541721,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "Milk!",
+          "font": "Prata",
+          "size_pt": 300.0,
+          "bold": false,
+          "width_pt": 1060.46,
+          "height_pt": 450.75,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1014328,
+            13467814,
+            5724525
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "custom",
+          "box": [
+            12559737,
+            0,
+            4228207,
+            8541832
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image2.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 15,
+          "sample": "All About Milk.",
+          "font": "Prata",
+          "size_pt": 120.0,
+          "bold": false,
+          "width_pt": 1164.76,
+          "height_pt": 150.6,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1460371,
+            14792439,
+            1912620
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "+3,250",
+          "font": "Prata",
+          "size_pt": 96.0,
+          "bold": false,
+          "width_pt": 417.52,
+          "height_pt": 104.1,
+          "line_height": 1.14,
+          "box": [
+            8791040,
+            6839534,
+            5302459,
+            1322070
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "Milk as a Source of Essential Nutrients",
+          "font": "The Youngest Serif",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 516.03,
+          "height_pt": 29.0,
+          "line_height": 1.14,
+          "box": [
+            8791040,
+            8173532,
+            6553532,
+            368300
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s19",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "The Role of Milk in\nHuman Nutrition",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 501.07,
+          "height_pt": 92.0,
+          "line_height": 1.14,
+          "box": [
+            1579750,
+            5354783,
+            6363564,
+            1168400
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s21",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Every strong presentation has a clear point of view. This paragra",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 508.22,
+          "height_pt": 65.85,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7705537,
+            6454395,
+            836295
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s22",
+          "kind": "body",
+          "max_chars": 202,
+          "sample": "Start with your point of view. Replace this text with one or two ",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 508.22,
+          "height_pt": 49.35,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6914353,
+            6454395,
+            626745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            14544154,
+            6540752,
+            2715146,
+            2001079
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image3.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s9",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            8791040,
+            3821618,
+            5753114,
+            2719134
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image4.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "From Farm\nto Fridge.",
+          "font": "Prata",
+          "size_pt": 120.0,
+          "bold": false,
+          "width_pt": 1055.65,
+          "height_pt": 278.85,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1459418,
+            13406713,
+            3541395
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Dairy Farming",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 323.02,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6959099,
+            4203950,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s15"
+        },
+        {
+          "id": "s20",
+          "kind": "title",
+          "max_chars": 7,
+          "sample": "Milking",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 187.05,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            5354422,
+            6959099,
+            2477159,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s18"
+        },
+        {
+          "id": "s23",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Collect & Transport",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 418.81,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            8095011,
+            5420442,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s21"
+        },
+        {
+          "id": "s26",
+          "kind": "title",
+          "max_chars": 3,
+          "sample": "QQ",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 111.81,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            6593001,
+            8095011,
+            1521534,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s24"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s14",
+          "kind": "photo",
+          "size": "1536x1024",
+          "aspect_ratio": "3:2",
+          "mask": "custom",
+          "box": [
+            9895481,
+            3606396,
+            7363819,
+            4935436
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:2 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image7.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Types & Varieties.",
+          "font": "Prata",
+          "size_pt": 120.0,
+          "bold": false,
+          "width_pt": 1359.0,
+          "height_pt": 150.6,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6952496,
+            17259300,
+            1912620
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "Whole Milk",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 282.31,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            11009542,
+            2241957,
+            3686999,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s8"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 17,
+          "sample": "2% Milk (Reduced Fat)",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 447.27,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            11009542,
+            3570706,
+            5781991,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s11"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Lactose-Free Milk",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 375.34,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            11009542,
+            4895316,
+            4868365,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s14"
+        },
+        {
+          "id": "s19",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Fat-Free Milk/Skim Milk",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 484.11,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            11009542,
+            6219926,
+            6249758,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s17"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1028700,
+            1735643,
+            8115300,
+            4931103
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image8.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 35,
+          "sample": "The \nDairy\nIndustry.",
+          "font": "Prata",
+          "size_pt": 120.0,
+          "bold": false,
+          "width_pt": 879.57,
+          "height_pt": 407.1,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3811084,
+            11170534,
+            5170170
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "+6710",
+          "font": "The Youngest Serif",
+          "size_pt": 96.0,
+          "bold": false,
+          "width_pt": 328.73,
+          "height_pt": 96.0,
+          "line_height": 1.14,
+          "box": [
+            8528070,
+            2390215,
+            4174930,
+            1131570
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "Ways to Preserve\n& Storage Milk",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 358.76,
+          "height_pt": 92.0,
+          "line_height": 1.14,
+          "box": [
+            12703000,
+            2219400,
+            4556300,
+            1168400
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s14",
+          "kind": "title",
+          "max_chars": 2,
+          "sample": "+69",
+          "font": "The Youngest Serif",
+          "size_pt": 96.0,
+          "bold": false,
+          "width_pt": 211.16,
+          "height_pt": 96.0,
+          "line_height": 1.14,
+          "box": [
+            10021248,
+            4959566,
+            2681752,
+            1131570
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "Factors Affecting Milk Quality",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 358.76,
+          "height_pt": 92.0,
+          "line_height": 1.14,
+          "box": [
+            12703000,
+            4788751,
+            4556300,
+            1168400
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s16",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Every strong presentation has a clear point of view. This para-\ng",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 364.35,
+          "height_pt": 98.85,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1707068,
+            4627215,
+            1255395
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s17",
+          "kind": "body",
+          "max_chars": 229,
+          "sample": "Start with your point of view. Replace this\ntext with one or two ",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 342.79,
+          "height_pt": 65.85,
+          "line_height": 1.14,
+          "box": [
+            12905834,
+            7705537,
+            4353466,
+            836295
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Plant-Based\nMilk.",
+          "font": "Prata",
+          "size_pt": 120.0,
+          "bold": false,
+          "width_pt": 897.45,
+          "height_pt": 278.85,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1381125,
+            11397658,
+            3541395
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s29",
+          "kind": "title",
+          "max_chars": 36,
+          "sample": "How Milk Fits Into A Plant-Based Diet:",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 897.45,
+          "height_pt": 46.25,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5820487,
+            11397658,
+            587375
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s30",
+          "kind": "body",
+          "max_chars": 207,
+          "sample": "Start with your point of view. Replace this text with one or two ",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 314.05,
+          "height_pt": 65.85,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7679407,
+            3988467,
+            836295
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s31",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Every strong presentation has a clear point of view. This paragra",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 821.27,
+          "height_pt": 49.35,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6819103,
+            10430173,
+            626745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s32",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "+6710",
+          "font": "Prata",
+          "size_pt": 50.03,
+          "bold": false,
+          "width_pt": 201.3,
+          "height_pt": 54.48,
+          "line_height": 1.14,
+          "box": [
+            7978033,
+            7883998,
+            2556543,
+            691936
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s33",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "members!",
+          "font": "The Youngest Serif",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 185.68,
+          "height_pt": 24.99,
+          "line_height": 1.14,
+          "box": [
+            10068223,
+            8214077,
+            2358135,
+            301625
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s10",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "custom",
+          "box": [
+            12426358,
+            1735643,
+            4832942,
+            6806188
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image9.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s22",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            5343943,
+            7734112,
+            826582,
+            826582
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image10.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s24",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            5889296,
+            7734112,
+            826582,
+            826582
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image11.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s26",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            6434649,
+            7734112,
+            826582,
+            826582
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image12.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s28",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            6980001,
+            7734112,
+            826582,
+            826582
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image13.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 4,
+          "sample": "10%",
+          "font": "Prata",
+          "size_pt": 96.0,
+          "bold": false,
+          "width_pt": 314.05,
+          "height_pt": 104.1,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            4233102,
+            3988467,
+            1322070
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Our Gallery.",
+          "font": "Prata",
+          "size_pt": 120.0,
+          "bold": false,
+          "width_pt": 955.23,
+          "height_pt": 150.6,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1381125,
+            12131427,
+            1912620
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Misconceptions About Dairy",
+          "font": "The Youngest Serif",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 346.04,
+          "height_pt": 29.0,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5567100,
+            4394669,
+            368300
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "custom",
+          "box": [
+            13160127,
+            1735643,
+            4099173,
+            6806188
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image14.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s11",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1028700,
+            6320792,
+            3988467,
+            2221040
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image15.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s13",
+          "kind": "photo",
+          "size": "1536x1024",
+          "aspect_ratio": "3:2",
+          "mask": "custom",
+          "box": [
+            5423369,
+            4099752,
+            6431838,
+            4442080
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:2 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image8.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-3",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "Crew.",
+          "font": "Prata",
+          "size_pt": 120.0,
+          "bold": false,
+          "width_pt": 503.63,
+          "height_pt": 150.6,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7051885,
+            6396038,
+            1912620
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Every strong presentation has a clear point of view. This paragra",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 340.31,
+          "height_pt": 131.85,
+          "line_height": 1.14,
+          "box": [
+            1911296,
+            1707068,
+            4321923,
+            1674495
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 225,
+          "sample": "Start with your point of view. Replace this text with one or two ",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 339.05,
+          "height_pt": 65.85,
+          "line_height": 1.14,
+          "box": [
+            12953425,
+            3933288,
+            4305875,
+            836295
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 225,
+          "sample": "Start with your point of view. Replace this text with one or two ",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 339.05,
+          "height_pt": 65.85,
+          "line_height": 1.14,
+          "box": [
+            12953425,
+            7705537,
+            4305875,
+            836295
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s21",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Lucy Harding",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 339.05,
+          "height_pt": 46.25,
+          "line_height": 1.14,
+          "box": [
+            12953425,
+            3077160,
+            4305875,
+            587375
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s22",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Jack Rowe",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 339.05,
+          "height_pt": 46.25,
+          "line_height": 1.14,
+          "box": [
+            12953425,
+            6849409,
+            4305875,
+            587375
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s18",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            8459708,
+            1735643,
+            4099173,
+            3033939
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image18.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s20",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            8459708,
+            5507892,
+            4099173,
+            3033939
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image19.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Thank You!",
+          "font": "Prata",
+          "size_pt": 200.0,
+          "bold": false,
+          "width_pt": 1060.46,
+          "height_pt": 463.25,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3106231,
+            13467814,
+            5883275
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Go Back to Page 01",
+          "font": "The Youngest Serif",
+          "size_pt": 39.99,
+          "bold": false,
+          "width_pt": 413.47,
+          "height_pt": 39.99,
+          "line_height": 1.14,
+          "box": [
+            14106384,
+            4370120,
+            5352697,
+            446821
+          ],
+          "metric_font": "The Youngest Serif",
+          "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "group": "s7"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s15",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "custom",
+          "box": [
+            10941330,
+            1664025,
+            4126684,
+            6877807
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image27.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 9,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Bugaki": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": "Prata",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/2a6ef5e6b74670bcf031eb6ddea2f63efea6c1f631f9789e600ef57ff535f566.ttf",
+          "cyrillic": false,
+          "family": "Bugaki",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "The Youngest Serif": {
+      "metric_font": "The Youngest Serif",
+      "file": "fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "cyrillic": true,
+          "family": "The Youngest Serif",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-milk/fonts/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Work Sans": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": true,
+      "replacement": "Golos Text",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/118371fb780a78800a74567f49a497bf6e0825a8743bb1ae0945ed709cc07eb5.ttf",
+          "cyrillic": false,
+          "family": "Work Sans",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Golos Text": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-milk/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Prata": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-milk/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    }
+  }
+}

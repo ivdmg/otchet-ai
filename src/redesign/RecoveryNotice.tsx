@@ -17,7 +17,7 @@ export function RecoveryNotice({job,order,networkLost,error,busy,hasPlan,onRetry
     error || (job?.kind==='plan'&&hasPlan&&info?.stopped?'Новая версия плана не получена. Предыдущий план сохранён — его можно использовать.':info?.message) || 'Ваши настройки сохранены.';
   let payment='';
   if(order?.state==='bonus_released')payment='Зарезервированные кредиты возвращены на баланс.';
-  else if(order?.state==='simulated_refund')payment='Тестовый заказ отменён. Реальные деньги не списывались.';
+  else if(order?.state==='simulated_refund')payment='Тестовый заказ отменён. Оплата заказа не проводилась.';
   else if(['refund_pending','refund_attention'].includes(order?.state))payment='Возврат по заказу оформляется. Повторная оплата сейчас не требуется.';
   else if(job?.status==='paused')payment='Заказ сохранён на 24 часа. Продолжение не требует повторной оплаты. При отмене или истечении паузы будет оформлен возврат или освобождены кредиты.';
   return <section className="recovery-notice" role="alert" aria-live="polite">

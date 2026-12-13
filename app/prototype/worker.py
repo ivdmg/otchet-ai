@@ -10,8 +10,8 @@ from sqlalchemy import or_, select, text
 from .config import cfg
 from .db import counter
 from .models import DB, Document, Job, Order, now, uid
-from .providers import ai_provider, ProviderError
-from .schemas import Plan
+from .providers import ai_provider, ProviderError, presentation_call_settings
+from .schemas import Plan, SlideContent, NativeSlideContent, validate_plan
 from . import bonus, documents, payments
 
 
@@ -87,8 +87,9 @@ def fail(id, token, exc):
             return
         doc = db.get(Document, job.document_id)
         from .recovery import PAUSABLE,settle_failure
-        formatting = job.stage in ('validation','docx','pdf')
-        if job.kind=='document' and exc.code in PAUSABLE and (formatting or job.budget-job.charged>=CALL_RESERVE):
+        formatting = job.stage in ('validation','docx','pptx','pdf')
+        images = doc_type=='presentation' and job.stage.startswith('image_')
+        if job.kind=='document' and exc.code in PAUSABLE and (formatting or images or job.budget-job.charged>=CALL_RESERVE):
             job.state,doc.state='paused','paused'
             job.retry_at=now()+exc.retry_after if exc.retryable else 0
             doc.expires,doc.delivery_id=now()+86400,doc.delivery_id or uid()
@@ -106,6 +107,13 @@ def run_one(provider=None):
         return False
     id, token = claimed
     try:
+        with DB.begin() as check_db:
+            checked_job = fenced(check_db,id,token)
+            checked_doc = check_db.get(Document,checked_job.document_id)
+            is_presentation = checked_doc.doc_type == 'presentation' and checked_job.kind == 'document'
+        if is_presentation:
+            run_presentation_step(id,token,provider)
+            return True
         with DB.begin() as db:
             job = fenced(db,id,token)
             doc = db.get(Document,job.document_id)
@@ -152,8 +160,8 @@ def run_one(provider=None):
                 saved_job.usage += usage
                 saved_job.metrics = {**saved_job.metrics,key:{'tokens':usage,'seconds':round(time.monotonic()-started,3)}}
             if key == 'plan':
-                result = Plan.model_validate(result).model_dump()
-                if len(result['chapters']) != settings.get('chapters',2):
+                result = validate_plan(result,settings.get('doc_type','abstract'),settings.get('pages'))
+                if settings.get('doc_type') != 'presentation' and len(result['chapters']) != settings.get('chapters',2):
                     raise ProviderError('chapter_count_mismatch',True,15)
             else:
                 if not settings.get('allow_footnote') and isinstance(result,dict):
@@ -254,6 +262,201 @@ def run_one(provider=None):
         # Do not log provider payloads, user text, tokens, or database URLs.
         fail(id,token,ProviderError('worker_internal_error',True,30))
     return True
+
+
+
+def run_presentation_step(id, token, provider=None):
+    """One fenced, checkpointed unit. An ambiguous image request is never repeated."""
+    import hashlib
+    import os
+    from pathlib import Path
+    from . import presentations,native_presentations
+    with DB.begin() as db:
+        job = fenced(db,id,token)
+        doc = db.get(Document,job.document_id)
+        settings,plan,steps = dict(doc.settings),doc.approved_plan,dict(job.steps)
+        native=native_presentations.is_native(settings)
+        layouts=native_presentations.select_layouts(settings,plan) if native else None
+        tasks=native_presentations.image_tasks(settings,plan) if native else [
+            {'key':f'image_{i+1}','slide_index':i,'slot_id':None,'size':'1024x1024'} for i in range(settings['pages'])]
+        if native:
+            frozen_layouts=job.metrics.get('native_layouts')
+            frozen_tasks=job.metrics.get('native_image_tasks')
+            if frozen_layouts is not None and (frozen_layouts!=layouts or frozen_tasks!=tasks):
+                raise ProviderError('invalid_document_content',False,diagnostics={'category':'template_changed'})
+            if frozen_layouts is None:
+                job.metrics={**job.metrics,'native_layouts':layouts,'native_image_tasks':tasks}
+            if len(layouts)!=settings['pages'] or {t['key'] for t in tasks}!={u['key'] for u in job.units if u['key'].startswith('image_')}:
+                raise ProviderError('checkpoint_inconsistent')
+        key,heading,_ = next(s for s in documents.job_pipeline(job,doc) if s[0] not in steps)
+        job.stage = key
+        doc.state = 'generating'
+        job.heartbeat,job.lease_until = now(),now()+180
+        model = job.model
+        if key.startswith('slide_'):
+            minute_key = reserve_call(db,job)
+        elif key.startswith('image_'):
+            image_provider={'model':cfg.IMAGE_MODEL,'base_url':cfg.IMAGE_BASE_URL.rstrip('/')}
+            frozen_provider=job.metrics.get('image_provider')
+            if frozen_provider and frozen_provider != image_provider:
+                raise ProviderError('image_provider_changed')
+            if not frozen_provider:
+                job.metrics={**job.metrics,'image_provider':image_provider}
+            requests = dict(job.metrics.get('image_requests',{}))
+            previous = requests.get(key)
+            if not previous:
+                # Recheck after text generation; the key/wallet may have changed
+                # since checkout. This does not send any billable request.
+                remaining=len(tasks)-sum(t['key'] in steps for t in tasks)
+                presentations.check_image_capacity(db,remaining,doc.id)
+                requests[key] = {'requested_at':now(),'model':cfg.IMAGE_MODEL}
+                job.metrics = {**job.metrics,'image_requests':requests}
+    count = settings['pages']
+    if key.startswith('slide_'):
+        index = int(key.split('_')[1])-1
+        approved = plan['slides'][index]
+        previous_scenes=[]
+        for previous_index in range(max(0,index-3),index):
+            previous_slide=steps.get(f'slide_{previous_index+1}',{})
+            previous_scenes.extend(previous_slide.get('images',{}).values() if native else [previous_slide.get('image_prompt','')])
+        call_settings=presentation_call_settings(settings,plan,index,layouts[index] if native else None,previous_scenes)
+        started = time.monotonic()
+        result, usage = (provider or ai_provider(model=model)).generate(doc.topic,[],key,settings=call_settings)
+        with DB.begin() as db:
+            job = fenced(db,id,token)
+            unused=max(0,CALL_RESERVE-usage)
+            job.charged-=unused
+            counter(db,minute_key).value-=unused
+            job.usage+=usage
+            job.metrics={**job.metrics,key:{'tokens':usage,'seconds':round(time.monotonic()-started,3)}}
+        if native:
+            result=NativeSlideContent.model_validate(result).model_dump()
+            result=native_presentations.prepare_slide_content(result,layouts[index],approved,index,count)
+        else:
+            from .presentation_templates import bullet_capacity
+            result = SlideContent.model_validate(result).model_dump()
+            result['title'],result['subtitle'] = approved['title'],approved.get('subtitle','')
+            if index == 0:
+                result['bullets']=[]
+            elif not result['bullets'] and not result['lead'] and not result['metrics']:
+                # Retry text only, before any billable image requests.
+                raise ProviderError('invalid_document_content',True,15,{'category':'slide_bullets'})
+            if len(result['bullets'])>bullet_capacity(call_settings['slide_layout']):
+                raise ProviderError('invalid_document_content',True,15,{'category':'slide_bullets'})
+            presentations.validate_slide_layout(result,index,count,settings)
+    elif key.startswith('image_'):
+        task=next(t for t in tasks if t['key']==key)
+        index=task['slide_index']+1
+        path = (cfg.DATA_DIR/'documents'/f'{doc.id}-{key.replace('_','-')}.png').resolve()
+        path.parent.mkdir(parents=True,exist_ok=True)
+        if previous:
+            # Recover a result saved just before a worker crash, never make a second call.
+            if not path.exists():
+                raise ProviderError('image_result_unknown')
+            data=path.read_bytes()
+        else:
+            try:
+                if native:
+                    prompt=steps[f'slide_{index}']['images'][task['slot_id']]
+                    data=presentations.generate_image(prompt,settings.get('image_style','realistic'),size=task['size'],
+                                                       aspect_ratio=task.get('aspect_ratio'))
+                else:
+                    data=presentations.generate_image(steps[f'slide_{index}']['image_prompt'],settings.get('image_style','realistic'))
+            except Exception as exc:
+                # Provider timeouts can still be billed: leave the persisted request marker.
+                if isinstance(exc,ProviderError):
+                    if exc.diagnostics.get('http_status') in (401,402,403,429):
+                        # Explicit rejection: no image was accepted. This stage may
+                        # be resumed after access/quota is fixed, without touching
+                        # any completed image checkpoints.
+                        with DB.begin() as db:
+                            saved_job=fenced(db,id,token)
+                            markers=dict(saved_job.metrics.get('image_requests',{}))
+                            markers.pop(key,None)
+                            saved_job.metrics={**saved_job.metrics,'image_requests':markers}
+                    raise ProviderError(exc.code,False,diagnostics=exc.diagnostics) from None
+                raise ProviderError('image_result_unknown') from None
+            temporary=path.with_suffix('.tmp')
+            temporary.write_bytes(data)
+            os.replace(temporary,path)
+        result={'path':str(path),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)}
+    else:
+        content={'slides':[dict(steps[f'slide_{i+1}']) if native else SlideContent.model_validate(steps[f'slide_{i+1}']).model_dump() for i in range(count)]}
+        if native:content['layouts']=layouts
+        images={} if native else []
+        for task in tasks:
+            entry=steps[task['key']]
+            path=Path(entry['path']).resolve()
+            if not path.is_relative_to((cfg.DATA_DIR/'documents').resolve()):
+                raise ValueError('image_checkpoint_path')
+            data=path.read_bytes()
+            if hashlib.sha256(data).hexdigest()!=entry['sha256']:
+                raise ValueError('image_checkpoint_hash')
+            if native:images[(task['slide_index'],task['slot_id'])]=data
+            else:images.append(data)
+        if key=='validation':
+            if len(content['slides'])!=count or len(images)!=len(tasks):
+                raise ValueError('slide_count_mismatch')
+            result={'checked':True,'slides':count,'images':count}
+        elif key=='pptx':
+            renderer=native_presentations if native else presentations
+            data=renderer.build_pptx(doc,content,images)
+            renderer.verify_pptx(data,count)
+            with DB.begin() as db:
+                job=fenced(db,id,token)
+                saved=db.get(Document,job.document_id)
+                documents.store(saved,data,token)
+                result={'sha256':saved.file_hash,'bytes':len(data)}
+        elif key=='pdf':
+            if native:
+                data=native_presentations.build_pdf_from_pptx(documents.read(doc))
+                native_presentations.verify_pdf(data,count)
+            else:
+                data=presentations.build_pdf(doc,content,images)
+                presentations.verify_pdf(data,count)
+            folder=cfg.DATA_DIR/'documents'
+            target=(folder/f'{doc.id}-{token}.pdf').resolve()
+            temporary=target.with_suffix('.tmp')
+            temporary.write_bytes(data)
+            os.replace(temporary,target)
+            with DB.begin() as db:
+                job=fenced(db,id,token)
+                saved=db.scalar(select(Document).where(Document.id==job.document_id).with_for_update())
+                saved.pdf_path,saved.pdf_hash=str(target),hashlib.sha256(data).hexdigest()
+                saved.actual_pages=count
+                saved.delivery_id,saved.expires=uid(),now()+documents.DELIVERY_TTL
+                documents.read(saved)
+                documents.read_pdf(saved)
+                order=db.scalar(select(Order).where(Order.id==job.order_id).with_for_update())
+                job.steps={k:{'verified':True} for k in job.steps}
+                job.steps={**job.steps,'pdf':{'sha256':saved.pdf_hash,'actual_pages':count}}
+                job.metrics={k:v for k,v in job.metrics.items() if k not in ('image_requests','native_layouts','native_image_tasks')}
+                job.units=[{k:v for k,v in unit.items() if k!='heading'} for unit in job.units]
+                job.state,job.stage,job.lease_until,job.error='completed','completed',0,None
+                job.heartbeat=now()
+                saved.state='completed'
+                saved.plan=saved.approved_plan=None
+                prefix='simulated_' if order.receipt_status=='simulated_no_charge' else ''
+                order.state=(prefix+'refund' if prefix and order.refunded==order.amount else
+                             prefix+'partial_refund' if prefix and order.refunded else
+                             'refunded' if order.refunded==order.amount else
+                             'partially_refunded' if order.refunded else 'completed')
+                if order.method=='bonus':
+                    bonus.change(db,order.user_id,'capture:'+order.id,'capture',order.amount,order.id)
+                else:
+                    bonus.cashback(db,order)
+                    bonus.qualify(db,order)
+            # Saved PPTX and PDF own the images now; remove temporary image checkpoints.
+            for task in tasks:
+                (folder/f'{doc.id}-{task["key"].replace("_","-")}.png').unlink(missing_ok=True)
+            return
+        else:
+            raise ProviderError('checkpoint_inconsistent')
+    with DB.begin() as db:
+        job=fenced(db,id,token)
+        job.steps={**job.steps,key:result}
+        job.state,job.error,job.attempts='queued',None,0
+        job.retry_at,job.lease_until,job.heartbeat=0,0,now()
 
 
 def tick(provider=None,gateway=None):

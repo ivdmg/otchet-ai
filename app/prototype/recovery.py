@@ -6,7 +6,23 @@ from . import bonus, payments
 PAUSABLE = {'ai_access_denied','ai_auth','ai_credits_required','ai_rate_limit','ai_daily_limit',
             'ai_timeout','ai_unavailable','ai_invalid_response','ai_section_too_long',
             'ai_section_empty','invalid_document_content','worker_internal_error'}
+PAUSABLE |= {'image_access_denied','image_credits_required','image_preflight_unavailable',
+             'image_key_missing','image_rate_limit','image_request_uncertain','image_result_unknown',
+             'image_provider_error','image_response_invalid','image_download_failed','image_url_rejected','image_timeout'}
 MESSAGES = {
+    'image_provider_changed':'Настройки сервиса изображений изменились во время заказа. Повторные запросы остановлены.',
+    'image_provider_error':'Сервис изображений отклонил запрос. Проверьте баланс и разрешения ключа.',
+    'image_request_uncertain':'Сервис изображений не подтвердил результат. Повторный платный запрос автоматически не отправляется.',
+    'image_response_invalid':'Сервис изображений вернул некорректный результат. Повторный платный запрос автоматически не отправляется.',
+    'image_url_rejected':'Сервис изображений вернул неподходящую ссылку. Повторный платный запрос автоматически не отправляется.',
+    'image_download_failed':'Не удалось скачать изображение. Повторный платный запрос автоматически не отправляется.',
+    'image_key_missing':'Не настроен сервис изображений. Генерация презентации не запущена.',
+    'image_result_unknown':'Сервис изображений не подтвердил результат. Повторный платный запрос автоматически не отправляется.',
+    'image_timeout':'Сервис изображений не ответил вовремя. Повторный платный запрос автоматически не отправляется.',
+    'image_credits_required':'Генерация временно приостановлена на стороне сервиса. Готовые слайды и изображения сохранены. Повторно оплачивать заказ не нужно.',
+    'image_access_denied':'Сервис изображений временно недоступен. Готовые слайды и изображения сохранены. Повторно оплачивать заказ не нужно.',
+    'image_preflight_unavailable':'Не удалось проверить доступность генерации изображений. Готовые слайды и изображения сохранены; платные запросы не отправлены.',
+    'image_rate_limit':'Сервис изображений ограничил частоту запросов. Готовые изображения сохранены. Можно продолжить позже без повторной оплаты.',
     'ai_access_denied':'AI-сервис отклонил доступ. Это не означает, что ваш план или тема потеряны. Можно повторить позже или отменить заказ.',
     'ai_auth':'AI-сервис не принял ключ доступа. Настройки и уже подготовленные разделы сохранены.',
     'ai_credits_required':'AI-сервис сообщил о недостаточном балансе. Заказ сохранён, продолжение не требует повторной оплаты.',
@@ -37,7 +53,10 @@ def view(job, doc, order=None):
         if can_retry:
             from .documents import job_pipeline
             pending = next((s[0] for s in job_pipeline(job,doc) if s[0] not in job.steps),None)
-            can_retry = pending in ('validation','docx','pdf') or job.budget-job.charged>=3500
+            can_retry = pending in ('validation','docx','pptx','pdf') or bool(pending and pending.startswith('image_')) or job.budget-job.charged>=3500
+            if pending and pending.startswith('image_') and pending in job.metrics.get('image_requests',{}):
+                # Unknown/billed result requires reconciliation, never a new POST.
+                can_retry=False
     message=MESSAGES.get(job.error,'Подготовка остановлена. Ваши настройки сохранены; выберите дальнейшее действие.') if stopped or job.error else (
         'Нет обновлений от сервиса обработки. Заказ сохранён. Можно проверить статус или отменить его.' if stalled else '')
     if job.error == 'invalid_document_content':

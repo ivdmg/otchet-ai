@@ -1,0 +1,3111 @@
+{
+  "id": "native-newspaper",
+  "name": "Газетная полоса",
+  "service_slides": [
+    19,
+    20,
+    21
+  ],
+  "exclude_slides": [
+    11,
+    16,
+    17
+  ],
+  "cover_slide": 1,
+  "closing_slide": 18,
+  "data_slides": [
+    11
+  ],
+  "semantic_keywords": [
+    "универсальный",
+    "газета",
+    "исследование",
+    "гуманитарный"
+  ],
+  "vector_slide_policy": {
+    "11": "hand-built bar chart with sample percentages; excluded",
+    "16": "device mockup: only useful for app/web topic, not generic rotation",
+    "17": "device mockup: only useful for app/web topic, not generic rotation",
+    "20-21": "vector icon library, service only"
+  },
+  "notes": "Newsreader Regular/SemiBold; газетные рамки, линии и колонки. Повторяющиеся Title of your presentation/section labels являются динамическими слотами, не новым содержанием. Структурные номера и шапку нужно обновлять последовательно.",
+  "fonts": [
+    "Newsreader",
+    "Newsreader SemiBold"
+  ],
+  "colors": [
+    "000000",
+    "3F3F3F",
+    "FFFFFF",
+    "FFCB25",
+    "434343",
+    "252525",
+    "424242",
+    "010101",
+    "262A2D",
+    "686A6E",
+    "262626",
+    "4E4F51"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image9.jpg"
+  ],
+  "branding_shape_ids": {
+    "ppt/slideMasters/slideMaster1.xml": [
+      10
+    ]
+  },
+  "branding_media": [
+    "ppt/media/image1.png",
+    "ppt/media/image2.png",
+    "ppt/media/image3.png",
+    "ppt/media/image4.png",
+    "ppt/media/image5.png"
+  ],
+  "semantic_media": {},
+  "font_fallbacks": {
+    "Newsreader": "Prata",
+    "Newsreader SemiBold": "Prata"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "71f8fdec31e6c1a7a08f58ff60e7d131f15c64ec362c6150ece4194fcb845344",
+  "slide_count": 21,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [
+    "Embedded instructions in a service layout state not to remove slidesmania.com side attribution and not to sell the template as-is/modified. Attribution/redistribution terms require operator review; this audit preserves exact source instructions internally."
+  ],
+  "source_file": "journalistic-layout.pptx",
+  "fingerprint": "74d13aca9fc06b3fd40acdea8177bbba97ab369adb3f924ce95c88d27a91e476",
+  "dimensions": [
+    12192000,
+    6858000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    18
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s162",
+          "kind": "title",
+          "max_chars": 79,
+          "sample": "YOU CAN ADD A SUBTITLE HERE",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 896.94,
+          "height_pt": 26.98,
+          "line_height": 1.14,
+          "box": [
+            278525,
+            2721800,
+            11634900,
+            586500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s163",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "NEWSPAPER TITLE",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 896.94,
+          "height_pt": 144.6,
+          "line_height": 1.14,
+          "box": [
+            278525,
+            641475,
+            11634900,
+            2080200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s165",
+          "kind": "label",
+          "max_chars": 17,
+          "sample": "You can add your name here.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 194.49,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            9199575,
+            7225,
+            2713800,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s166",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "MM/DD/YYYY",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.39,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            278525,
+            2550,
+            1772700,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s164",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            278525,
+            3687450,
+            11634898,
+            2930100
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image13.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s171",
+          "kind": "title",
+          "max_chars": 40,
+          "sample": "JOHN SMITH.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 462.41,
+          "height_pt": 28.97,
+          "line_height": 1.14,
+          "box": [
+            5003500,
+            1713300,
+            6116400,
+            611700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s172",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Here is where you introduce yourself.\n\nYou can add your name, tit",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 462.41,
+          "height_pt": 212.04,
+          "line_height": 1.14,
+          "box": [
+            5003500,
+            2499875,
+            6116400,
+            2936700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s174",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Introduction",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s175",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s173",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            742125,
+            1713300,
+            3723300,
+            3723300
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image15.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s180",
+          "kind": "title",
+          "max_chars": 158,
+          "sample": "TABLE OF CONTENTS",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            1313675,
+            11620200,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s181",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "We will talk about this first.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            4470425,
+            3265162,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s182",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "We will talk about this second.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            8428350,
+            3265161,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s183",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "After that we will talk about this.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            8428350,
+            5153816,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s184",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "01 | Dogs",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            4470425,
+            2569388,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s185",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "02 | Cats",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            8428350,
+            2569388,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s186",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "04 | Kangaroos",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            8428350,
+            4458044,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s187",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "Then, we will talk about this.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            4470425,
+            5153811,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s188",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "03 | Elephants",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            4470425,
+            4458038,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s189",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Contents",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s190",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s191",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            293500,
+            2375250,
+            3704102,
+            3959398
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image12.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s196",
+          "kind": "title",
+          "max_chars": 158,
+          "sample": "ADD A BRIEF INTRODUCTION OF YOUR SECTION HERE: LET’S DIVE IN AND ",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 56.75,
+          "line_height": 1.14,
+          "box": [
+            293325,
+            4958375,
+            11620200,
+            964500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s197",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "WE WILL TALK ABOUT THIS FIRST.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 279.81,
+          "line_height": 1.14,
+          "box": [
+            293325,
+            887050,
+            11620200,
+            3797400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s198",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Section 01",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s199",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s204",
+          "kind": "title",
+          "max_chars": 91,
+          "sample": "DID YOU KNOW?",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 517.21,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            1486400,
+            6812400,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s205",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Did you know that elephants can sense storms?\n\nElephants may be a",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 517.21,
+          "height_pt": 255.88,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            2249900,
+            6812400,
+            3493500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s206",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Elephants",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s207",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s208",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            7467750,
+            1486400,
+            4445701,
+            4717201
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image11.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s214",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "KOALAS ARE EVEN MORE LAZY THAN CATS.",
+          "font": "Arial",
+          "size_pt": 65.0,
+          "bold": false,
+          "width_pt": 413.13,
+          "height_pt": 323.44,
+          "line_height": 1.14,
+          "box": [
+            6422725,
+            1253250,
+            5490600,
+            4351500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s215",
+          "kind": "body",
+          "max_chars": 158,
+          "sample": "Koalas don’t have much energy and, when not feasting on leaves, t",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 54.55,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            5604750,
+            11620200,
+            936600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s216",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Koalas",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s217",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s213",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "roundRect",
+          "box": [
+            293400,
+            1253253,
+            5790000,
+            4351500
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image14.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s225",
+          "kind": "title",
+          "max_chars": 320,
+          "sample": "Clearly, animals know more than we think, and think a great deal ",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 897.31,
+          "height_pt": 228.31,
+          "line_height": 1.14,
+          "box": [
+            273700,
+            2388500,
+            11639700,
+            3143400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s226",
+          "kind": "body",
+          "max_chars": 160,
+          "sample": "― Irene M. Pepperberg",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 897.31,
+          "height_pt": 37.33,
+          "line_height": 1.14,
+          "box": [
+            273775,
+            5919475,
+            11639700,
+            717900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s227",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "They know more",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s228",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s233",
+          "kind": "title",
+          "max_chars": 158,
+          "sample": "DID YOU KNOW?",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            285900,
+            1587025,
+            11620200,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s234",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Did you know that a cat uses its whiskers as feelers to determine",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 407.84,
+          "height_pt": 211.61,
+          "line_height": 1.14,
+          "box": [
+            6482448,
+            2785825,
+            5423400,
+            2931300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s235",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Did you know that dogs can smell your feelings?\n\nDogs can pick up",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 414.48,
+          "height_pt": 211.61,
+          "line_height": 1.14,
+          "box": [
+            285900,
+            2796875,
+            5507700,
+            2931300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s236",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Cats & Dogs",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s237",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s242",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "CATS LOVE TO SLEEP.",
+          "font": "Arial",
+          "size_pt": 85.0,
+          "bold": false,
+          "width_pt": 482.72,
+          "height_pt": 128.44,
+          "line_height": 1.14,
+          "box": [
+            285975,
+            1599372,
+            6374400,
+            1875000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s243",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "A fifteen-year-old cat has probably spent ten years of its life s",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 482.72,
+          "height_pt": 205.38,
+          "line_height": 1.14,
+          "box": [
+            285975,
+            3272227,
+            6374400,
+            2852100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s245",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Cats",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s246",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s244",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            7131145,
+            1142175,
+            4774880,
+            5183051
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image10.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s255",
+          "kind": "title",
+          "max_chars": 158,
+          "sample": "CHARACTERISTICS",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            1161275,
+            11620200,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s256",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            766225,
+            3303262,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s257",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            4724150,
+            3303261,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s258",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            5562350,
+            5420516,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s259",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Something One",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            766225,
+            2531288,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s260",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Something Two",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            4724150,
+            2531288,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s261",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Something Four",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            5562350,
+            4648544,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s262",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 58.5,
+          "line_height": 1.14,
+          "box": [
+            1604425,
+            5420511,
+            3294600,
+            986700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s263",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Something Three",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 240.22,
+          "height_pt": 35.58,
+          "line_height": 1.14,
+          "box": [
+            1604425,
+            4648538,
+            3294600,
+            695700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s264",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Recap",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s265",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s266",
+          "kind": "photo",
+          "size": "1024x1536",
+          "aspect_ratio": "2:3",
+          "mask": "rect",
+          "box": [
+            9087125,
+            2092875,
+            2826326,
+            4263173
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 2:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image16.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s306",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "VERY INTERESTING FACTS!",
+          "font": "Arial",
+          "size_pt": 88.0,
+          "bold": false,
+          "width_pt": 897.31,
+          "height_pt": 223.54,
+          "line_height": 1.14,
+          "box": [
+            273700,
+            887050,
+            11639700,
+            3082800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s307",
+          "kind": "body",
+          "max_chars": 120,
+          "sample": "This is where you section ends. Duplicate this set of slides as m",
+          "font": "Arial",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 906.86,
+          "height_pt": 12.0,
+          "line_height": 1.14,
+          "box": [
+            202350,
+            6179800,
+            11760900,
+            381300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s308",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "End of section",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s309",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s310",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            152400,
+            3969650,
+            11760998,
+            2210150
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image17.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s318",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Something about this.",
+          "font": "Arial",
+          "size_pt": 40.0,
+          "bold": false,
+          "width_pt": 227.75,
+          "height_pt": 64.97,
+          "line_height": 1.14,
+          "box": [
+            563550,
+            2843435,
+            3136200,
+            1068900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s319",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Something about that.",
+          "font": "Arial",
+          "size_pt": 40.0,
+          "bold": false,
+          "width_pt": 227.75,
+          "height_pt": 64.97,
+          "line_height": 1.14,
+          "box": [
+            4535451,
+            2843523,
+            3136200,
+            1068900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s320",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Something about this.",
+          "font": "Arial",
+          "size_pt": 40.0,
+          "bold": false,
+          "width_pt": 227.72,
+          "height_pt": 64.97,
+          "line_height": 1.14,
+          "box": [
+            8507453,
+            2843523,
+            3135900,
+            1068900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s321",
+          "kind": "body",
+          "max_chars": 158,
+          "sample": "ADD YOUR TITLE HERE",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            1164875,
+            11620200,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s322",
+          "kind": "body",
+          "max_chars": 118,
+          "sample": "Far far away, behind the word mountains, far from the countries V",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 227.75,
+          "height_pt": 119.37,
+          "line_height": 1.14,
+          "box": [
+            563550,
+            4116988,
+            3136200,
+            1759800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s323",
+          "kind": "body",
+          "max_chars": 99,
+          "sample": "Far far away, behind the word mountains, far from the countries V",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 227.75,
+          "height_pt": 119.09,
+          "line_height": 1.14,
+          "box": [
+            4535353,
+            4120527,
+            3136200,
+            1756200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s324",
+          "kind": "body",
+          "max_chars": 99,
+          "sample": "Far far away, behind the word mountains, far from the countries V",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 227.75,
+          "height_pt": 119.09,
+          "line_height": 1.14,
+          "box": [
+            8507255,
+            4120527,
+            3136200,
+            1756200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s325",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Three columns",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s326",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Your presentation title.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s331",
+          "kind": "title",
+          "max_chars": 158,
+          "sample": "THIS IS OUR TEAM",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 895.78,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            1088675,
+            11620200,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s338",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Erika V.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 235.38,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            928653,
+            5108175,
+            3233100,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s339",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "John S.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 235.38,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            4483203,
+            5108175,
+            3233100,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s340",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Marie M.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 235.35,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            8037753,
+            5108175,
+            3232800,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s341",
+          "kind": "label",
+          "max_chars": 41,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 235.38,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            928650,
+            5578628,
+            3233100,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s342",
+          "kind": "label",
+          "max_chars": 41,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 235.38,
+          "height_pt": 40.8,
+          "line_height": 1.14,
+          "box": [
+            4483200,
+            5580142,
+            3233100,
+            762000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s343",
+          "kind": "label",
+          "max_chars": 41,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 235.38,
+          "height_pt": 40.8,
+          "line_height": 1.14,
+          "box": [
+            8037750,
+            5580142,
+            3233100,
+            762000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s344",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "The team",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s345",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s335",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            921148,
+            1928403,
+            3233100,
+            3233100
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image8.png",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s336",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            4475700,
+            1928387,
+            3233100,
+            3233100
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image6.png",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s337",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            8030250,
+            1928388,
+            3233100,
+            3233100
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image7.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 13,
+      "role": "body"
+    },
+    {
+      "source_slide": 15,
+      "text_slots": [
+        {
+          "id": "s356",
+          "kind": "title",
+          "max_chars": 158,
+          "sample": "THIS IS A TIMELINE",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 896.94,
+          "height_pt": 40.92,
+          "line_height": 1.14,
+          "box": [
+            278550,
+            1126775,
+            11634900,
+            763500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s357",
+          "kind": "number",
+          "max_chars": 8,
+          "sample": "1999",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 94.83,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            922100,
+            4038600,
+            1448100,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s358",
+          "kind": "label",
+          "max_chars": 34,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 49.5,
+          "line_height": 1.14,
+          "box": [
+            2499463,
+            2642463,
+            2743200,
+            872400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s359",
+          "kind": "number",
+          "max_chars": 8,
+          "sample": "2005",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 94.83,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            3147025,
+            4038600,
+            1448100,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s360",
+          "kind": "label",
+          "max_chars": 34,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 49.5,
+          "line_height": 1.14,
+          "box": [
+            4724397,
+            5550225,
+            2743200,
+            872400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s361",
+          "kind": "number",
+          "max_chars": 8,
+          "sample": "2015",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 94.83,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            5371950,
+            4038600,
+            1448100,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s362",
+          "kind": "label",
+          "max_chars": 34,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 49.5,
+          "line_height": 1.14,
+          "box": [
+            6949336,
+            2642463,
+            2743200,
+            872400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s363",
+          "kind": "number",
+          "max_chars": 8,
+          "sample": "2019",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 94.83,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            7596876,
+            4038600,
+            1448100,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s364",
+          "kind": "number",
+          "max_chars": 8,
+          "sample": "2022",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 94.83,
+          "height_pt": 28.59,
+          "line_height": 1.14,
+          "box": [
+            9821801,
+            4038600,
+            1448100,
+            606900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s365",
+          "kind": "label",
+          "max_chars": 34,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 49.5,
+          "line_height": 1.14,
+          "box": [
+            274538,
+            5550225,
+            2743200,
+            872400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s366",
+          "kind": "label",
+          "max_chars": 34,
+          "sample": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 49.5,
+          "line_height": 1.14,
+          "box": [
+            9044975,
+            5550225,
+            2743200,
+            872400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s367",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Timeline",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s368",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s369",
+          "kind": "label",
+          "max_chars": 17,
+          "sample": "Subtitle Two",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            2499463,
+            2206713,
+            2743200,
+            609600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s370",
+          "kind": "label",
+          "max_chars": 17,
+          "sample": "Subtitle Four",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            6949336,
+            2206713,
+            2743200,
+            609600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s371",
+          "kind": "label",
+          "max_chars": 17,
+          "sample": "Subtitle One",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            274550,
+            5062700,
+            2743200,
+            609600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s372",
+          "kind": "label",
+          "max_chars": 17,
+          "sample": "Subtitle Three",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            4722672,
+            5062700,
+            2743200,
+            609600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s373",
+          "kind": "label",
+          "max_chars": 17,
+          "sample": "Subtitle Five",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 196.8,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            9044975,
+            5062700,
+            2743200,
+            609600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 14,
+      "role": "body"
+    },
+    {
+      "source_slide": 18,
+      "text_slots": [
+        {
+          "id": "s429",
+          "kind": "body",
+          "max_chars": 86,
+          "sample": "THANK YOU!",
+          "font": "Prata",
+          "size_pt": 18.0,
+          "bold": true,
+          "width_pt": 491.75,
+          "height_pt": 48.73,
+          "line_height": 1.14,
+          "box": [
+            141000,
+            2503375,
+            6428093,
+            710335
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-newspaper/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s430",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "THANK YOU!",
+          "font": "Arial",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 60.0,
+          "line_height": 1.14,
+          "box": [
+            887673,
+            1953775,
+            5322600,
+            896700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s437",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Do you have any questions?\n\n\n555-111-222",
+          "font": "Arial",
+          "size_pt": 10.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 137.09,
+          "line_height": 1.14,
+          "box": [
+            887769,
+            3011800,
+            5322600,
+            1984800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s438",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Thank you",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            293400,
+            311950,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s439",
+          "kind": "label",
+          "max_chars": 35,
+          "sample": "Title of your presentation.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 399.91,
+          "height_pt": 26.09,
+          "line_height": 1.14,
+          "box": [
+            6590850,
+            312025,
+            5322600,
+            575100
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s440",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            6730225,
+            1395900,
+            4574100,
+            4574100
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image15.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 15,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "Abril Fatface": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Aldrich": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Homemade Apple": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Newsreader": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": "Prata",
+      "metric_approximation": false,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-newspaper/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    },
+    "Newsreader SemiBold": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": "Prata",
+      "metric_approximation": false,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-newspaper/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Poppins": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Sylfaen": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-newspaper/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Prata": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-newspaper/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    }
+  }
+}

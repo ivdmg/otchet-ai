@@ -17,9 +17,9 @@ from .catalog import CATALOG, VERSION, budget,quote_price,MATERIALS_BPS
 from .db import counter, limit
 from .models import (Attribution, AuthToken, BonusAccount, BonusEntry, DB, Document,
                      Job, Order, Refund, Reward, Session, User, now)
-from .schemas import Buy, Credentials, Draft, EmailInput, Plan, Register, Reset, TokenInput, ProfileInput,MaterialOptions
+from .schemas import Buy, Credentials, Draft, EmailInput, Plan, Register, Reset, TokenInput, ProfileInput,MaterialOptions, PresentationPlan, validate_plan
 from . import bonus, documents, payments
-from .providers import ProviderError, YooKassa, ai_provider
+from .providers import ProviderError, YooKassa, ai_provider, presentation_call_settings
 
 
 app = FastAPI(title='AI GostDoc вЂ” closed personal sandbox',version='0.1.0',
@@ -205,7 +205,8 @@ def catalog():
             'front_matter_included':True,'cashback_bps':cfg.CASHBACK_BPS,
             'mock_email':cfg.MOCK_EMAIL and cfg.APP_ENV == 'development',
             'materials_surcharge_bps':MATERIALS_BPS,
-            'payment_mode':'mock' if cfg.MOCK_PAYMENTS else 'disabled'}
+            'payment_mode':'mock' if cfg.MOCK_PAYMENTS else 'disabled',
+            'presentation':{'min_slides':10,'max_slides':30,'image_styles':['realistic','cartoon','graphic']}}
 
 
 @app.post('/api/v1/quote')
@@ -352,19 +353,23 @@ def claim_guest_plan(id: str,request: Request,user=Depends(current_user),db=Depe
 
 
 @app.put('/api/v1/documents/{id}/plan')
-def edit_plan(id: str,body: Plan,user=Depends(current_user),db=Depends(get_db)):
+def edit_plan(id: str,body: Plan | PresentationPlan,user=Depends(current_user),db=Depends(get_db)):
     doc = owned(db,Document,id,user)
     db.refresh(doc,with_for_update=True)
     if doc.state not in ('plan_ready','approved'):
         raise HTTPException(409,'plan_not_editable')
-    settings = {**doc.settings,'chapters':len(body.chapters)}
+    try:
+        plan = validate_plan(body.model_dump(), doc.doc_type, doc.settings.get('pages'))
+    except ValueError:
+        raise HTTPException(422,'invalid_plan_for_document_type') from None
+    settings = dict(doc.settings) if doc.doc_type == 'presentation' else {**doc.settings,'chapters':len(body.chapters)}
     try:
         Draft.model_validate(settings)
     except ValueError:
         raise HTTPException(422,'volume_too_small_for_structure') from None
     doc.settings = settings
     doc.state,doc.approved_plan,doc.approval_hash = 'plan_ready',None,None
-    doc.plan = body.model_dump()
+    doc.plan = plan
     db.commit()
     return {'plan':doc.plan}
 
@@ -393,7 +398,7 @@ def approve(id: str,user=Depends(current_user),db=Depends(get_db)):
         return {'approved_plan':doc.approved_plan,'approval_hash':doc.approval_hash,**quote_price(doc.doc_type,doc.settings)}
     if doc.state != 'plan_ready':
         raise HTTPException(409,'plan_not_ready')
-    doc.approved_plan = Plan.model_validate(doc.plan).model_dump()
+    doc.approved_plan = validate_plan(doc.plan,doc.doc_type,doc.settings.get('pages'))
     from datetime import datetime
     doc.title_data = {**(user.profile_data or {}), 'year':datetime.now().year}
     doc.approval_hash = hashlib.sha256(json.dumps({'settings':doc.settings,'plan':doc.approved_plan,'catalog':VERSION},sort_keys=True,ensure_ascii=False).encode()).hexdigest()
@@ -429,9 +434,26 @@ def buy(id: str,body: Buy,user=Depends(current_user),db=Depends(get_db)):
     settings = Draft.model_validate(doc.settings)
     tokens = budget(doc.doc_type,settings.pages,settings.include_materials)
     # Pure local token preflight: reject oversized inputs before payment/reserve.
-    for key,heading,_ in documents.pipeline(doc.approved_plan,doc.settings)[:-3]:
-        ai_provider().generate(doc.topic,doc.approved_plan['chapters'],heading,
-                        settings=documents.generation_settings(doc.settings,doc.approved_plan,key),preflight=True)
+    if doc.doc_type == 'presentation':
+        from .presentations import check_image_capacity,reusable_steps
+        from . import native_presentations
+        native=native_presentations.is_native(doc.settings)
+        layouts=native_presentations.select_layouts(doc.settings,doc.approved_plan) if native else None
+        tasks=native_presentations.image_tasks(doc.settings,doc.approved_plan) if native else [
+            {'key':f'image_{i+1}'} for i in range(settings.pages)]
+        cached=reusable_steps(db,doc)
+        remaining=sum(task['key'] not in cached for task in tasks)
+        if remaining:
+            if not cfg.IMAGE_API_KEY:
+                raise HTTPException(503,'image_key_missing')
+            check_image_capacity(db,remaining,doc.id)
+        for index, slide in enumerate(doc.approved_plan['slides']):
+            call_settings=presentation_call_settings(doc.settings,doc.approved_plan,index,layouts[index] if native else None)
+            ai_provider().generate(doc.topic,[],f'slide_{index+1}',settings=call_settings,preflight=True)
+    else:
+        for key,heading,_ in documents.pipeline(doc.approved_plan,doc.settings)[:-3]:
+            ai_provider().generate(doc.topic,doc.approved_plan['chapters'],heading,
+                            settings=documents.generation_settings(doc.settings,doc.approved_plan,key),preflight=True)
     reserve_budget(db,tokens)
     order = Order(document_id=id,user_id=user.id,method=body.method,amount=quote_price(doc.doc_type,doc.settings)['price_kopecks'],ai_budget=tokens)
     db.add(order)
@@ -511,6 +533,16 @@ def retry_document(id:str,user=Depends(current_user),db=Depends(get_db)):
     from .recovery import view
     if not view(job,doc,order)['can_retry']: raise HTTPException(409,'retry_unavailable')
     if job.state=='paused' and job.retry_at>now(): raise HTTPException(429,'retry_not_due')
+    if doc.doc_type=='presentation' and job.kind=='document':
+        from .presentations import check_image_capacity
+        from . import native_presentations
+        tasks=job.metrics.get('native_image_tasks')
+        if tasks is None:
+            tasks=native_presentations.image_tasks(doc.settings,doc.approved_plan) if native_presentations.is_native(doc.settings) else [
+                {'key':f'image_{i+1}'} for i in range(doc.settings['pages'])]
+        remaining=sum(task['key'] not in job.steps for task in tasks)
+        if remaining:
+            check_image_capacity(db,remaining,doc.id)
     if job.kind=='plan':
         reserve_budget(db,7000);job.budget+=7000;job.model=cfg.ai_model
     job.manual_retries+=1
@@ -587,7 +619,7 @@ def delivery(id: str,format: str,inline: bool=False,user=Depends(current_user),d
         raise HTTPException(410,'delivery_expired')
     if doc.state != 'completed' or not doc.file_hash or not doc.pdf_hash:
         raise HTTPException(409,'delivery_not_ready')
-    if format not in ('pdf','docx'):
+    if format not in (('pdf','pptx') if doc.doc_type == 'presentation' else ('pdf','docx')):
         raise HTTPException(404,'unknown_format')
     try:
         data = documents.read_pdf(doc) if format == 'pdf' else documents.read(doc)
@@ -598,7 +630,8 @@ def delivery(id: str,format: str,inline: bool=False,user=Depends(current_user),d
     name = documents.download_name(doc, format)
     disposition = ('inline' if inline and format=='pdf' else 'attachment')+'; filename="document.'+format+'"'
     return Response(data,media_type='application/pdf' if format=='pdf' else
-                    'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+                    ('application/vnd.openxmlformats-officedocument.presentationml.presentation' if format=='pptx' else
+                     'application/vnd.openxmlformats-officedocument.wordprocessingml.document'),
                     headers={'Content-Disposition': disposition+"; filename*=UTF-8''"+quote(name)})
 
 

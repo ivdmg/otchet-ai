@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/lucide-icons/lucide",
+  "commit": "bc3f40176b3c9a1a1a926652a1c4de414d8d6356",
+  "license": "ISC; see LICENSE.txt",
+  "icons": [
+    "target.svg",
+    "sparkles.svg",
+    "layers.svg",
+    "circle-check.svg",
+    "check.svg",
+    "chart-no-axes-combined.svg",
+    "lightbulb.svg",
+    "workflow.svg",
+    "arrow-up-right.svg",
+    "leaf.svg",
+    "compass.svg",
+    "zap.svg",
+    "globe.svg",
+    "move-up-right.svg"
+  ]
+}

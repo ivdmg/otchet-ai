@@ -1,0 +1,3080 @@
+{
+  "id": "native-medical",
+  "name": "Контрастный обзор",
+  "service_slides": [
+    2,
+    21,
+    22,
+    23,
+    24
+  ],
+  "exclude_slides": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "cover_slide": 1,
+  "closing_slide": 20,
+  "data_slides": [
+    15,
+    16,
+    17
+  ],
+  "semantic_keywords": [
+    "медицина",
+    "здоровье",
+    "вирус",
+    "биология"
+  ],
+  "vector_slide_policy": {
+    "1": "virus-specific graphics, not generic; replace/hide on unrelated topic",
+    "7": "symptom pictograms; retain only matching medical meaning",
+    "8": "transmission pictograms; retain only matching medical meaning",
+    "12": "hygiene pictograms; retain only matching medical meaning",
+    "17": "editable geographic map with fake source data: excluded from generic output",
+    "18": "video-loop/media demo: excluded",
+    "19": "break/timer demo: excluded",
+    "21-23": "medical and generic vector icon libraries: service only"
+  },
+  "notes": "Ubuntu, бело-красно-чёрная схема. Служебные21–24 содержат иконки и источники. Примерные данные2020 и карта17 не должны попадать в выдачу. Вирусы/медицинские пиктограммы условны по смыслу, не сохранять для произвольных тем.",
+  "fonts": [
+    "Ubuntu"
+  ],
+  "colors": [
+    "353536",
+    "FFFFFF",
+    "006AF0",
+    "A93332",
+    "FF0000",
+    "000102",
+    "011627",
+    "07090A",
+    "262934",
+    "ECA7B0",
+    "A4A3A4",
+    "44546A"
+  ],
+  "body_slides": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [],
+  "branding_shape_ids": {},
+  "branding_media": [
+    "ppt/media/image70.png"
+  ],
+  "semantic_media": {
+    "ppt/media/image2.png": [
+      "вирус",
+      "инфекц",
+      "коронавирус",
+      "covid",
+      "virus",
+      "эпидем",
+      "пандем"
+    ],
+    "ppt/media/image3.png": [
+      "вирус",
+      "инфекц",
+      "коронавирус",
+      "covid",
+      "virus",
+      "эпидем",
+      "пандем"
+    ],
+    "ppt/media/image17.png": [
+      "вирус",
+      "инфекц",
+      "коронавирус",
+      "covid",
+      "virus",
+      "эпидем",
+      "пандем"
+    ],
+    "ppt/media/image29.png": [
+      "вирус",
+      "инфекц",
+      "коронавирус",
+      "covid",
+      "virus",
+      "эпидем",
+      "пандем"
+    ],
+    "ppt/media/image30.png": [
+      "вирус",
+      "инфекц",
+      "коронавирус",
+      "covid",
+      "virus",
+      "эпидем",
+      "пандем"
+    ],
+    "ppt/media/image6.png": [
+      "дых",
+      "легк",
+      "лёгк",
+      "пневмон",
+      "breath",
+      "lung"
+    ],
+    "ppt/media/image8.png": [
+      "температур",
+      "лихорад",
+      "жар",
+      "fever",
+      "симптом"
+    ],
+    "ppt/media/image11.png": [
+      "каш",
+      "капель",
+      "передач",
+      "респиратор",
+      "cough",
+      "droplet"
+    ],
+    "ppt/media/image13.png": [
+      "симптом",
+      "насмор",
+      "выделен",
+      "nose"
+    ],
+    "ppt/media/image15.png": [
+      "маск",
+      "защит",
+      "профилакти",
+      "предотвращ",
+      "mask",
+      "protect"
+    ],
+    "ppt/media/image19.png": [
+      "маск",
+      "защит",
+      "профилакти",
+      "предотвращ",
+      "mask",
+      "protect"
+    ],
+    "ppt/media/image21.png": [
+      "мыл",
+      "рук",
+      "гигиен",
+      "wash",
+      "soap"
+    ],
+    "ppt/media/image31.png": [
+      "смерт",
+      "леталь",
+      "death",
+      "mortality"
+    ],
+    "ppt/media/image33.png": [
+      "пандем",
+      "глобал",
+      "распростран",
+      "эпидем",
+      "pandemic"
+    ],
+    "ppt/media/image36.png": [
+      "симптом",
+      "инфекц",
+      "заболев",
+      "illness"
+    ],
+    "ppt/media/image38.png": [
+      "больниц",
+      "медицин",
+      "госпитал",
+      "hospital"
+    ],
+    "ppt/media/image40.png": [
+      "безопас",
+      "защит",
+      "предотвращ",
+      "risk",
+      "профилакти"
+    ],
+    "ppt/media/image42.png": [
+      "госпитал",
+      "стационар",
+      "терап",
+      "лечен",
+      "patient"
+    ],
+    "ppt/media/image44.png": [
+      "контакт",
+      "прикоснов",
+      "гигиен",
+      "face",
+      "touch"
+    ],
+    "ppt/media/image46.png": [
+      "дезинф",
+      "санитар",
+      "поверхност",
+      "disinfect"
+    ],
+    "ppt/media/image48.png": [
+      "диагност",
+      "выявлен",
+      "тестир",
+      "исследован",
+      "test",
+      "diagnos"
+    ],
+    "ppt/media/image50.png": [
+      "каш",
+      "капель",
+      "респиратор",
+      "cough"
+    ],
+    "ppt/media/image52.png": [
+      "медсестр",
+      "врач",
+      "медицин",
+      "помощь",
+      "персонал"
+    ],
+    "ppt/media/image54.png": [
+      "скор",
+      "неотлож",
+      "транспорт",
+      "ambulance"
+    ],
+    "ppt/media/image56.png": [
+      "карантин",
+      "изоляц",
+      "quarant"
+    ],
+    "ppt/media/image58.png": [
+      "мыть",
+      "рук",
+      "гигиен",
+      "wash"
+    ],
+    "ppt/media/image60.png": [
+      "животн",
+      "летуч",
+      "зооноз",
+      "animal",
+      "bat"
+    ],
+    "ppt/media/image62.png": [
+      "гигиен",
+      "бумаг",
+      "санитар",
+      "toilet"
+    ],
+    "ppt/media/image64.png": [
+      "протокол",
+      "анамнез",
+      "запис",
+      "медицин",
+      "record"
+    ],
+    "ppt/media/image66.png": [
+      "лекар",
+      "медикамент",
+      "терап",
+      "лечен",
+      "medicine"
+    ],
+    "ppt/media/image68.png": [
+      "насмор",
+      "чих",
+      "симптом",
+      "sneez"
+    ]
+  },
+  "font_fallbacks": {},
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "ae9a0b1e4cbfbc654bb4189694358d5c3757bb190a08f3cc553cd7e9ce6762a2",
+  "slide_count": 24,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [
+    "Source instruction slide references Creative Commons Attribution4.0/Slidecore. Keep original terms and resource credits in raw/internal source metadata."
+  ],
+  "source_file": "coronavirus-covid-19.pptx",
+  "fingerprint": "6b2821661a58d7d52c947c01e9c6eaf806772d17685451df6b9bcfdecd5eb0b2",
+  "dimensions": [
+    12192000,
+    6858000
+  ],
+  "working_source_slides": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    20
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "COVID-19",
+          "font": "Ubuntu",
+          "size_pt": 76.0,
+          "bold": true,
+          "width_pt": 413.46,
+          "height_pt": 92.16,
+          "line_height": 1.14,
+          "box": [
+            6890748,
+            2135006,
+            5433826,
+            1261884
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 37,
+          "sample": "Coronavirus free presentation template",
+          "font": "Ubuntu",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 288.39,
+          "height_pt": 58.23,
+          "line_height": 1.14,
+          "box": [
+            7003588,
+            3580639,
+            3845459,
+            830997
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s13",
+          "kind": "label",
+          "max_chars": 36,
+          "sample": "CORONAVIRUS / COVID-19",
+          "font": "Ubuntu",
+          "size_pt": 14.0,
+          "bold": true,
+          "width_pt": 413.46,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            6890748,
+            1673339,
+            5433826,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s5",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            12192000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image1.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "INDEX",
+          "font": "Ubuntu",
+          "size_pt": 60.0,
+          "bold": true,
+          "width_pt": 287.27,
+          "height_pt": 72.77,
+          "line_height": 1.14,
+          "box": [
+            -338614,
+            3826886,
+            3831220,
+            1015663
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 57,
+          "sample": "Here you can write a small text about the topic.",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 221.32,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            3905216,
+            1574026,
+            2993606,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Introduction",
+          "font": "Ubuntu",
+          "size_pt": 24.0,
+          "bold": true,
+          "width_pt": 247.26,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            3905216,
+            1008656,
+            3323084,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s21",
+          "kind": "label",
+          "max_chars": 18,
+          "sample": "COVID - 19",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 196.9,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            -441854,
+            4216605,
+            2683482,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s22",
+          "kind": "body",
+          "max_chars": 57,
+          "sample": "Here you can write a small text about the recommendations to foll",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 221.32,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            3905216,
+            3393038,
+            2993606,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s23",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Recommendations",
+          "font": "Ubuntu",
+          "size_pt": 24.0,
+          "bold": true,
+          "width_pt": 247.26,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            3905215,
+            2827668,
+            3323085,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s24",
+          "kind": "body",
+          "max_chars": 57,
+          "sample": "Here you can write a small text about situation reports",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 221.32,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            3905216,
+            5233413,
+            2993606,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s25",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Facts and Data",
+          "font": "Ubuntu",
+          "size_pt": 24.0,
+          "bold": true,
+          "width_pt": 247.26,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            3905215,
+            4668043,
+            3323085,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s31",
+          "kind": "photo",
+          "size": "1024x1536",
+          "aspect_ratio": "2:3",
+          "mask": "rect",
+          "box": [
+            7781564,
+            2069,
+            4410436,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 2:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image2.png",
+          "reuse_keywords": [
+            "вирус",
+            "инфекц",
+            "коронавирус",
+            "covid",
+            "virus",
+            "эпидем",
+            "пандем"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "Introduction",
+          "font": "Ubuntu",
+          "size_pt": 44.0,
+          "bold": true,
+          "width_pt": 344.69,
+          "height_pt": 53.39,
+          "line_height": 1.14,
+          "box": [
+            1284903,
+            2842674,
+            4560424,
+            769441
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s22",
+          "kind": "body",
+          "max_chars": 81,
+          "sample": "Here you can write a small introduction about the topic.",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 274.27,
+          "height_pt": 54.23,
+          "line_height": 1.14,
+          "box": [
+            1424523,
+            4176215,
+            3666092,
+            780214
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s17",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            6635657,
+            1645875,
+            4768217,
+            3932479
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image3.png",
+          "reuse_keywords": [
+            "вирус",
+            "инфекц",
+            "коронавирус",
+            "covid",
+            "virus",
+            "эпидем",
+            "пандем"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Coronaviruses are a large family of viruses which may cause illne",
+          "font": "Ubuntu",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 762.5,
+          "height_pt": 130.16,
+          "line_height": 1.14,
+          "box": [
+            1162679,
+            4074825,
+            9866641,
+            1744452
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 41,
+          "sample": "What is a Coronavirus?",
+          "font": "Ubuntu",
+          "size_pt": 36.0,
+          "bold": true,
+          "width_pt": 945.6,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            0,
+            3105834,
+            12192000,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            2832370,
+            0,
+            6527260,
+            2320119
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image4.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "COVID-19 is the infectious disease caused by the most recently di",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 262.75,
+          "height_pt": 149.74,
+          "line_height": 1.14,
+          "box": [
+            797502,
+            2863643,
+            3519855,
+            1993174
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "What is COVID-19 ?",
+          "font": "Ubuntu",
+          "size_pt": 36.0,
+          "bold": true,
+          "width_pt": 235.41,
+          "height_pt": 87.31,
+          "line_height": 1.14,
+          "box": [
+            797502,
+            1386382,
+            3172613,
+            1200329
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "label",
+          "max_chars": 32,
+          "sample": "Source: World Health Organization",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 247.26,
+          "height_pt": 14.61,
+          "line_height": 1.14,
+          "box": [
+            797502,
+            5342024,
+            3323085,
+            276999
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s13",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            6096000,
+            0,
+            6096000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image5.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s63",
+          "kind": "label",
+          "max_chars": 5,
+          "sample": "Cough",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 54.38,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            1269418,
+            3027518,
+            873536,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s64",
+          "kind": "label",
+          "max_chars": 27,
+          "sample": "Difficulty Breathing",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 142.05,
+          "height_pt": 38.85,
+          "line_height": 1.14,
+          "box": [
+            439246,
+            4510309,
+            1986871,
+            584775
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s65",
+          "kind": "label",
+          "max_chars": 4,
+          "sample": "Fever",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 49.47,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            8978385,
+            2359155,
+            811194,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s66",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "Muscle Pain",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 80.41,
+          "height_pt": 38.85,
+          "line_height": 1.14,
+          "box": [
+            9536417,
+            4767185,
+            1204065,
+            584775
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s94",
+          "kind": "title",
+          "max_chars": 41,
+          "sample": "What are the symptoms of COVID-19?",
+          "font": "Ubuntu",
+          "size_pt": 36.0,
+          "bold": true,
+          "width_pt": 945.6,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            0,
+            633629,
+            12191999,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s78",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            2635088,
+            4513169,
+            685928,
+            685928
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image6.png",
+          "reuse_keywords": [
+            "дых",
+            "легк",
+            "лёгк",
+            "пневмон",
+            "breath",
+            "lung"
+          ]
+        },
+        {
+          "id": "s79",
+          "kind": "illustration",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            8138123,
+            2132627,
+            840262,
+            703077
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image8.png",
+          "reuse_keywords": [
+            "температур",
+            "лихорад",
+            "жар",
+            "fever",
+            "симптом"
+          ]
+        },
+        {
+          "id": "s8",
+          "kind": "vector",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "rect",
+          "box": [
+            4469336,
+            2198966,
+            2618401,
+            4659034
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 9:16 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        },
+        {
+          "id": "s62",
+          "kind": "vector",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "rect",
+          "box": [
+            2319805,
+            2781790,
+            609573,
+            777963
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 3:4 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        },
+        {
+          "id": "s80",
+          "kind": "vector",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            8479443,
+            4705377,
+            788672,
+            739136
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 1:1 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "How does COVID-19 spread?",
+          "font": "Ubuntu",
+          "size_pt": 36.0,
+          "bold": true,
+          "width_pt": 364.48,
+          "height_pt": 87.31,
+          "line_height": 1.14,
+          "box": [
+            797502,
+            878110,
+            4811728,
+            1200329
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 59,
+          "sample": "Between people who are in close contact with one another.",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 223.44,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            2098367,
+            2895013,
+            3020603,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "label",
+          "max_chars": 26,
+          "sample": "Person to person",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 262.05,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            2098368,
+            2500648,
+            3510862,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 89,
+          "sample": "Through respiratory droplets produced when an infected person cou",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 223.44,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            2098367,
+            4068720,
+            3020603,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "label",
+          "max_chars": 26,
+          "sample": "Respiratory droplets",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 262.05,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            2098368,
+            3674355,
+            3510862,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s15",
+          "kind": "body",
+          "max_chars": 89,
+          "sample": "Some recent studies have suggested that COVID-19 may be spread by",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 223.44,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            2098367,
+            5601637,
+            3020603,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "label",
+          "max_chars": 27,
+          "sample": "Without symptoms",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 277.28,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            2098368,
+            5207272,
+            3704374,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            4240628,
+            0,
+            7951370,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image10.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s30",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            1133650,
+            2666498,
+            491175,
+            456907
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image11.png",
+          "reuse_keywords": [
+            "каш",
+            "капель",
+            "передач",
+            "респиратор",
+            "cough",
+            "droplet"
+          ]
+        },
+        {
+          "id": "s31",
+          "kind": "illustration",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "rect",
+          "box": [
+            1165852,
+            3975718,
+            364722,
+            499804
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 3:4 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image13.png",
+          "reuse_keywords": [
+            "симптом",
+            "насмор",
+            "выделен",
+            "nose"
+          ]
+        },
+        {
+          "id": "s32",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            1142867,
+            5438982,
+            456413,
+            468424
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image15.png",
+          "reuse_keywords": [
+            "маск",
+            "защит",
+            "профилакти",
+            "предотвращ",
+            "mask",
+            "protect"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 67,
+          "sample": "Some patients may have aches and pains, nasal congestion, sore th",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 169.36,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            617629,
+            4485165,
+            2333784,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "label",
+          "max_chars": 19,
+          "sample": "Other Symtoms",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 203.22,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            187681,
+            4098441,
+            2763732,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 41,
+          "sample": "Some facts about the COVID-19",
+          "font": "Ubuntu",
+          "size_pt": 36.0,
+          "bold": true,
+          "width_pt": 945.6,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            0,
+            633629,
+            12191999,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s22",
+          "kind": "body",
+          "max_chars": 86,
+          "sample": "Most people (about 80%) recover from the disease without needing ",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 161.48,
+          "height_pt": 58.23,
+          "line_height": 1.14,
+          "box": [
+            9340657,
+            2431001,
+            2233711,
+            830997
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s23",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Recovery",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 161.48,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            9340657,
+            2044277,
+            2233711,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s33",
+          "kind": "body",
+          "max_chars": 86,
+          "sample": "Around 1 out of every 5 people who gets COVID-19 becomes seriousl",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 161.48,
+          "height_pt": 58.23,
+          "line_height": 1.14,
+          "box": [
+            9340657,
+            4495545,
+            2233711,
+            830997
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s34",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "1 out of every 5",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 161.48,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            9340657,
+            4108821,
+            2233711,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s38",
+          "kind": "body",
+          "max_chars": 70,
+          "sample": "Most common symptoms of COVID-19 are fever, dry cough, and tiredn",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 178.23,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            504967,
+            2431001,
+            2446446,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s39",
+          "kind": "label",
+          "max_chars": 19,
+          "sample": "Common Symtoms",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 203.22,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            187681,
+            2044277,
+            2763732,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            2147774,
+            1877564,
+            7896449,
+            4441753
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image17.png",
+          "reuse_keywords": [
+            "вирус",
+            "инфекц",
+            "коронавирус",
+            "covid",
+            "virus",
+            "эпидем",
+            "пандем"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Recommendations",
+          "font": "Ubuntu",
+          "size_pt": 42.0,
+          "bold": true,
+          "width_pt": 395.95,
+          "height_pt": 50.96,
+          "line_height": 1.14,
+          "box": [
+            1284902,
+            2842674,
+            5211431,
+            738664
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s22",
+          "kind": "body",
+          "max_chars": 97,
+          "sample": "Here you can write a small introduction about the recommendations",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 322.63,
+          "height_pt": 54.23,
+          "line_height": 1.14,
+          "box": [
+            1424522,
+            4176215,
+            4280241,
+            780214
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            6337086,
+            788940,
+            5854914,
+            4672787
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image18.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Stay aware of the latest information on the COVID-19 outbreak, av",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 317.19,
+          "height_pt": 127.93,
+          "line_height": 1.14,
+          "box": [
+            7307485,
+            3676858,
+            4211225,
+            1716175
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 64,
+          "sample": "How can we protect others and ourselves if we don't know who is i",
+          "font": "Ubuntu",
+          "size_pt": 32.0,
+          "bold": true,
+          "width_pt": 336.89,
+          "height_pt": 155.17,
+          "line_height": 1.14,
+          "box": [
+            7307485,
+            1366897,
+            4461435,
+            2062103
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s5",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            1707525,
+            1736203,
+            3183038,
+            3379807
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image19.png",
+          "reuse_keywords": [
+            "маск",
+            "защит",
+            "профилакти",
+            "предотвращ",
+            "mask",
+            "protect"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 29,
+          "sample": "Keep Calm",
+          "font": "Ubuntu",
+          "size_pt": 45.0,
+          "bold": true,
+          "width_pt": 838.39,
+          "height_pt": 54.6,
+          "line_height": 1.14,
+          "box": [
+            797501,
+            486488,
+            10830392,
+            784830
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 102,
+          "sample": "Wash your hands often with soap and water for at least 20 seconds",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 258.93,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            2057352,
+            2649353,
+            3471250,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "label",
+          "max_chars": 23,
+          "sample": "Wash your hands often",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 241.49,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            2057352,
+            2254988,
+            3249807,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 110,
+          "sample": "Put distance between yourself and other people. Remember that som",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 276.8,
+          "height_pt": 43.69,
+          "line_height": 1.14,
+          "box": [
+            2057351,
+            4009724,
+            3698295,
+            646331
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 68,
+          "sample": "These droplets can land on objects and surfaces around the person",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 258.93,
+          "height_pt": 29.15,
+          "line_height": 1.14,
+          "box": [
+            2057352,
+            5582185,
+            3471250,
+            461665
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s15",
+          "kind": "label",
+          "max_chars": 23,
+          "sample": "Avoid close contact",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 241.49,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            2057352,
+            3615360,
+            3249807,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "label",
+          "max_chars": 23,
+          "sample": "Cover your mouth",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 241.49,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            2057352,
+            5210749,
+            3249807,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s20",
+          "kind": "body",
+          "max_chars": 83,
+          "sample": "And follow these recommendations",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 838.39,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            797500,
+            1327129,
+            10830391,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            12192000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image20.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s48",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            1095003,
+            2314969,
+            720224,
+            754521
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image21.png",
+          "reuse_keywords": [
+            "мыл",
+            "рук",
+            "гигиен",
+            "wash",
+            "soap"
+          ]
+        },
+        {
+          "id": "s60",
+          "kind": "vector",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "rect",
+          "box": [
+            937191,
+            3615360,
+            814124,
+            1040695
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 3:4 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        },
+        {
+          "id": "s75",
+          "kind": "vector",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            962168,
+            5142001,
+            831946,
+            863640
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 1:1 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 68,
+          "sample": "How can we protect others and ourselves if we don't know who is i",
+          "font": "Ubuntu",
+          "size_pt": 32.0,
+          "bold": true,
+          "width_pt": 688.05,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            1635456,
+            633629,
+            8921087,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 93,
+          "sample": "Practicing hand and respiratory hygiene is important at ALL times",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 175.31,
+          "height_pt": 58.23,
+          "line_height": 1.14,
+          "box": [
+            3253051,
+            3035261,
+            2409339,
+            830997
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Hygiene",
+          "font": "Ubuntu",
+          "size_pt": 20.0,
+          "bold": true,
+          "width_pt": 178.65,
+          "height_pt": 24.3,
+          "line_height": 1.14,
+          "box": [
+            3253051,
+            2513118,
+            2451712,
+            400110
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s39",
+          "kind": "body",
+          "max_chars": 86,
+          "sample": "When possible maintain at least a 1 metre (3 feet) distance betwe",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 162.11,
+          "height_pt": 58.23,
+          "line_height": 1.14,
+          "box": [
+            8631072,
+            3035261,
+            2241621,
+            830997
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s40",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Social Distance",
+          "font": "Ubuntu",
+          "size_pt": 20.0,
+          "bold": true,
+          "width_pt": 178.65,
+          "height_pt": 24.3,
+          "line_height": 1.14,
+          "box": [
+            8631072,
+            2513118,
+            2451712,
+            400110
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s45",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "The use of face masks in public may serve as a means of source co",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 162.11,
+          "height_pt": 72.77,
+          "line_height": 1.14,
+          "box": [
+            3253051,
+            5131543,
+            2241621,
+            1015663
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s46",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "Face masks",
+          "font": "Ubuntu",
+          "size_pt": 20.0,
+          "bold": true,
+          "width_pt": 153.37,
+          "height_pt": 24.3,
+          "line_height": 1.14,
+          "box": [
+            3253051,
+            4587578,
+            2130712,
+            400110
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s51",
+          "kind": "body",
+          "max_chars": 97,
+          "sample": "Wearing a mask is unlikely to be of any benefit if you are not si",
+          "font": "Ubuntu",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 184.08,
+          "height_pt": 58.23,
+          "line_height": 1.14,
+          "box": [
+            8631072,
+            5109721,
+            2520758,
+            830997
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s52",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Disposable gloves",
+          "font": "Ubuntu",
+          "size_pt": 20.0,
+          "bold": true,
+          "width_pt": 178.65,
+          "height_pt": 24.3,
+          "line_height": 1.14,
+          "box": [
+            8631072,
+            4587578,
+            2451712,
+            400110
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s69",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            6345617,
+            2468138,
+            1395310,
+            1379962
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image23.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s79",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            1036638,
+            2468138,
+            1395310,
+            1379962
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image26.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s38",
+          "kind": "vector",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            803485,
+            1198619,
+            679331,
+            679242
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 1:1 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        },
+        {
+          "id": "s98",
+          "kind": "vector",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            10504160,
+            1282231,
+            648562,
+            648477
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 1:1 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Situation Reports",
+          "font": "Ubuntu",
+          "size_pt": 44.0,
+          "bold": true,
+          "width_pt": 395.95,
+          "height_pt": 53.39,
+          "line_height": 1.14,
+          "box": [
+            1284902,
+            2842674,
+            5211431,
+            769441
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 97,
+          "sample": "Here you can write a small introduction about situation reports",
+          "font": "Ubuntu",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 322.63,
+          "height_pt": 54.23,
+          "line_height": 1.14,
+          "box": [
+            1424522,
+            4176215,
+            4280241,
+            780214
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            7132731,
+            1637146,
+            4170060,
+            4184207
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image27.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 13,
+      "role": "body"
+    },
+    {
+      "source_slide": 20,
+      "text_slots": [
+        {
+          "id": "s83",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Thank you",
+          "font": "Ubuntu",
+          "size_pt": 80.0,
+          "bold": true,
+          "width_pt": 945.6,
+          "height_pt": 97.01,
+          "line_height": 1.14,
+          "box": [
+            13648,
+            1297512,
+            12192000,
+            1323439
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s84",
+          "kind": "body",
+          "max_chars": 85,
+          "sample": "PRESENTATION",
+          "font": "Ubuntu",
+          "size_pt": 14.0,
+          "bold": true,
+          "width_pt": 938.08,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            109182,
+            2849125,
+            12096466,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s85",
+          "kind": "body",
+          "max_chars": 85,
+          "sample": "END",
+          "font": "Ubuntu",
+          "size_pt": 14.0,
+          "bold": true,
+          "width_pt": 938.08,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            109182,
+            966380,
+            12096466,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "vector",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            -3,
+            3777785,
+            12192000,
+            3110966
+          ],
+          "prompt_hint": "Flat vector style illustration matching the source palette, 16:9 composition, showing this slide concept. No text.",
+          "reuse_keywords": [
+            "медицина",
+            "здоровье",
+            "вирус",
+            "биология"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 14,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri Light": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Consolas": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Ebrima": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Javanese Text": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Leelawadee UI": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MS PGothic": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft JhengHei": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft New Tai Lue": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Tai Le": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Myanmar Text": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nirmala UI": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Phagspa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Roboto Light": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Roboto Th": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Segoe UI": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Sylfaen": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Ubuntu": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "游ゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "游ゴシック Light": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "等线": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "等线 Light": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-medical/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    }
+  }
+}

@@ -83,3 +83,19 @@ docs/backend/evidence/
 !Tasks/
 !Tasks/**/*.md
 !docs/backend/*.md
+
+# Presentation handoff and per-template operating guides are intentional sources.
+!presentation-templates/HANDOFF.md
+!presentation-templates/processed/*/GUIDE.md
+
+# Local credentials and signing material must never be published.
+.envrc
+*.pem
+*.p12
+*.pfx
+.credentials/
+secrets/
+*.key
+*.keystore
+credentials*.json
+*service-account*.json

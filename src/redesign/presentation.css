@@ -1,0 +1,88 @@
+/* Presentation controls reuse the existing workspace surfaces and typography. */
+.work-type-picker-with-presentation .presentation-type-option { grid-column: 1 / -1; min-height: 54px; }
+.image-style-picker { border: 0; padding: 0; margin: 0 0 24px; min-width: 0; }
+.image-style-picker legend { margin-bottom: 12px; font-size: 12px; font-weight: 600; }
+.presentation-styles { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; }
+.presentation-styles button { text-align: left; border: 1px solid var(--line); border-radius: 5px; padding: 15px 12px; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.presentation-styles button.selected { border-color: var(--accent); background: var(--paper-200); }
+.presentation-styles strong { font-size: 12px; font-weight: 500; }
+.presentation-styles small { font-size: 10px; line-height: 1.5; color: var(--ink-500); }
+.slide-plan-description { padding: 0 0 5px 35px; }
+.slide-plan-description label { display: block; font-size: 10px; color: var(--ink-500); margin-bottom: 7px; }
+.slide-plan-description textarea { display: block; width: 100%; resize: vertical; border: 1px solid var(--line); border-radius: 5px; background: transparent; padding: 11px; font: inherit; font-size: 12px; color: inherit; min-height: 60px; line-height: 1.6; }
+.slide-plan-description textarea:focus { outline: 1px solid var(--accent); }
+.slide-plan-block .chapter-heading { margin-bottom: 10px; }
+.presentation-outline > .quiet-note { margin: 0 0 20px; }
+@media (max-width: 700px) { .type-switch { flex-wrap: wrap; } .presentation-styles { grid-template-columns: 1fr; } .presentation-styles button { padding: 12px 14px; } .slide-plan-description { padding-left: 0; } }
+@media (min-width: 1001px) { .pricing-carousel .pricing-grid { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+@media (min-width: 701px) and (max-width: 1000px) { .pricing-carousel .pricing-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+/* Uploaded PPTX previews retain each slide's original aspect ratio. */
+.presentation-template-picker { min-width: 0; margin: 4px 0 25px; }
+.template-picker-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
+.template-picker-heading h3 { margin: 0 0 7px; font-size: 12px; font-weight: 600; }
+.template-picker-heading p { max-width: 360px; margin: 0; color: var(--ink-500); font-size: 11px; line-height: 1.65; }
+.template-carousel-controls { display: flex; gap: 4px; flex-shrink: 0; }
+.template-carousel-controls .icon-button { min-width: 36px; min-height: 36px; }
+.template-carousel { display: flex; gap: 13px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--line) transparent; padding: 3px 3px 12px; scroll-padding-inline: 3px; }
+.template-card { position: relative; flex: 0 0 min(260px,80%); min-width: 0; scroll-snap-align: start; border: 1px solid var(--line); border-radius: 9px; background: var(--paper-100); overflow: hidden; }
+.template-card.is-selected { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.template-open { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--paper-200); color: inherit; cursor: pointer; }
+.template-open > img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; }
+.template-open:disabled { cursor: default; }
+.template-auto-cover { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 19px; width: 100%; aspect-ratio: 16/9; text-align: left; background: linear-gradient(125deg,#16231f,#31433a); color: #f1eee5; }
+.template-auto-cover > svg { color: #e2a56b; flex-shrink: 0; }
+.template-auto-cover > strong { font-size: 20px; font-weight: 500; line-height: 1.15; letter-spacing: -.03em; }
+.template-auto-cover > span { font-size: 8px; letter-spacing: .13em; color: #d3ddce; }
+.template-select { position: absolute; top: 9px; right: 9px; display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #ffffff8c; color: transparent; background: #10151d90; border-radius: 50%; cursor: pointer; }
+.template-select[aria-pressed="true"] { background: var(--button-bg); border-color: #ffffff9e; color: #fff; }
+.template-select:hover { color: #fff; background: #10151ddd; }
+.template-select:disabled { cursor: default; }
+.template-card-copy { display: block; padding: 14px 13px 15px; text-align: left; background: var(--paper-100); }
+.template-card-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.template-card-title strong { font-size: 12px; font-weight: 600; }
+.template-palette { display: flex; gap: 3px; }
+.template-palette i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid #8a8a8a50; }
+.template-card-description { display: block; margin: 8px 0 0; font-size: 10px; line-height: 1.65; color: var(--ink-500); min-height: 33px; }
+.template-selection-status { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; margin: 10px 0 0; font-size: 10px; line-height: 1.6; color: var(--ink-700); }
+.template-selection-status > svg { color: var(--accent); }
+.template-selection-status > span { color: var(--ink-500); }
+.template-dialog-overlay { background: #080b12ba; backdrop-filter: blur(6px); }
+.dialog-content.template-dialog { display: flex; flex-direction: column; width: min(1120px,calc(100% - 40px)); height: min(1000px,calc(100dvh - 40px)); padding: 0; overflow: hidden; border-radius: 14px; color: var(--text); }
+.template-dialog-header { flex-shrink: 0; padding: 22px 24px 18px; border-bottom: 1px solid var(--line); background: var(--background); }
+.template-dialog-heading { display: flex; align-items: center; gap: 18px; }
+.template-dialog-title { min-width: 0; flex: 1; }
+.template-dialog-eyebrow { display: block; font-size: 9px; letter-spacing: .13em; color: var(--ink-500); margin-bottom: 8px; }
+.template-dialog-heading h2 { font-size: 25px; line-height: 1.2; margin: 0; letter-spacing: -.03em; overflow-wrap: anywhere; }
+.template-dialog-heading .icon-button { width: 42px; min-width: 42px; height: 42px; flex-shrink: 0; }
+.template-dialog-action { flex-shrink: 0; }
+.template-dialog-select { min-height: 42px; white-space: nowrap; }
+.template-dialog-description { margin: 12px 0 7px; font-size: 11px; line-height: 1.7; color: var(--ink-500); }
+.template-dialog-note { margin: 0; max-width: 850px; font-size: 10px; line-height: 1.7; color: var(--ink-500); }
+.template-slide-scroll { min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior-y: contain; padding: 20px 24px 32px; scroll-padding-block: 20px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.template-slide-list { display: grid; gap: 26px; width: 100%; max-width: 1000px; margin: 0 auto; padding: 0; list-style: none; }
+.template-preview-slide { min-width: 0; margin: 0; }
+.template-slide-caption { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 9px; font-size: 10px; color: var(--ink-500); font-variant-numeric: tabular-nums; }
+.template-preview-slide > img { display: block; width: 100%; height: auto; object-fit: contain; border: 1px solid var(--line); border-radius: 5px; background: var(--paper-200); }
+.presentation-template-picker button:focus-visible, .template-dialog button:focus-visible, .template-slide-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.template-slide-scroll:focus-visible { outline-offset: -3px; }
+.template-card .template-open:focus-visible { outline-offset: -3px; }
+@media (max-width: 700px) {
+  .template-picker-heading { gap: 9px; }
+  .template-picker-heading p { font-size: 10px; }
+  .template-carousel { gap: 10px; }
+  .template-card { flex-basis: 84%; }
+  .template-carousel-controls .icon-button { min-width: 36px; min-height: 40px; }
+  .template-select { width: 38px; height: 38px; }
+  .dialog-content.template-dialog { width: calc(100% - 16px); height: calc(100dvh - 24px); max-height: calc(100dvh - 24px); }
+  .template-dialog-header { padding: 16px 14px 14px; }
+  .template-dialog-heading { display: grid; grid-template-columns: minmax(0,1fr) 42px; gap: 13px; }
+  .template-dialog-heading h2 { font-size: 22px; }
+  .template-dialog-action { grid-column: 1 / -1; grid-row: 2; }
+  .template-dialog-action > *, .template-dialog-action .template-dialog-select { width: 100%; }
+  .template-dialog-description { margin: 12px 0 6px; font-size: 10px; }
+  .template-dialog-note { font-size: 10px; }
+  .template-slide-scroll { padding: 16px 10px 24px; scroll-padding-block: 16px; }
+  .template-slide-list { gap: 20px; }
+  .template-slide-caption { font-size: 9px; }
+}

@@ -1,0 +1,2372 @@
+{
+  "id": "native-venture",
+  "name": "Новая перспектива",
+  "service_slides": [],
+  "exclude_slides": [
+    11
+  ],
+  "cover_slide": 1,
+  "closing_slide": 14,
+  "data_slides": [
+    11
+  ],
+  "semantic_keywords": [
+    "универсальный",
+    "проект",
+    "бизнес",
+    "стартап"
+  ],
+  "vector_slide_policy": {
+    "11": "financial forecast chart image, excluded until data is rebound"
+  },
+  "notes": "Agrandir + Palm Club; свободная композиция и крупные выразительные слова. ПовторяющиесяINGOUDE COMPANY, дата12JUNE2030, контакты и @reallygreatsite — образцы идентичности/служебные подписи. Фото в заливках фигур.",
+  "fonts": [
+    "Agrandir",
+    "Agrandir Bold",
+    "Agrandir Grand Bold",
+    "Agrandir Grand Heavy",
+    "Palm Club"
+  ],
+  "colors": [
+    "FFFFFF",
+    "E9480D",
+    "000000",
+    "242424",
+    "F0F0F0",
+    "616161",
+    "FFB093",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D",
+    "9BBB59"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image1.png",
+    "ppt/media/image3.png",
+    "ppt/media/image23.png"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [],
+  "semantic_media": {
+    "ppt/media/image5.png": [
+      "анализ",
+      "исследован",
+      "данн",
+      "оценк",
+      "показател",
+      "изучен",
+      "analytics",
+      "research"
+    ],
+    "ppt/media/image7.png": [
+      "рост",
+      "развит",
+      "динамик",
+      "прогресс",
+      "увелич",
+      "перспектив",
+      "growth"
+    ],
+    "ppt/media/image9.png": [
+      "иде",
+      "команд",
+      "совмест",
+      "участник",
+      "ideas",
+      "teamwork"
+    ],
+    "ppt/media/image11.png": [
+      "команд",
+      "люд",
+      "участник",
+      "коллектив",
+      "сотрудник",
+      "team"
+    ],
+    "ppt/media/image32.png": [
+      "прогресс",
+      "этап",
+      "развит",
+      "будущ",
+      "стратег",
+      "план",
+      "progress",
+      "roadmap"
+    ]
+  },
+  "font_fallbacks": {
+    "Agrandir": "Manrope",
+    "Agrandir Bold": "Manrope",
+    "Agrandir Grand Bold": "Manrope",
+    "Agrandir Grand Heavy": "Manrope",
+    "Palm Club": "Prata"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "8205a5792f030a08adc7d8b366dcd05bb45a74e7228a9a68564d78dc30b11f7b",
+  "slide_count": 14,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон6.pptx",
+  "fingerprint": "aeccd5779904fcd55043eb494ec701ba4037283ad71a23c2888d134d938eefa5",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "PITCH",
+          "font": "Manrope",
+          "size_pt": 146.7,
+          "bold": false,
+          "width_pt": 773.75,
+          "height_pt": 229.92,
+          "line_height": 1.14,
+          "box": [
+            4230686,
+            3098413,
+            9826629,
+            2919959
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "Deck",
+          "font": "Prata",
+          "size_pt": 146.7,
+          "bold": false,
+          "width_pt": 552.13,
+          "height_pt": 199.48,
+          "line_height": 1.14,
+          "box": [
+            5625844,
+            4599739,
+            7012091,
+            2533431
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-venture/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 37,
+          "sample": "Reimagining the Future, One Idea at a Time",
+          "font": "Manrope",
+          "size_pt": 21.17,
+          "bold": false,
+          "width_pt": 506.63,
+          "height_pt": 33.44,
+          "line_height": 1.14,
+          "box": [
+            5926896,
+            6983119,
+            6434208,
+            424665
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "PROBLEM",
+          "font": "Manrope",
+          "size_pt": 21.17,
+          "bold": false,
+          "width_pt": 147.45,
+          "height_pt": 33.27,
+          "line_height": 1.14,
+          "box": [
+            9969817,
+            3568896,
+            1872556,
+            422474
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s14",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "MARKET POTENTIAL",
+          "font": "Manrope",
+          "size_pt": 21.17,
+          "bold": false,
+          "width_pt": 147.45,
+          "height_pt": 44.39,
+          "line_height": 1.14,
+          "box": [
+            9969817,
+            6879103,
+            1872556,
+            563751
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 43,
+          "sample": "A PROBLEM WORTH SOLVING",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 591.2,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            1635757,
+            4528249,
+            7508243,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s19",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 229.62,
+          "height_pt": 95.6,
+          "line_height": 1.14,
+          "box": [
+            12369436,
+            3583647,
+            2916183,
+            1214120
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s20",
+          "kind": "label",
+          "max_chars": 26,
+          "sample": "12 JUNE 2030",
+          "font": "Manrope",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 229.62,
+          "height_pt": 21.95,
+          "line_height": 1.14,
+          "box": [
+            12369436,
+            2444214,
+            2916183,
+            278765
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s21",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 229.62,
+          "height_pt": 95.6,
+          "line_height": 1.14,
+          "box": [
+            12369436,
+            6798603,
+            2916183,
+            1214120
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s22",
+          "kind": "label",
+          "max_chars": 26,
+          "sample": "12 JUNE 2030",
+          "font": "Manrope",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 229.62,
+          "height_pt": 21.95,
+          "line_height": 1.14,
+          "box": [
+            12369436,
+            5659171,
+            2916183,
+            278765
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s10",
+          "kind": "illustration",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            9969817,
+            2636937,
+            979139,
+            804674
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image5.png",
+          "reuse_keywords": [
+            "анализ",
+            "исследован",
+            "данн",
+            "оценк",
+            "показател",
+            "изучен",
+            "analytics",
+            "research"
+          ]
+        },
+        {
+          "id": "s16",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9969817,
+            5831891,
+            761088,
+            801913
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image7.png",
+          "reuse_keywords": [
+            "рост",
+            "развит",
+            "динамик",
+            "прогресс",
+            "увелич",
+            "перспектив",
+            "growth"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "DEVELOPING BUSINESS",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 220.89,
+          "height_pt": 58.37,
+          "line_height": 1.14,
+          "box": [
+            2735437,
+            4635391,
+            2805317,
+            741299
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "OUR BIG IDEA",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 591.2,
+          "height_pt": 53.39,
+          "line_height": 1.14,
+          "box": [
+            5389878,
+            1500817,
+            7508243,
+            678052
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s20",
+          "kind": "label",
+          "max_chars": 43,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 229.62,
+          "height_pt": 49.1,
+          "line_height": 1.14,
+          "box": [
+            5798019,
+            4660918,
+            2916183,
+            623570
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s21",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "12 JUNE 2030",
+          "font": "Manrope",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 130.36,
+          "height_pt": 21.95,
+          "line_height": 1.14,
+          "box": [
+            6949892,
+            3285274,
+            1655621,
+            278765
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s22",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "PLANNING FOR A BRIGHT FUTURE",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 271.62,
+          "height_pt": 58.37,
+          "line_height": 1.14,
+          "box": [
+            9888201,
+            4635391,
+            3449605,
+            741299
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s23",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "12 JUNE 2030",
+          "font": "Manrope",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 130.36,
+          "height_pt": 21.95,
+          "line_height": 1.14,
+          "box": [
+            14102655,
+            3285274,
+            1655621,
+            278765
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s9",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            2735437,
+            3482757,
+            1033592,
+            1020437
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image9.png",
+          "reuse_keywords": [
+            "иде",
+            "команд",
+            "совмест",
+            "участник",
+            "ideas",
+            "teamwork"
+          ]
+        },
+        {
+          "id": "s15",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9888201,
+            3482757,
+            1111367,
+            1020437
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image11.png",
+          "reuse_keywords": [
+            "команд",
+            "люд",
+            "участник",
+            "коллектив",
+            "сотрудник",
+            "team"
+          ]
+        },
+        {
+          "id": "s17",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            2116269,
+            5947944,
+            6902698,
+            3291401
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image13.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s25",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            9269033,
+            5852694,
+            6902698,
+            3291401
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image14.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "MARKET OPPORTUNITY",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 468.74,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            10146157,
+            3219421,
+            5953043,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 72,
+          "sample": "A GROWING, THRIVING MARKET WITH UNTAPPED POTENTIAL—NOW IS THE PER",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 431.79,
+          "height_pt": 107.87,
+          "line_height": 1.14,
+          "box": [
+            1554637,
+            6876444,
+            5483717,
+            1369949
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "$5B INDUSTRY AND GROWING.",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 304.51,
+          "height_pt": 58.37,
+          "line_height": 1.14,
+          "box": [
+            7605898,
+            6876444,
+            3867298,
+            741299
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s17",
+          "kind": "body",
+          "max_chars": 55,
+          "sample": "Lorem ipsum dolor sit amet, consec tetur adipiscing elit.",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 304.51,
+          "height_pt": 49.1,
+          "line_height": 1.14,
+          "box": [
+            7605898,
+            7684418,
+            3867298,
+            623570
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s15",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1028700,
+            1953732,
+            6902698,
+            3792093
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image15.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "PRODUCT IN ACTION",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 468.74,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            1635757,
+            4778595,
+            5953043,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 61,
+          "sample": "AN INSIDE LOOK AT HOW OUR PRODUCT WORKS AND WHAT SETS IT APART.",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 278.99,
+          "height_pt": 132.62,
+          "line_height": 1.14,
+          "box": [
+            12070875,
+            2154995,
+            3543227,
+            1684274
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 379.48,
+          "height_pt": 235.1,
+          "line_height": 1.14,
+          "box": [
+            8632785,
+            5067300,
+            4819405,
+            2985770
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s12",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            8632785,
+            1780707,
+            2724537,
+            2442376
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image16.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "BUSINESS MODEL",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 372.73,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            11587166,
+            4778595,
+            4733728,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 76,
+          "sample": "OUR MONETIZATION STRATEGY—SUSTAINABLE, SCALABLE, AND SMART.",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 278.99,
+          "height_pt": 157.37,
+          "line_height": 1.14,
+          "box": [
+            2364756,
+            1822455,
+            3543227,
+            1998599
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "12 JUNE 2030",
+          "font": "Manrope",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 130.36,
+          "height_pt": 21.95,
+          "line_height": 1.14,
+          "box": [
+            6121675,
+            1553215,
+            1655621,
+            278765
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s14",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            2364756,
+            4306478,
+            5522389,
+            2442376
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image17.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "TRACTION SO FAR",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 351.2,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            1635757,
+            1966683,
+            4460300,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 59,
+          "sample": "FROM BETA TESTERS TO PAYING CUSTOMERS—PROOF THAT WE’RE ONTO SOMET",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 522.4,
+          "height_pt": 83.12,
+          "line_height": 1.14,
+          "box": [
+            5504411,
+            4061865,
+            6634487,
+            1055624
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "10K USERS",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 233.29,
+          "height_pt": 33.62,
+          "line_height": 1.14,
+          "box": [
+            1914071,
+            7091940,
+            2962797,
+            426974
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 228.15,
+          "height_pt": 72.35,
+          "line_height": 1.14,
+          "box": [
+            1946712,
+            7590776,
+            2897515,
+            918845
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s20",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "LOREM IPSUM DOLOR SIT AMET, CONSECTETUR ADIPISCING ELIT, SED DO E",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 244.32,
+          "height_pt": 490.85,
+          "line_height": 1.14,
+          "box": [
+            13489380,
+            2613012,
+            3102919,
+            6233795
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s22",
+          "kind": "title",
+          "max_chars": 59,
+          "sample": "$50K REVENUE - TESTIMONIALS, PILOT PROJECT, DSB.",
+          "font": "Manrope",
+          "size_pt": 27.0,
+          "bold": false,
+          "width_pt": 504.62,
+          "height_pt": 61.38,
+          "line_height": 1.14,
+          "box": [
+            5617317,
+            5508125,
+            6408675,
+            779526
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s11",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            1798066,
+            4228703,
+            3194808,
+            2442376
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image18.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s19",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            5642798,
+            6404431,
+            6357713,
+            2442376
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image19.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "TESTIMONIALS",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 514.08,
+          "height_pt": 53.39,
+          "line_height": 1.14,
+          "box": [
+            1635757,
+            1966683,
+            6528810,
+            678052
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "HELENE PAQUET",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 160.35,
+          "height_pt": 51.21,
+          "line_height": 1.14,
+          "box": [
+            3881939,
+            4158433,
+            2036446,
+            650367
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "body",
+          "max_chars": 237,
+          "sample": "Lorem ipsum dolor sit amet, conse ctetur adipiscing elit, sed do ",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 315.33,
+          "height_pt": 165.35,
+          "line_height": 1.14,
+          "box": [
+            1927469,
+            5597337,
+            4004731,
+            2099945
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s21",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "MORGAN MAXWELL",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 160.35,
+          "height_pt": 51.21,
+          "line_height": 1.14,
+          "box": [
+            13542171,
+            2734217,
+            2036446,
+            650367
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s23",
+          "kind": "body",
+          "max_chars": 237,
+          "sample": "Lorem ipsum dolor sit amet, conse ctetur adipiscing elit, sed do ",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 315.33,
+          "height_pt": 165.35,
+          "line_height": 1.14,
+          "box": [
+            11769278,
+            4412179,
+            4004731,
+            2099945
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s15",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            1913654,
+            3722786,
+            1496428,
+            1531185
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image20.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s20",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            11573886,
+            2298571,
+            1496428,
+            1531185
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image21.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "COMPETITIVE ADVANTAGE",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 468.74,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            1635757,
+            4778595,
+            5953043,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 72,
+          "sample": "A CLEAR COMPARISON OF US VS. THE COMPETITION—AND WHY WE LEAD.",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 315.31,
+          "height_pt": 132.62,
+          "line_height": 1.14,
+          "box": [
+            8594518,
+            1822455,
+            4004459,
+            1684274
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "12 JUNE 2030",
+          "font": "Manrope",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 130.36,
+          "height_pt": 21.95,
+          "line_height": 1.14,
+          "box": [
+            12351437,
+            1553215,
+            1655621,
+            278765
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s11",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            8573211,
+            3931788,
+            5527412,
+            4097467
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image22.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 54,
+          "sample": "OUR GO-TO-MARKET STRATEGY",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 737.62,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            4460107,
+            1500817,
+            9367785,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "STRATEGY ONE",
+          "font": "Manrope",
+          "size_pt": 20.51,
+          "bold": false,
+          "width_pt": 261.87,
+          "height_pt": 24.97,
+          "line_height": 1.14,
+          "box": [
+            2600841,
+            4198502,
+            3325769,
+            317085
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 104,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 558.0,
+          "height_pt": 49.1,
+          "line_height": 1.14,
+          "box": [
+            2600841,
+            4859301,
+            7086626,
+            623570
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "STRATEGY TWO",
+          "font": "Manrope",
+          "size_pt": 20.51,
+          "bold": false,
+          "width_pt": 261.87,
+          "height_pt": 24.97,
+          "line_height": 1.14,
+          "box": [
+            2600841,
+            6600042,
+            3325769,
+            317085
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 104,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 558.0,
+          "height_pt": 49.1,
+          "line_height": 1.14,
+          "box": [
+            2600841,
+            7260840,
+            7086626,
+            623570
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s17",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            11314354,
+            3988407,
+            5384741,
+            4097467
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image25.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "MEET OUR TEAM",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 346.24,
+          "height_pt": 94.64,
+          "line_height": 1.14,
+          "box": [
+            12146810,
+            3278105,
+            4397309,
+            1201927
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "HOWARD ONG",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 160.35,
+          "height_pt": 51.21,
+          "line_height": 1.14,
+          "box": [
+            2804077,
+            4813554,
+            2036446,
+            650367
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "CLAUDIA ALVES",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 160.35,
+          "height_pt": 51.21,
+          "line_height": 1.14,
+          "box": [
+            6428247,
+            4813554,
+            2036446,
+            650367
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s23",
+          "kind": "body",
+          "max_chars": 72,
+          "sample": "THE DREAM TEAM DRIVING THIS VISION FORWARD—SKILLS, EXPERIENCE, AN",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 425.16,
+          "height_pt": 107.87,
+          "line_height": 1.14,
+          "box": [
+            10318976,
+            6876444,
+            5399547,
+            1369949
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s12",
+          "kind": "photo",
+          "size": "1536x1024",
+          "aspect_ratio": "3:2",
+          "mask": "custom",
+          "box": [
+            6428247,
+            1512259,
+            4716325,
+            2967773
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:2 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image27.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s14",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            2590264,
+            1512259,
+            3592596,
+            2967773
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image28.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s18",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            1352805,
+            6394623,
+            2469495,
+            2343116
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image29.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s20",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            3958753,
+            6394623,
+            2469495,
+            2343116
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image30.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s22",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            6561597,
+            6394623,
+            2469495,
+            2343116
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image31.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-4",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "MILESTONE AND ROADMAP",
+          "font": "Manrope",
+          "size_pt": 42.99,
+          "bold": false,
+          "width_pt": 476.33,
+          "height_pt": 135.89,
+          "line_height": 1.14,
+          "box": [
+            10578926,
+            2725703,
+            6049351,
+            1725802
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "LOREM IPSUM DOLOR SIT AMET, CONSECTETUR ADIPISCING ELIT, SED DO E",
+          "font": "Manrope",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 460.42,
+          "height_pt": 211.85,
+          "line_height": 1.14,
+          "box": [
+            10578926,
+            5342918,
+            5847348,
+            2690495
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 7,
+          "sample": "2010",
+          "font": "Manrope",
+          "size_pt": 28.96,
+          "bold": false,
+          "width_pt": 137.02,
+          "height_pt": 35.95,
+          "line_height": 1.14,
+          "box": [
+            2119543,
+            8344428,
+            1740198,
+            456544
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 7,
+          "sample": "2028",
+          "font": "Manrope",
+          "size_pt": 28.96,
+          "bold": false,
+          "width_pt": 137.02,
+          "height_pt": 35.95,
+          "line_height": 1.14,
+          "box": [
+            7234894,
+            7234107,
+            1740198,
+            456544
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "illustration",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "custom",
+          "box": [
+            2119543,
+            830252,
+            6527742,
+            8626496
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image32.png",
+          "reuse_keywords": [
+            "прогресс",
+            "этап",
+            "развит",
+            "будущ",
+            "стратег",
+            "план",
+            "progress",
+            "roadmap"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "THANK",
+          "font": "Manrope",
+          "size_pt": 146.7,
+          "bold": false,
+          "width_pt": 773.75,
+          "height_pt": 229.92,
+          "line_height": 1.14,
+          "box": [
+            4230686,
+            2403896,
+            9826629,
+            2919959
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 4,
+          "sample": "You!",
+          "font": "Prata",
+          "size_pt": 166.69,
+          "bold": false,
+          "width_pt": 552.13,
+          "height_pt": 227.66,
+          "line_height": 1.14,
+          "box": [
+            5636278,
+            3857182,
+            7012091,
+            2891283
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-venture/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 13,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Agrandir": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/dd8c12ee85ae20ceefc6ce6be206460ce4c7816ac77636e923c59c74c3013079.ttf",
+          "cyrillic": false,
+          "family": "Agrandir",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    },
+    "Agrandir Bold": {
+      "metric_font": "Manrope",
+      "file": "fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/8607c0fd08255ae40d223bf81c0c75df9d571f42363773158fbda00afb44a0f0.ttf",
+          "cyrillic": false,
+          "family": "Agrandir",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-venture/fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf"
+    },
+    "Agrandir Grand Bold": {
+      "metric_font": "Manrope",
+      "file": "fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/ec4fd239a89eb7ab212063f80b5c59bd2ef49dbf2c81efcbeba983b18c7b4c8b.ttf",
+          "cyrillic": false,
+          "family": "Agrandir Grand",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-venture/fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf"
+    },
+    "Agrandir Grand Heavy": {
+      "metric_font": "Manrope",
+      "file": "fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/9bfc466e90d9657035539cb259a493b413c5a5728b7ee762c2ff9e348a22db18.ttf",
+          "cyrillic": false,
+          "family": "Agrandir Grand",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-venture/fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Palm Club": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": "Prata",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/ac9aa780aea7e39120a924b8c59fb3f4121db3d7a2ce58392ce5689cd39f7996.ttf",
+          "cyrillic": false,
+          "family": "Palm Club",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-venture/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-venture/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Manrope": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-venture/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    },
+    "Prata": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-venture/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    }
+  }
+}

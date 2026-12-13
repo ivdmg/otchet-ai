@@ -15,6 +15,10 @@ class Config(BaseSettings):
     OPENROUTER_REASONING_EFFORT: str = ""
     DEEPSEEK_API_KEY: str = ""
     DEEPSEEK_MODEL: str = "deepseek-flash"
+    IMAGE_API_KEY: str = ""
+    IMAGE_BASE_URL: str = "https://neiropoint.ru/v1"
+    IMAGE_MODEL: str = "anymedia/fibo-lite"
+    IMAGE_TIMEOUT_SECONDS: int = 120
     YUKASSA_SHOP_ID: str = ""
     YUKASSA_SECRET_KEY: str = ""
     RETURN_URL: str = "http://localhost:5173/"

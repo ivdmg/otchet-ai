@@ -1,0 +1,1456 @@
+{
+  "id": "native-thesis",
+  "name": "Академический контраст",
+  "service_slides": [],
+  "exclude_slides": [
+    6,
+    8
+  ],
+  "cover_slide": 1,
+  "closing_slide": 10,
+  "data_slides": [
+    6,
+    8
+  ],
+  "semantic_keywords": [
+    "универсальный",
+    "защита",
+    "исследование",
+    "аналитика"
+  ],
+  "vector_slide_policy": {
+    "6": "sample87%/42% metrics with source geometry; excluded until data is rebound",
+    "8": "comparative table with sample data, excluded until native table values are rebound"
+  },
+  "notes": "Archivo Black + Poppins, академическая геометрия. Presented by James Porter/Northline Group/2026 повторяются на каждом слайде как sample footer. Слайд2 agenda содержит8 пунктов: заполнять смысловыми разделами, а не считать фиксированным общим количеством слайдов.",
+  "fonts": [
+    "Archivo Black",
+    "Poppins",
+    "Poppins Bold"
+  ],
+  "colors": [
+    "292B2D",
+    "F6F4F1",
+    "000000",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D",
+    "9BBB59",
+    "8064A2",
+    "4BACC6",
+    "F79646",
+    "0000FF"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image3.png",
+    "ppt/media/image5.png",
+    "ppt/media/image9.png"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [
+    "ppt/media/image1.png"
+  ],
+  "semantic_media": {},
+  "font_fallbacks": {
+    "Archivo Black": "Manrope",
+    "Poppins": "Manrope",
+    "Poppins Bold": "Manrope"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "74982b0ff93b26071e2ccfd0e46c3738e259f65b6f5fbdddbbf898fa46a7d353",
+  "slide_count": 10,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон8.pptx",
+  "fingerprint": "4bb8edf6325190fd24f2e5d2670c643abbfdc891dd12cd709d50dcfec8678731",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "THESIS  DEFENSE",
+          "font": "Manrope",
+          "size_pt": 185.53,
+          "bold": false,
+          "width_pt": 1002.52,
+          "height_pt": 315.72,
+          "line_height": 1.14,
+          "box": [
+            2778016,
+            3322878,
+            12731968,
+            4009599
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 61,
+          "sample": "An Empirical Study of Operational Excellence in Global Consulting",
+          "font": "Manrope",
+          "size_pt": 27.14,
+          "bold": false,
+          "width_pt": 1042.67,
+          "height_pt": 39.05,
+          "line_height": 1.14,
+          "box": [
+            2523051,
+            7041638,
+            13241898,
+            495953
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s14",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Research Background",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 269.4,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            2078308,
+            4054133,
+            3421440,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s21",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Problem Identification",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 269.4,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            2078308,
+            5261509,
+            3421440,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s28",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Literature Review",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 294.33,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            2078308,
+            6468886,
+            3737932,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s35",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "Methodology Framework",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 305.4,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            2078308,
+            7676262,
+            3878596,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s42",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Quantitative Analysis",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 269.4,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            9639558,
+            4054133,
+            3421440,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s49",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Comparative Data",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 269.4,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            9639558,
+            5261509,
+            3421440,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s56",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Strategic Discussion",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 269.4,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            9639558,
+            6468886,
+            3421440,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s63",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Conclusion & Policy",
+          "font": "Manrope",
+          "size_pt": 24.0,
+          "bold": false,
+          "width_pt": 269.4,
+          "height_pt": 33.45,
+          "line_height": 1.14,
+          "box": [
+            9639558,
+            7676262,
+            3421440,
+            424869
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s72",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "OVERVIEW",
+          "font": "Manrope",
+          "size_pt": 80.0,
+          "bold": false,
+          "width_pt": 591.96,
+          "height_pt": 80.0,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2384755,
+            7517919,
+            930280
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "RESEARCH BACKGROUND",
+          "font": "Manrope",
+          "size_pt": 83.0,
+          "bold": false,
+          "width_pt": 758.1,
+          "height_pt": 153.31,
+          "line_height": 1.14,
+          "box": [
+            952500,
+            3181355,
+            9627871,
+            1947092
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "The modern market landscape requires a fundamental shift in strat",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 682.7,
+          "height_pt": 165.43,
+          "line_height": 1.14,
+          "box": [
+            1019175,
+            5242772,
+            8670334,
+            2100998
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1536x1024",
+          "aspect_ratio": "3:2",
+          "mask": "custom",
+          "box": [
+            10853591,
+            3189388,
+            6405709,
+            4154382
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:2 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image7.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "PROBLEM IDENTIFICATION",
+          "font": "Manrope",
+          "size_pt": 75.0,
+          "bold": false,
+          "width_pt": 684.33,
+          "height_pt": 139.5,
+          "line_height": 1.14,
+          "box": [
+            964709,
+            2804015,
+            8690978,
+            1771605
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "Core Solution Deficiency",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 475.01,
+          "height_pt": 27.99,
+          "line_height": 1.14,
+          "box": [
+            11211897,
+            2139910,
+            6032626,
+            342419
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 180,
+          "sample": "Current models fail to address the rapid volatility in digital-fi",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 476.17,
+          "height_pt": 123.44,
+          "line_height": 1.14,
+          "box": [
+            11211897,
+            2443164,
+            6047403,
+            1567652
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "Structural Inconsistency",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 475.01,
+          "height_pt": 27.99,
+          "line_height": 1.14,
+          "box": [
+            11197120,
+            4484129,
+            6032626,
+            342419
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 180,
+          "sample": "A lack of standardized protocols leads to significant variance in",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 476.17,
+          "height_pt": 123.44,
+          "line_height": 1.14,
+          "box": [
+            11197120,
+            4787383,
+            6047403,
+            1567652
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "Scalability Barrier",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 475.01,
+          "height_pt": 27.99,
+          "line_height": 1.14,
+          "box": [
+            11211897,
+            6908558,
+            6032626,
+            342419
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "Legacy systems within Pathway Partners limit the expansion of int",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 476.17,
+          "height_pt": 81.44,
+          "line_height": 1.14,
+          "box": [
+            11211897,
+            7211812,
+            6047403,
+            1034306
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s16",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1028700,
+            4933109,
+            8339340,
+            3313009
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image8.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "LITERATURE REVIEW",
+          "font": "Manrope",
+          "size_pt": 75.0,
+          "bold": false,
+          "width_pt": 624.36,
+          "height_pt": 139.5,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2494486,
+            7929426,
+            1771605
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 151,
+          "sample": "Examining the evolution of Meridian Services' organizational theo",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 282.73,
+          "height_pt": 165.43,
+          "line_height": 1.14,
+          "box": [
+            1727878,
+            5830163,
+            3590642,
+            2100998
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "body",
+          "max_chars": 151,
+          "sample": "Analysis of the Framework Partners methodology regarding decentra",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 282.73,
+          "height_pt": 165.43,
+          "line_height": 1.14,
+          "box": [
+            7282129,
+            5830163,
+            3590642,
+            2100998
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s23",
+          "kind": "body",
+          "max_chars": 151,
+          "sample": "A synthesis of modern business consulting paradigms and their pra",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 282.73,
+          "height_pt": 165.43,
+          "line_height": 1.14,
+          "box": [
+            12836379,
+            5830163,
+            3590642,
+            2100998
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "STRATEGIC DISCUSSION",
+          "font": "Manrope",
+          "size_pt": 75.0,
+          "bold": false,
+          "width_pt": 664.68,
+          "height_pt": 155.25,
+          "line_height": 1.14,
+          "box": [
+            1083516,
+            2509340,
+            8441469,
+            1971681
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "The data suggests that the  must pivot toward an agile infrastruc",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 596.22,
+          "height_pt": 207.43,
+          "line_height": 1.14,
+          "box": [
+            9139096,
+            5799277,
+            7572047,
+            2634344
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 68,
+          "sample": "Operational Synergy and Market Resilience",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 595.84,
+          "height_pt": 62.98,
+          "line_height": 1.14,
+          "box": [
+            9144000,
+            4921191,
+            7567143,
+            799865
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s10",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1083516,
+            5033869,
+            7151666,
+            3399752
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image12.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "CONCLUSION & POLICY",
+          "font": "Manrope",
+          "size_pt": 77.0,
+          "bold": false,
+          "width_pt": 687.95,
+          "height_pt": 141.64,
+          "line_height": 1.14,
+          "box": [
+            8173110,
+            2435313,
+            8737009,
+            1798835
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 156,
+          "sample": "The research confirms that integrated frameworking is the primary",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 682.7,
+          "height_pt": 81.44,
+          "line_height": 1.14,
+          "box": [
+            8239785,
+            5127304,
+            8670334,
+            1034306
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "Synthesis of Research Results",
+          "font": "Manrope",
+          "size_pt": 27.99,
+          "bold": false,
+          "width_pt": 595.84,
+          "height_pt": 32.24,
+          "line_height": 1.14,
+          "box": [
+            8273123,
+            4524277,
+            7567143,
+            409394
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 156,
+          "sample": "Strategic implementation of the Pathway Partners model increases ",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 682.7,
+          "height_pt": 81.44,
+          "line_height": 1.14,
+          "box": [
+            8239785,
+            6304485,
+            8670334,
+            1034306
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 156,
+          "sample": "Long-term sustainability is achievable through constant iterative",
+          "font": "Manrope",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 682.7,
+          "height_pt": 81.44,
+          "line_height": 1.14,
+          "box": [
+            8239785,
+            7481666,
+            8670334,
+            1034306
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            1018860,
+            2206713,
+            5903403,
+            6309259
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image13.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "THANK YOU",
+          "font": "Manrope",
+          "size_pt": 185.53,
+          "bold": false,
+          "width_pt": 1002.52,
+          "height_pt": 315.72,
+          "line_height": 1.14,
+          "box": [
+            2778016,
+            3322878,
+            12731968,
+            4009599
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 61,
+          "sample": "We appreciate your time and consideration of this thesis defense.",
+          "font": "Manrope",
+          "size_pt": 27.14,
+          "bold": false,
+          "width_pt": 1042.67,
+          "height_pt": 39.05,
+          "line_height": 1.14,
+          "box": [
+            2523051,
+            7041638,
+            13241898,
+            495953
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 8,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Archivo Black": {
+      "metric_font": "Manrope",
+      "file": "fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/6c04cc03a6611515f96bbd2355bb0530f2142aef3f0e699628ab3e5d9c73c1d7.ttf",
+          "cyrillic": false,
+          "family": "Archivo Black",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-thesis/fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Poppins": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/f70bc9eb9f7bd49a9d4a7c7f9e04da1c77a126ca25762f983659dbe1fb5de370.ttf",
+          "cyrillic": false,
+          "family": "Poppins",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    },
+    "Poppins Bold": {
+      "metric_font": "Manrope",
+      "file": "fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/e36d7e15ef67a0246220d84c98712d5dd4dbc51d2e83653d2093b34f1b5ef8f6.ttf",
+          "cyrillic": false,
+          "family": "Poppins",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-thesis/fonts/f009194452e5a4a29505e7f68edb97a93b43cab782b91ac9103f4a2e0ff8ed2a.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-thesis/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Manrope": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-thesis/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    }
+  }
+}

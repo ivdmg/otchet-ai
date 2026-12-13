@@ -1,0 +1,2420 @@
+{
+  "id": "native-pitch",
+  "name": "Смелый питч",
+  "service_slides": [],
+  "exclude_slides": [
+    4,
+    5,
+    7,
+    9,
+    15
+  ],
+  "cover_slide": 1,
+  "closing_slide": 16,
+  "data_slides": [
+    7,
+    9
+  ],
+  "semantic_keywords": [
+    "универсальный",
+    "питч",
+    "проект"
+  ],
+  "vector_slide_policy": {
+    "4": "device mockup, not in generic rotation",
+    "5": "device mockup, not in generic rotation",
+    "7": "bar chart image with stale source values, excluded",
+    "9": "donut chart image with stale source values, excluded",
+    "6": "timeline labels are dynamic; do not retain sample years as facts",
+    "14": "timeline labels are dynamic; do not retain sample years as facts"
+  },
+  "notes": "Horizon + Montserrat, крупные разорванные слова/плашки и графическая иерархия.15 — образцы контактов, исключён. Повторяющиеся Product/Traction и похожие строки могут быть намеренными дубликатами с разным оформлением, заменять согласованно, не удалять как водяной знак.",
+  "fonts": [
+    "Horizon",
+    "Montserrat",
+    "Montserrat Bold",
+    "Montserrat Heavy",
+    "Montserrat Italics",
+    "Montserrat Medium"
+  ],
+  "colors": [
+    "FFFFFF",
+    "000000",
+    "F8F4EB",
+    "2E2D2D",
+    "333333",
+    "BCBCBB",
+    "2E2E2E",
+    "010101",
+    "E9E8E9",
+    "555555",
+    "727171",
+    "969696"
+  ],
+  "body_slides": [
+    2,
+    3,
+    6,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image1.jpeg",
+    "ppt/media/image2.png",
+    "ppt/media/image3.png",
+    "ppt/media/image4.png",
+    "ppt/media/image6.png",
+    "ppt/media/image7.png",
+    "ppt/media/image8.png",
+    "ppt/media/image11.jpeg"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [],
+  "semantic_media": {},
+  "font_fallbacks": {
+    "Horizon": "Manrope"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "16d725301234ddb1c7436e36c67444cde17f02a414ded8dabdcf617f5d43df32",
+  "slide_count": 16,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон4.pptx",
+  "fingerprint": "9c7c690dd26ddd795ae79ca9252040cbc1b3acfc7befefa560d752ad323776d6",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "PRESENTATION",
+          "font": "Montserrat",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 829.34,
+          "height_pt": 42.75,
+          "line_height": 1.14,
+          "box": [
+            3877720,
+            5866270,
+            10532560,
+            542925
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Pitch Deck",
+          "font": "Manrope",
+          "size_pt": 112.21,
+          "bold": false,
+          "width_pt": 1175.18,
+          "height_pt": 144.41,
+          "line_height": 1.14,
+          "box": [
+            1681584,
+            4032225,
+            14924832,
+            1834045
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Claudia Alves",
+          "font": "Montserrat Bold",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 236.07,
+          "height_pt": 28.05,
+          "line_height": 1.14,
+          "box": [
+            14261215,
+            8862060,
+            2998085,
+            356235
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s6",
+          "kind": "label",
+          "max_chars": 23,
+          "sample": "Presented by",
+          "font": "Montserrat",
+          "size_pt": 15.99,
+          "bold": false,
+          "width_pt": 236.07,
+          "height_pt": 20.8,
+          "line_height": 1.14,
+          "box": [
+            14261215,
+            8516652,
+            2998085,
+            264160
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Problem 1",
+          "font": "Montserrat Bold",
+          "size_pt": 35.86,
+          "bold": false,
+          "width_pt": 299.67,
+          "height_pt": 42.91,
+          "line_height": 1.14,
+          "box": [
+            708446,
+            7523560,
+            3805832,
+            544991
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s17",
+          "kind": "body",
+          "max_chars": 64,
+          "sample": "Give a striking overview of the problem and explain it briefly.",
+          "font": "Montserrat",
+          "size_pt": 17.93,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 74.35,
+          "line_height": 1.14,
+          "box": [
+            1048990,
+            8272110,
+            3124744,
+            944249
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Problem 2",
+          "font": "Montserrat Bold",
+          "size_pt": 35.86,
+          "bold": false,
+          "width_pt": 299.67,
+          "height_pt": 42.91,
+          "line_height": 1.14,
+          "box": [
+            5723999,
+            7523560,
+            3805832,
+            544991
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s19",
+          "kind": "body",
+          "max_chars": 64,
+          "sample": "Elaborate on how this negatively impacts people and their experie",
+          "font": "Montserrat",
+          "size_pt": 17.93,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 74.35,
+          "line_height": 1.14,
+          "box": [
+            6064543,
+            8272110,
+            3124744,
+            944249
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s20",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Problem 3",
+          "font": "Montserrat Bold",
+          "size_pt": 35.86,
+          "bold": false,
+          "width_pt": 299.67,
+          "height_pt": 42.91,
+          "line_height": 1.14,
+          "box": [
+            10739553,
+            7523560,
+            3805832,
+            544991
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s21",
+          "kind": "body",
+          "max_chars": 64,
+          "sample": "Frame the problems effectively as it will set the stage of your e",
+          "font": "Montserrat",
+          "size_pt": 17.93,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 74.35,
+          "line_height": 1.14,
+          "box": [
+            11080097,
+            8272110,
+            3124744,
+            944249
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s25",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "problems",
+          "font": "Manrope",
+          "size_pt": 112.21,
+          "bold": false,
+          "width_pt": 1034.93,
+          "height_pt": 144.0,
+          "line_height": 1.14,
+          "box": [
+            4886325,
+            195806,
+            13143615,
+            1828800
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [
+        {
+          "id": "s26",
+          "mirror_of": "s25"
+        }
+      ],
+      "signature": "text-5",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Solution 1",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 323.19,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            7520697,
+            2189146,
+            4104475,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "Describe how you envision to solve the problems you previously sh",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            10676270,
+            2085873,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Solution 2",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 323.19,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            7520697,
+            4357897,
+            4104475,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s16",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "Describe how you envision to solve the problems you previously sh",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            10676270,
+            4254623,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Solution 3",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 323.19,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            7520697,
+            6526647,
+            4104475,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s18",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "Describe how you envision to solve the problems you previously sh",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            10676270,
+            6423373,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s19",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "solu\ntions",
+          "font": "Manrope",
+          "size_pt": 112.21,
+          "bold": false,
+          "width_pt": 625.44,
+          "height_pt": 278.25,
+          "line_height": 1.14,
+          "box": [
+            -1299794,
+            3839227,
+            7943111,
+            3533775
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s20",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "solutions",
+          "font": "Manrope",
+          "size_pt": 112.21,
+          "bold": false,
+          "width_pt": 1034.93,
+          "height_pt": 144.0,
+          "line_height": 1.14,
+          "box": [
+            4899197,
+            8281988,
+            13143615,
+            1828800
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "2023",
+          "font": "Montserrat Bold",
+          "size_pt": 63.99,
+          "bold": false,
+          "width_pt": 257.44,
+          "height_pt": 76.5,
+          "line_height": 1.14,
+          "box": [
+            4869858,
+            2540311,
+            3269537,
+            971550
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "STEP 1",
+          "font": "Montserrat",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            4869858,
+            2002466,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "2024",
+          "font": "Montserrat Bold",
+          "size_pt": 63.99,
+          "bold": false,
+          "width_pt": 257.44,
+          "height_pt": 76.5,
+          "line_height": 1.14,
+          "box": [
+            4869858,
+            4898072,
+            3269537,
+            971550
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "STEP 2",
+          "font": "Montserrat",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            4869858,
+            4360228,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "2025",
+          "font": "Montserrat Bold",
+          "size_pt": 63.99,
+          "bold": false,
+          "width_pt": 257.44,
+          "height_pt": 76.5,
+          "line_height": 1.14,
+          "box": [
+            4869858,
+            7255834,
+            3269537,
+            971550
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "STEP 3",
+          "font": "Montserrat",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            4869858,
+            6717989,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 43,
+          "sample": "Birth of Product or Service",
+          "font": "Manrope",
+          "size_pt": 60.29,
+          "bold": false,
+          "width_pt": 556.04,
+          "height_pt": 221.19,
+          "line_height": 1.14,
+          "box": [
+            8577545,
+            5577569,
+            7061737,
+            2809162
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s17",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Montserrat",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 524.84,
+          "height_pt": 172.65,
+          "line_height": 1.14,
+          "box": [
+            9531727,
+            1848963,
+            6665487,
+            2192655
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Target Market 1",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 349.57,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            999177,
+            4439478,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "What are their profiles and visual personas?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            1812409,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 15,
+          "sample": "Target Market 2",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            3994132,
+            4827136,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "What are their profiles and visual personas?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            4807364,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "Target Market",
+          "font": "Manrope",
+          "size_pt": 112.21,
+          "bold": false,
+          "width_pt": 1034.93,
+          "height_pt": 278.25,
+          "line_height": 1.14,
+          "box": [
+            4725776,
+            6308778,
+            13143615,
+            3533775
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "market",
+          "font": "Manrope",
+          "size_pt": 81.02,
+          "bold": false,
+          "width_pt": 628.0,
+          "height_pt": 104.43,
+          "line_height": 1.14,
+          "box": [
+            10023808,
+            80962,
+            7975653,
+            1326243
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Direct Competitors",
+          "font": "Montserrat Bold",
+          "size_pt": 35.86,
+          "bold": false,
+          "width_pt": 299.67,
+          "height_pt": 85.83,
+          "line_height": 1.14,
+          "box": [
+            8411913,
+            6681553,
+            3805832,
+            1089983
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "BORCELLE",
+          "font": "Montserrat Italics",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 48.3,
+          "line_height": 1.14,
+          "box": [
+            8752457,
+            8047761,
+            3124744,
+            613410
+          ],
+          "metric_font": "Montserrat Italics",
+          "metric_file": "native-pitch/fonts/e4f06b07a5364c201613999937e9ad41cf713c03e2b2d6923e6998d717c96ef4.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "RIMBERIO",
+          "font": "Montserrat Italics",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 48.3,
+          "line_height": 1.14,
+          "box": [
+            13779886,
+            8047761,
+            3124744,
+            613410
+          ],
+          "metric_font": "Montserrat Italics",
+          "metric_file": "native-pitch/fonts/e4f06b07a5364c201613999937e9ad41cf713c03e2b2d6923e6998d717c96ef4.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Competitors",
+          "font": "Manrope",
+          "size_pt": 112.21,
+          "bold": false,
+          "width_pt": 1308.72,
+          "height_pt": 144.0,
+          "line_height": 1.14,
+          "box": [
+            283852,
+            128211,
+            16620778,
+            1828800
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Competitors",
+          "font": "Manrope",
+          "size_pt": 76.13,
+          "bold": false,
+          "width_pt": 887.95,
+          "height_pt": 98.59,
+          "line_height": 1.14,
+          "box": [
+            283852,
+            1667021,
+            11276917,
+            1252047
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Direct Competitors",
+          "font": "Montserrat Bold",
+          "size_pt": 35.86,
+          "bold": false,
+          "width_pt": 299.67,
+          "height_pt": 85.83,
+          "line_height": 1.14,
+          "box": [
+            13427467,
+            6681553,
+            3805832,
+            1089983
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Advantage 1",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 323.19,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            7815363,
+            2108621,
+            4104475,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "Visualize your competitive advantages using a quadrant for easy s",
+          "font": "Montserrat",
+          "size_pt": 17.93,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 99.33,
+          "line_height": 1.14,
+          "box": [
+            8305229,
+            2964228,
+            3124744,
+            1261483
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Advantage 2",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 323.19,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            12744485,
+            2108621,
+            4104475,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "Visualize your competitive advantages using a quadrant for easy s",
+          "font": "Montserrat",
+          "size_pt": 17.93,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 99.33,
+          "line_height": 1.14,
+          "box": [
+            13234351,
+            2964228,
+            3124744,
+            1261483
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Advantage 3",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 323.19,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            7815363,
+            5904373,
+            4104475,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s18",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "Visualize your competitive advantages using a quadrant for easy s",
+          "font": "Montserrat",
+          "size_pt": 17.93,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 99.33,
+          "line_height": 1.14,
+          "box": [
+            8305229,
+            6759980,
+            3124744,
+            1261483
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s22",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Advantage 4",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 323.19,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            12744485,
+            5904373,
+            4104475,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s23",
+          "kind": "body",
+          "max_chars": 108,
+          "sample": "Visualize your competitive advantages using a quadrant for easy s",
+          "font": "Montserrat",
+          "size_pt": 17.93,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 99.33,
+          "line_height": 1.14,
+          "box": [
+            13234351,
+            6759980,
+            3124744,
+            1261483
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s24",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "Advan\ntages",
+          "font": "Manrope",
+          "size_pt": 105.15,
+          "bold": false,
+          "width_pt": 648.0,
+          "height_pt": 260.61,
+          "line_height": 1.14,
+          "box": [
+            -2266551,
+            2745090,
+            8229600,
+            3309727
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s25",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Advantages",
+          "font": "Manrope",
+          "size_pt": 53.46,
+          "bold": false,
+          "width_pt": 610.5,
+          "height_pt": 69.96,
+          "line_height": 1.14,
+          "box": [
+            2390752,
+            4937364,
+            7753389,
+            888483
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "APPROACH 1",
+          "font": "Montserrat Bold",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            12057472,
+            2109092,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "How will you set your company from the competition?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            12057472,
+            2720936,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "APPROACH 2",
+          "font": "Montserrat Bold",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            12057472,
+            4466853,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "How will you set your company from the competition?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            12057472,
+            5078698,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "APPROACH 3",
+          "font": "Montserrat Bold",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            12057472,
+            6824615,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "How will you set your company from the competition?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            12057472,
+            7436460,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 37,
+          "sample": "Competitor Approach",
+          "font": "Manrope",
+          "size_pt": 62.35,
+          "bold": false,
+          "width_pt": 747.6,
+          "height_pt": 154.45,
+          "line_height": 1.14,
+          "box": [
+            219435,
+            204753,
+            9494579,
+            1961488
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 15,
+          "sample": "Approach",
+          "font": "Manrope",
+          "size_pt": 58.33,
+          "bold": false,
+          "width_pt": 573.77,
+          "height_pt": 75.75,
+          "line_height": 1.14,
+          "box": [
+            4056309,
+            5569029,
+            7286904,
+            962025
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Model 1",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 349.57,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            999177,
+            4439478,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "What are their profiles and visual personas?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            1812409,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 15,
+          "sample": "Model 2",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            3994132,
+            4827136,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "What are their profiles and visual personas?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            4807364,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "Business Model",
+          "font": "Manrope",
+          "size_pt": 81.8,
+          "bold": false,
+          "width_pt": 754.43,
+          "height_pt": 203.23,
+          "line_height": 1.14,
+          "box": [
+            8288123,
+            7261561,
+            9581268,
+            2580993
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "model",
+          "font": "Manrope",
+          "size_pt": 121.31,
+          "bold": false,
+          "width_pt": 744.9,
+          "height_pt": 155.63,
+          "line_height": 1.14,
+          "box": [
+            8539270,
+            42862,
+            9460190,
+            1976549
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s21",
+          "kind": "title",
+          "max_chars": 15,
+          "sample": "Model 3",
+          "font": "Montserrat Bold",
+          "size_pt": 38.68,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 45.75,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            6958617,
+            4827136,
+            581025
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s22",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "What are their profiles and visual personas?",
+          "font": "Montserrat",
+          "size_pt": 19.34,
+          "bold": false,
+          "width_pt": 380.09,
+          "height_pt": 53.88,
+          "line_height": 1.14,
+          "box": [
+            1230169,
+            7771849,
+            4827136,
+            684299
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "2025",
+          "font": "Montserrat Bold",
+          "size_pt": 63.99,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 76.5,
+          "line_height": 1.14,
+          "box": [
+            1594337,
+            7812730,
+            3124744,
+            971550
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "STEP 1",
+          "font": "Montserrat",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            1594337,
+            7274885,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "2026",
+          "font": "Montserrat Bold",
+          "size_pt": 63.99,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 76.5,
+          "line_height": 1.14,
+          "box": [
+            5585856,
+            7812730,
+            3124744,
+            971550
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "STEP 2",
+          "font": "Montserrat",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            5585856,
+            7274885,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "2027",
+          "font": "Montserrat Bold",
+          "size_pt": 63.99,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 76.5,
+          "line_height": 1.14,
+          "box": [
+            9577375,
+            7812730,
+            3124744,
+            971550
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "STEP 3",
+          "font": "Montserrat",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            9577375,
+            7274885,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "2028",
+          "font": "Montserrat Bold",
+          "size_pt": 63.99,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 76.5,
+          "line_height": 1.14,
+          "box": [
+            13568894,
+            7812730,
+            3124744,
+            971550
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s14",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "STEP 4",
+          "font": "Montserrat",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 246.04,
+          "height_pt": 42.35,
+          "line_height": 1.14,
+          "box": [
+            13568894,
+            7274885,
+            3124744,
+            537845
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 37,
+          "sample": "Future Roadmap",
+          "font": "Manrope",
+          "size_pt": 85.46,
+          "bold": false,
+          "width_pt": 1024.67,
+          "height_pt": 211.99,
+          "line_height": 1.14,
+          "box": [
+            219435,
+            176178,
+            13013323,
+            2692292
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 16,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "PITCH DECK",
+          "font": "Montserrat",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 829.34,
+          "height_pt": 42.75,
+          "line_height": 1.14,
+          "box": [
+            3877720,
+            5866270,
+            10532560,
+            542925
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "thanks",
+          "font": "Manrope",
+          "size_pt": 112.21,
+          "bold": false,
+          "width_pt": 1175.18,
+          "height_pt": 144.41,
+          "line_height": 1.14,
+          "box": [
+            1681584,
+            4032225,
+            14924832,
+            1834045
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Claudia Alves",
+          "font": "Montserrat Bold",
+          "size_pt": 21.0,
+          "bold": false,
+          "width_pt": 236.07,
+          "height_pt": 28.05,
+          "line_height": 1.14,
+          "box": [
+            14261215,
+            8862060,
+            2998085,
+            356235
+          ],
+          "metric_font": "Montserrat Bold",
+          "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s6",
+          "kind": "label",
+          "max_chars": 23,
+          "sample": "Presented by",
+          "font": "Montserrat",
+          "size_pt": 15.99,
+          "bold": false,
+          "width_pt": 236.07,
+          "height_pt": 20.8,
+          "line_height": 1.14,
+          "box": [
+            14261215,
+            8516652,
+            2998085,
+            264160
+          ],
+          "metric_font": "Montserrat",
+          "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 11,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Horizon": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/9f88f5aa281dfc249079047f8ffdfcef96ec9291b2c62fd8ac4db3c0bed00e72.ttf",
+          "cyrillic": false,
+          "family": "Horizon",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Montserrat": {
+      "metric_font": "Montserrat",
+      "file": "fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "cyrillic": true,
+          "family": "Montserrat",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-pitch/fonts/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf"
+    },
+    "Montserrat Bold": {
+      "metric_font": "Montserrat Bold",
+      "file": "fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "cyrillic": true,
+          "family": "Montserrat",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-pitch/fonts/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf"
+    },
+    "Montserrat Heavy": {
+      "metric_font": "Montserrat Heavy",
+      "file": "fonts/95c1eb5fe669c84e2f8fa0b858ede6b77fbf1e79395256b9a9f20cf5f11d0f34.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/95c1eb5fe669c84e2f8fa0b858ede6b77fbf1e79395256b9a9f20cf5f11d0f34.ttf",
+          "cyrillic": true,
+          "family": "Montserrat",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-pitch/fonts/95c1eb5fe669c84e2f8fa0b858ede6b77fbf1e79395256b9a9f20cf5f11d0f34.ttf"
+    },
+    "Montserrat Italics": {
+      "metric_font": "Montserrat Italics",
+      "file": "fonts/e4f06b07a5364c201613999937e9ad41cf713c03e2b2d6923e6998d717c96ef4.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/e4f06b07a5364c201613999937e9ad41cf713c03e2b2d6923e6998d717c96ef4.ttf",
+          "cyrillic": true,
+          "family": "Montserrat",
+          "style": "Italic"
+        }
+      },
+      "metric_file": "native-pitch/fonts/e4f06b07a5364c201613999937e9ad41cf713c03e2b2d6923e6998d717c96ef4.ttf"
+    },
+    "Montserrat Medium": {
+      "metric_font": "Montserrat Medium",
+      "file": "fonts/9b2a9eb2cc1d610ecdf19f5e549d557408fc2334bf381351ff14e1c8622f3b34.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/9b2a9eb2cc1d610ecdf19f5e549d557408fc2334bf381351ff14e1c8622f3b34.ttf",
+          "cyrillic": true,
+          "family": "Montserrat",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-pitch/fonts/9b2a9eb2cc1d610ecdf19f5e549d557408fc2334bf381351ff14e1c8622f3b34.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-pitch/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Manrope": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-pitch/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    }
+  }
+}

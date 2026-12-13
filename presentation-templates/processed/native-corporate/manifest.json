@@ -1,0 +1,2043 @@
+{
+  "id": "native-corporate",
+  "name": "Корпоративный ритм",
+  "service_slides": [],
+  "exclude_slides": [
+    8
+  ],
+  "cover_slide": 1,
+  "closing_slide": 10,
+  "data_slides": [
+    8
+  ],
+  "semantic_keywords": [
+    "универсальный",
+    "компания",
+    "проект"
+  ],
+  "vector_slide_policy": {
+    "8": "chart/raster plot with sample series, excluded until data is rebound"
+  },
+  "notes": "Cy Grotesk V3 Grand + Garet + Horizon, корпоративная типографика и контрастные формы.8 — графики/образцы серий. СайтыReallyGreatSite и образцы имён/компаний не должны оставаться в новой работе.",
+  "fonts": [
+    "Cy Grotesk V3 Grand",
+    "Garet",
+    "Garet Bold",
+    "Horizon"
+  ],
+  "colors": [
+    "FFFFFF",
+    "444E55",
+    "000000",
+    "0D0D0D",
+    "545454",
+    "97A4AF",
+    "737373",
+    "F1F1F1",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image2.jpeg",
+    "ppt/media/image18.png"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [],
+  "semantic_media": {},
+  "font_fallbacks": {
+    "Horizon": "Manrope"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "c7308e5c7f6fe7ff72693428a1d319055e23c765378404b200199002f935f2ab",
+  "slide_count": 10,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон5.pptx",
+  "fingerprint": "770f3ac480724e77fa06b7ff60b64402b31017628fc38524f8e6b84870b97c36",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Corporate",
+          "font": "Manrope",
+          "size_pt": 94.65,
+          "bold": false,
+          "width_pt": 1106.11,
+          "height_pt": 136.05,
+          "line_height": 1.14,
+          "box": [
+            2120225,
+            3819845,
+            14047550,
+            1727850
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "PRESENTATION",
+          "font": "Cy Grotesk V3 Grand",
+          "size_pt": 41.61,
+          "bold": false,
+          "width_pt": 658.66,
+          "height_pt": 56.65,
+          "line_height": 1.14,
+          "box": [
+            4961505,
+            5461971,
+            8364990,
+            719434
+          ],
+          "metric_font": "Cy Grotesk V3 Grand",
+          "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            18288000,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image1.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "welcome",
+          "font": "Manrope",
+          "size_pt": 69.99,
+          "bold": false,
+          "width_pt": 645.28,
+          "height_pt": 100.0,
+          "line_height": 1.14,
+          "box": [
+            8695375,
+            2984821,
+            8195112,
+            1270000
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "ABOUT US",
+          "font": "Cy Grotesk V3 Grand",
+          "size_pt": 41.61,
+          "bold": false,
+          "width_pt": 397.67,
+          "height_pt": 56.18,
+          "line_height": 1.14,
+          "box": [
+            8695375,
+            2346680,
+            5050396,
+            713447
+          ],
+          "metric_font": "Cy Grotesk V3 Grand",
+          "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 580.89,
+          "height_pt": 248.0,
+          "line_height": 1.14,
+          "box": [
+            8695375,
+            4647844,
+            7377357,
+            3149601
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "custom",
+          "box": [
+            -164904,
+            -226743,
+            8403928,
+            10915629
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image3.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "History",
+          "font": "Manrope",
+          "size_pt": 69.99,
+          "bold": false,
+          "width_pt": 587.17,
+          "height_pt": 100.0,
+          "line_height": 1.14,
+          "box": [
+            5415482,
+            1671843,
+            7457035,
+            1270000
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s19",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "COMPANY",
+          "font": "Cy Grotesk V3 Grand",
+          "size_pt": 41.61,
+          "bold": false,
+          "width_pt": 658.66,
+          "height_pt": 56.18,
+          "line_height": 1.14,
+          "box": [
+            4961505,
+            1109902,
+            8364990,
+            713447
+          ],
+          "metric_font": "Cy Grotesk V3 Grand",
+          "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s20",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "2024 - 2027",
+          "font": "Garet",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            2322171,
+            4374605,
+            3634104,
+            422275
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s21",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "2027 - 2029",
+          "font": "Garet",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            7704336,
+            4374605,
+            3634104,
+            422275
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s22",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "2030 - 2035",
+          "font": "Garet",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            13190369,
+            4374605,
+            3634104,
+            422275
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s23",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "Borcelle",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 190.95,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            2926677,
+            4939733,
+            2425092,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s24",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "Larana Company",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 335.35,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            7391895,
+            4939733,
+            4258986,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s25",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Liceria Studio",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 226.25,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            13570733,
+            4939733,
+            2873377,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s29",
+          "kind": "body",
+          "max_chars": 157,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 285.92,
+          "height_pt": 164.75,
+          "line_height": 1.14,
+          "box": [
+            2322171,
+            5861049,
+            3631230,
+            2092326
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s30",
+          "kind": "body",
+          "max_chars": 157,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 164.75,
+          "line_height": 1.14,
+          "box": [
+            7704336,
+            5861049,
+            3634104,
+            2092326
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s31",
+          "kind": "body",
+          "max_chars": 157,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 164.75,
+          "line_height": 1.14,
+          "box": [
+            13190369,
+            5861049,
+            3634104,
+            2092326
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            18288000,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image4.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "our company",
+          "font": "Manrope",
+          "size_pt": 69.99,
+          "bold": false,
+          "width_pt": 685.06,
+          "height_pt": 162.3,
+          "line_height": 1.14,
+          "box": [
+            1802414,
+            4370433,
+            8700292,
+            2061210
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "INTRODUCE",
+          "font": "Cy Grotesk V3 Grand",
+          "size_pt": 41.61,
+          "bold": false,
+          "width_pt": 452.12,
+          "height_pt": 56.18,
+          "line_height": 1.14,
+          "box": [
+            1802414,
+            3541792,
+            5741929,
+            713447
+          ],
+          "metric_font": "Cy Grotesk V3 Grand",
+          "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s19",
+          "kind": "body",
+          "max_chars": 111,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 354.43,
+          "height_pt": 109.25,
+          "line_height": 1.14,
+          "box": [
+            12514037,
+            1942455,
+            4501224,
+            1387476
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s20",
+          "kind": "body",
+          "max_chars": 111,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 354.43,
+          "height_pt": 109.25,
+          "line_height": 1.14,
+          "box": [
+            12514037,
+            4940944,
+            4501224,
+            1387476
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s21",
+          "kind": "body",
+          "max_chars": 111,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 354.43,
+          "height_pt": 109.25,
+          "line_height": 1.14,
+          "box": [
+            12514037,
+            7936237,
+            4501224,
+            1387476
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s25",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "History",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 174.04,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            13416957,
+            1133102,
+            2210343,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s26",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Feature",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 160.16,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            13416957,
+            4131591,
+            2033985,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s27",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Benefit",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 160.16,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            13416957,
+            7126884,
+            2033985,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            -193754,
+            -102870,
+            11470174,
+            10600180
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image5.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "choose us",
+          "font": "Manrope",
+          "size_pt": 70.0,
+          "bold": false,
+          "width_pt": 623.47,
+          "height_pt": 100.75,
+          "line_height": 1.14,
+          "box": [
+            1665918,
+            2749054,
+            7918077,
+            1279521
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 529.51,
+          "height_pt": 248.0,
+          "line_height": 1.14,
+          "box": [
+            1665918,
+            4401934,
+            6724831,
+            3149601
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "WHY",
+          "font": "Cy Grotesk V3 Grand",
+          "size_pt": 41.61,
+          "bold": false,
+          "width_pt": 187.79,
+          "height_pt": 56.18,
+          "line_height": 1.14,
+          "box": [
+            1665918,
+            2007032,
+            2384926,
+            713447
+          ],
+          "metric_font": "Cy Grotesk V3 Grand",
+          "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s10",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9828816,
+            1474091,
+            7132700,
+            7132700
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image6.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s24",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "business team",
+          "font": "Manrope",
+          "size_pt": 69.99,
+          "bold": false,
+          "width_pt": 975.97,
+          "height_pt": 100.0,
+          "line_height": 1.14,
+          "box": [
+            2946618,
+            1671843,
+            12394764,
+            1270000
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s25",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "MEET OUR",
+          "font": "Cy Grotesk V3 Grand",
+          "size_pt": 41.61,
+          "bold": false,
+          "width_pt": 455.92,
+          "height_pt": 56.18,
+          "line_height": 1.14,
+          "box": [
+            6248900,
+            1109902,
+            5790200,
+            713447
+          ],
+          "metric_font": "Cy Grotesk V3 Grand",
+          "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s26",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "AARON LOEB",
+          "font": "Garet",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            1367173,
+            7345333,
+            3634104,
+            422275
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s27",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "CHAD GIBBONS",
+          "font": "Garet",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            5240580,
+            7345333,
+            3634104,
+            422275
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s28",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "CHIDI EZE",
+          "font": "Garet",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            9214470,
+            7345333,
+            3634104,
+            422275
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s29",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "DREW FEIG",
+          "font": "Garet",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 286.15,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            13286724,
+            7345333,
+            3634104,
+            422275
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s30",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Founder Borcelle",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 283.99,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            1369127,
+            7872361,
+            3606693,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s31",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Marketing",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 283.99,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            5242534,
+            7872361,
+            3606693,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s32",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Creative Design",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 283.99,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            9216424,
+            7872361,
+            3606693,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s33",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Manager",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 283.99,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            13288678,
+            7872361,
+            3606693,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            18288000,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image7.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s16",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            1657079,
+            3784610,
+            3030789,
+            3030789
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image8.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s18",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            5530486,
+            3784610,
+            3030789,
+            3030789
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image9.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s20",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9516127,
+            3784610,
+            3030789,
+            3030789
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image10.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s22",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            13403737,
+            3784610,
+            3030789,
+            3030789
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image11.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Services",
+          "font": "Manrope",
+          "size_pt": 69.99,
+          "bold": false,
+          "width_pt": 549.47,
+          "height_pt": 100.0,
+          "line_height": 1.14,
+          "box": [
+            9498543,
+            1953291,
+            6978239,
+            1270000
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "BUSINESS",
+          "font": "Cy Grotesk V3 Grand",
+          "size_pt": 41.61,
+          "bold": false,
+          "width_pt": 397.67,
+          "height_pt": 56.18,
+          "line_height": 1.14,
+          "box": [
+            9508068,
+            1477969,
+            5050396,
+            713447
+          ],
+          "metric_font": "Cy Grotesk V3 Grand",
+          "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 118,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 494.68,
+          "height_pt": 81.5,
+          "line_height": 1.14,
+          "box": [
+            1588131,
+            2515832,
+            6282444,
+            1035051
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 124,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 522.45,
+          "height_pt": 81.5,
+          "line_height": 1.14,
+          "box": [
+            1588131,
+            4799673,
+            6635161,
+            1035051
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 121,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 509.96,
+          "height_pt": 81.5,
+          "line_height": 1.14,
+          "box": [
+            1588131,
+            7154057,
+            6476438,
+            1035051
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 7,
+          "sample": "Vision",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 114.33,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            1588131,
+            1829930,
+            1452002,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Mission",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 165.71,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            1588131,
+            4113771,
+            2104528,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Goals",
+          "font": "Garet Bold",
+          "size_pt": 24.99,
+          "bold": false,
+          "width_pt": 165.71,
+          "height_pt": 33.25,
+          "line_height": 1.14,
+          "box": [
+            1588131,
+            6468156,
+            2104528,
+            422275
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "custom",
+          "box": [
+            9684377,
+            -127,
+            8603623,
+            10287127
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image12.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s15",
+          "kind": "body",
+          "max_chars": 245,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 440.64,
+          "height_pt": 164.75,
+          "line_height": 1.14,
+          "box": [
+            2614911,
+            3946411,
+            5596138,
+            2092326
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s16",
+          "kind": "body",
+          "max_chars": 245,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e",
+          "font": "Garet",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 440.64,
+          "height_pt": 164.75,
+          "line_height": 1.14,
+          "box": [
+            10190544,
+            3946411,
+            5596138,
+            2092326
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s17",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Testimonial",
+          "font": "Manrope",
+          "size_pt": 69.99,
+          "bold": false,
+          "width_pt": 839.7,
+          "height_pt": 100.0,
+          "line_height": 1.14,
+          "box": [
+            3811935,
+            1275005,
+            10664129,
+            1270000
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "AARON LOEB",
+          "font": "Garet",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 184.78,
+          "height_pt": 26.75,
+          "line_height": 1.14,
+          "box": [
+            4139264,
+            6899162,
+            2346687,
+            339725
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s19",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "ESTELLE DARCY",
+          "font": "Garet",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 184.78,
+          "height_pt": 26.75,
+          "line_height": 1.14,
+          "box": [
+            11892250,
+            6899162,
+            2346687,
+            339725
+          ],
+          "metric_font": "Garet",
+          "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s20",
+          "kind": "title",
+          "max_chars": 17,
+          "sample": "Founder Salford",
+          "font": "Garet Bold",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 214.56,
+          "height_pt": 26.75,
+          "line_height": 1.14,
+          "box": [
+            4139264,
+            7267077,
+            2724901,
+            339725
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s21",
+          "kind": "title",
+          "max_chars": 17,
+          "sample": "Founder Fradel",
+          "font": "Garet Bold",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 214.56,
+          "height_pt": 26.75,
+          "line_height": 1.14,
+          "box": [
+            11892250,
+            7267077,
+            2724901,
+            339725
+          ],
+          "metric_font": "Garet Bold",
+          "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s10",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            2614911,
+            6679678,
+            1250997,
+            1250997
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image16.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s12",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            10190544,
+            6679678,
+            1250997,
+            1250997
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image17.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Thank You",
+          "font": "Manrope",
+          "size_pt": 69.99,
+          "bold": false,
+          "width_pt": 545.3,
+          "height_pt": 185.75,
+          "line_height": 1.14,
+          "box": [
+            5681334,
+            3892550,
+            6925331,
+            2359025
+          ],
+          "metric_font": "Manrope",
+          "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            18288000,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image20.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 9,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cy Grotesk V3 Grand": {
+      "metric_font": "Cy Grotesk V3 Grand",
+      "file": "fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "cyrillic": true,
+          "family": "Cy Grotesk V3 Grand",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-corporate/fonts/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Garet": {
+      "metric_font": "Garet",
+      "file": "fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "cyrillic": true,
+          "family": "Garet",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-corporate/fonts/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf"
+    },
+    "Garet Bold": {
+      "metric_font": "Garet Bold",
+      "file": "fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "cyrillic": true,
+          "family": "Garet",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-corporate/fonts/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Horizon": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": "Manrope",
+      "metric_approximation": false,
+      "source_cyrillic": false,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/9f88f5aa281dfc249079047f8ffdfcef96ec9291b2c62fd8ac4db3c0bed00e72.ttf",
+          "cyrillic": false,
+          "family": "Horizon",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-corporate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Manrope": {
+      "metric_font": "Manrope",
+      "file": "fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-corporate/fonts/e05fdc725f7ab0f8cce196ccfe94515c30a8cd02f7459589366fdfa4cf0595c8.ttf"
+    }
+  }
+}

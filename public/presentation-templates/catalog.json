@@ -1,0 +1,269 @@
+[
+  {
+    "id": "auto",
+    "name": "Без шаблона",
+    "description": "Свободная композиция с крупной типографикой, карточками и изображениями по смыслу.",
+    "tags": [
+      "Автоматическое оформление"
+    ],
+    "colors": [
+      "F4EEE4",
+      "242720",
+      "A84C36"
+    ],
+    "preview_count": 5,
+    "preview_format": "svg"
+  },
+  {
+    "id": "native-mono",
+    "name": "Монохром",
+    "description": "Белый фон, строгая геометрия, Poppins Light/SemiBold",
+    "tags": [
+      "PPTX-шаблон",
+      "18 макетов"
+    ],
+    "colors": [
+      "000000",
+      "3F3F3F",
+      "FFFFFF"
+    ],
+    "preview_count": 18,
+    "preview_format": "png",
+    "preview_width": 1280,
+    "preview_height": 720
+  },
+  {
+    "id": "native-puppy",
+    "name": "Тёплый коллаж",
+    "description": "Libre Baskerville + Anek Devanagari, тёплая бумага и терракотовый акцент",
+    "tags": [
+      "PPTX-шаблон",
+      "25 макетов"
+    ],
+    "colors": [
+      "5F7D95",
+      "657E93",
+      "5F8195"
+    ],
+    "preview_count": 25,
+    "preview_format": "png",
+    "preview_width": 960,
+    "preview_height": 540
+  },
+  {
+    "id": "native-debate",
+    "name": "Клуб идей",
+    "description": "Coustard + Inter; бумажные/фотоколлажные блоки",
+    "tags": [
+      "PPTX-шаблон",
+      "19 макетов"
+    ],
+    "colors": [
+      "143EFF",
+      "FFFFFF",
+      "000000"
+    ],
+    "preview_count": 19,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-medical",
+    "name": "Контрастный обзор",
+    "description": "Ubuntu, бело-красно-чёрная схема",
+    "tags": [
+      "PPTX-шаблон",
+      "14 макетов"
+    ],
+    "colors": [
+      "353536",
+      "FFFFFF",
+      "006AF0"
+    ],
+    "preview_count": 14,
+    "preview_format": "png",
+    "preview_width": 1280,
+    "preview_height": 720
+  },
+  {
+    "id": "native-climate",
+    "name": "Зелёный акцент",
+    "description": "Oswald + Century Gothic; контрастные зелёные/тёмные поля.24 — альтернативная обложка, сохранена в raw, не включается в контентную ротацию",
+    "tags": [
+      "PPTX-шаблон",
+      "21 макетов"
+    ],
+    "colors": [
+      "FBAE40",
+      "006AF0",
+      "011627"
+    ],
+    "preview_count": 21,
+    "preview_format": "png",
+    "preview_width": 1280,
+    "preview_height": 720
+  },
+  {
+    "id": "native-newspaper",
+    "name": "Газетная полоса",
+    "description": "Newsreader Regular/SemiBold; газетные рамки, линии и колонки",
+    "tags": [
+      "PPTX-шаблон",
+      "15 макетов"
+    ],
+    "colors": [
+      "000000",
+      "3F3F3F",
+      "FFFFFF"
+    ],
+    "preview_count": 15,
+    "preview_format": "png",
+    "preview_width": 1280,
+    "preview_height": 720
+  },
+  {
+    "id": "native-future",
+    "name": "Будущее связи",
+    "description": "Vollkorn + HK Grotesk, открытие и завершение крупной мыслью",
+    "tags": [
+      "PPTX-шаблон",
+      "15 макетов"
+    ],
+    "colors": [
+      "FFFFFF",
+      "000000",
+      "4D1354"
+    ],
+    "preview_count": 15,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-office",
+    "name": "Рабочая встреча",
+    "description": "HK Grotesk, спокойная деловая сетка",
+    "tags": [
+      "PPTX-шаблон",
+      "13 макетов"
+    ],
+    "colors": [
+      "141414",
+      "FFFFFF",
+      "283EFF"
+    ],
+    "preview_count": 13,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-war",
+    "name": "Сдержанная история",
+    "description": "Droid Serif + Lato",
+    "tags": [
+      "PPTX-шаблон",
+      "14 макетов"
+    ],
+    "colors": [
+      "141412",
+      "B52232",
+      "F6F5F3"
+    ],
+    "preview_count": 14,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-pitch",
+    "name": "Смелый питч",
+    "description": "Horizon + Montserrat, крупные разорванные слова/плашки и графическая иерархия.15 — образцы контактов, исключён",
+    "tags": [
+      "PPTX-шаблон",
+      "11 макетов"
+    ],
+    "colors": [
+      "FFFFFF",
+      "000000",
+      "F8F4EB"
+    ],
+    "preview_count": 11,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-corporate",
+    "name": "Корпоративный ритм",
+    "description": "Cy Grotesk V3 Grand + Garet + Horizon, корпоративная типографика и контрастные формы.8 — графики/образцы серий",
+    "tags": [
+      "PPTX-шаблон",
+      "9 макетов"
+    ],
+    "colors": [
+      "FFFFFF",
+      "444E55",
+      "000000"
+    ],
+    "preview_count": 9,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-venture",
+    "name": "Новая перспектива",
+    "description": "Agrandir + Palm Club; свободная композиция и крупные выразительные слова",
+    "tags": [
+      "PPTX-шаблон",
+      "13 макетов"
+    ],
+    "colors": [
+      "FFFFFF",
+      "E9480D",
+      "000000"
+    ],
+    "preview_count": 13,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-milk",
+    "name": "Мягкая редакция",
+    "description": "Bugaki + The Youngest Serif + Work Sans",
+    "tags": [
+      "PPTX-шаблон",
+      "9 макетов"
+    ],
+    "colors": [
+      "001C59",
+      "FDF9F2",
+      "1D56CF"
+    ],
+    "preview_count": 9,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  },
+  {
+    "id": "native-thesis",
+    "name": "Академический контраст",
+    "description": "Archivo Black + Poppins, академическая геометрия",
+    "tags": [
+      "PPTX-шаблон",
+      "8 макетов"
+    ],
+    "colors": [
+      "292B2D",
+      "F6F4F1",
+      "000000"
+    ],
+    "preview_count": 8,
+    "preview_format": "png",
+    "preview_width": 1920,
+    "preview_height": 1080
+  }
+]

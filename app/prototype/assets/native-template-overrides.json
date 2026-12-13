@@ -1,0 +1,2054 @@
+{
+  "clean-and-elegant-black-and-white-design.pptx": {
+    "id": "native-mono",
+    "name": "Монохром",
+    "service_slides": [
+      24,
+      25,
+      26
+    ],
+    "exclude_slides": [
+      12,
+      13,
+      14,
+      21,
+      22
+    ],
+    "cover_slide": 1,
+    "closing_slide": 23,
+    "data_slides": [
+      12,
+      13,
+      14
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "минимализм",
+      "монохром"
+    ],
+    "vector_slide_policy": {},
+    "notes": "Белый фон, строгая геометрия, Poppins Light/SemiBold. Слайды25–26 — редактируемая библиотека иконок. Макеты21–22 с устройствами сохраняются в raw, но не используются без контекста приложения/сайта.",
+    "fonts": [
+      "Poppins",
+      "Poppins Light",
+      "Poppins SemiBold"
+    ],
+    "colors": [
+      "000000",
+      "3F3F3F",
+      "FFFFFF",
+      "9E9E9E",
+      "FFCB25",
+      "252525",
+      "424242",
+      "010101",
+      "262A2D",
+      "686A6E",
+      "A5A4A2",
+      "262626"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [],
+    "branding_shape_ids": {
+      "ppt/slideMasters/slideMaster1.xml": [
+        9
+      ]
+    },
+    "branding_media": [
+      "ppt/media/image1.png",
+      "ppt/media/image2.png",
+      "ppt/media/image3.png",
+      "ppt/media/image4.png",
+      "ppt/media/image5.png"
+    ],
+    "semantic_media": {},
+    "font_fallbacks": {
+      "Poppins": "Manrope",
+      "Poppins Light": "Manrope",
+      "Poppins SemiBold": "Manrope"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "531b6999887a53c018a46c9677b653457b7b2f1a5f4a4bdda79543f117865288",
+    "slide_count": 26,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": [
+      "Embedded instructions in a service layout state not to remove slidesmania.com side attribution and not to sell the template as-is/modified. Attribution/redistribution terms require operator review; this audit preserves exact source instructions internally."
+    ]
+  },
+  "commemorate-take-your-puppy-to-the-office-day.pptx": {
+    "id": "native-puppy",
+    "name": "Тёплый коллаж",
+    "service_slides": [
+      2,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "exclude_slides": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      27,
+      28,
+      29,
+      31
+    ],
+    "cover_slide": 1,
+    "closing_slide": 35,
+    "data_slides": [
+      19,
+      27,
+      28,
+      29,
+      31
+    ],
+    "semantic_keywords": [
+      "животные",
+      "собаки",
+      "питомцы",
+      "офис",
+      "иллюстрация"
+    ],
+    "vector_slide_policy": {
+      "1": "animal-specific decorative artwork; retain only for pets/dogs topic, otherwise replace illustration in its original frame",
+      "24": "fixed world map; excluded from generic runtime",
+      "27": "fixed office plan/table; excluded from generic runtime",
+      "28": "chart image and sample data; excluded",
+      "29": "percentage chart image; excluded",
+      "36": "dog-themed icon pack, service only",
+      "43-56": "generic and domain-specific vector libraries; service only, choose individual semantic matches"
+    },
+    "notes": "Libre Baskerville + Anek Devanagari, тёплая бумага и терракотовый акцент. Служебные36–56 содержат стили, лицензии, исходники и наборы векторных ресурсов. Собачьи иллюстрации не являются нейтральными украшениями.",
+    "fonts": [
+      "Anek Devanagari",
+      "Libre Baskerville"
+    ],
+    "colors": [
+      "5F7D95",
+      "657E93",
+      "5F8195",
+      "869FB2",
+      "CFD9E0",
+      "000000",
+      "E3E9ED",
+      "FFFFFF",
+      "A5B7C5",
+      "F2F2F2",
+      "869FB1",
+      "667E92"
+    ],
+    "body_slides": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      25,
+      26,
+      30,
+      32,
+      33,
+      34
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [],
+    "branding_shape_ids": {},
+    "branding_media": [
+      "ppt/media/image29.png"
+    ],
+    "semantic_media": {},
+    "font_fallbacks": {
+      "Anek Devanagari": "Golos Text",
+      "Libre Baskerville": "Prata"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "ebcd43b62c164258930d5075205d29e1513d758098222f36b92ae47fedfbe170",
+    "slide_count": 56,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": [
+      "Source slides39/40 distinguish free (keep attribution/Thanks) and premium (may remove attribution) use. Source restrictions also mention templates/database/redistribution. Retain source terms internally and confirm operator rights before public distribution."
+    ]
+  },
+  "contest-of-ideas.pptx": {
+    "id": "native-debate",
+    "name": "Клуб идей",
+    "service_slides": [
+      2,
+      23,
+      24
+    ],
+    "exclude_slides": [
+      15,
+      21
+    ],
+    "cover_slide": 1,
+    "closing_slide": 22,
+    "data_slides": [
+      15,
+      21
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "обсуждение",
+      "образование",
+      "коллаж"
+    ],
+    "vector_slide_policy": {
+      "21": "plotted chart with sample values; excluded until chart data is rebound"
+    },
+    "notes": "Coustard + Inter; бумажные/фотоколлажные блоки. Слайд23 — resource page,24 — credits. Все фотографии/портреты в рабочих макетах должны заменяться по смыслу.",
+    "fonts": [
+      "Coustard",
+      "Inter",
+      "Inter SemiBold",
+      "Ubuntu"
+    ],
+    "colors": [
+      "143EFF",
+      "FFFFFF",
+      "000000",
+      "D8DEFF",
+      "D1D1D1",
+      "888888",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D",
+      "9BBB59",
+      "8064A2"
+    ],
+    "body_slides": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image1.png",
+      "ppt/media/image2.png",
+      "ppt/media/image3.png",
+      "ppt/media/image4.png",
+      "ppt/media/image5.png",
+      "ppt/media/image8.png",
+      "ppt/media/image9.png",
+      "ppt/media/image13.png",
+      "ppt/media/image15.png",
+      "ppt/media/image16.png",
+      "ppt/media/image18.png",
+      "ppt/media/image19.png",
+      "ppt/media/image20.png",
+      "ppt/media/image22.png",
+      "ppt/media/image23.png",
+      "ppt/media/image25.png",
+      "ppt/media/image26.png",
+      "ppt/media/image27.png",
+      "ppt/media/image29.png",
+      "ppt/media/image36.png",
+      "ppt/media/image37.png",
+      "ppt/media/image38.png",
+      "ppt/media/image39.png",
+      "ppt/media/image40.png",
+      "ppt/media/image41.png",
+      "ppt/media/image44.png",
+      "ppt/media/image45.png",
+      "ppt/media/image49.png",
+      "ppt/media/image51.png",
+      "ppt/media/image57.png",
+      "ppt/media/image59.png",
+      "ppt/media/image65.png",
+      "ppt/media/image69.png",
+      "ppt/media/image72.png",
+      "ppt/media/image77.png",
+      "ppt/media/image78.png",
+      "ppt/media/image79.png",
+      "ppt/media/image80.png",
+      "ppt/media/image82.png",
+      "ppt/media/image83.png",
+      "ppt/media/image85.png"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [
+      "ppt/media/image81.png"
+    ],
+    "semantic_media": {
+      "ppt/media/image28.png": [
+        "географ",
+        "планет",
+        "земл",
+        "глобал",
+        "международ",
+        "климат",
+        "эколог",
+        "geograph",
+        "global",
+        "planet"
+      ],
+      "ppt/media/image24.png": [
+        "запуск",
+        "развит",
+        "рост",
+        "будущ",
+        "инновац",
+        "старт",
+        "продвижен",
+        "стратег",
+        "перспектив",
+        "launch",
+        "growth"
+      ],
+      "ppt/media/image46.png": [
+        "дискус",
+        "дебат",
+        "защит",
+        "право",
+        "солидар",
+        "активизм",
+        "обществен",
+        "debate",
+        "solidar"
+      ],
+      "ppt/media/image60.png": [
+        "дискус",
+        "дебат",
+        "защит",
+        "право",
+        "солидар",
+        "активизм",
+        "обществен",
+        "debate",
+        "solidar"
+      ],
+      "ppt/media/image17.png": [
+        "команд",
+        "люд",
+        "аудитор",
+        "участник",
+        "коллектив",
+        "сотрудник",
+        "team",
+        "people"
+      ],
+      "ppt/media/image70.png": [
+        "команд",
+        "люд",
+        "аудитор",
+        "участник",
+        "коллектив",
+        "сотрудник",
+        "team",
+        "people"
+      ],
+      "ppt/media/image71.png": [
+        "связ",
+        "систем",
+        "взаимодейств",
+        "пересечен",
+        "объедин",
+        "структур",
+        "connect",
+        "system"
+      ]
+    },
+    "font_fallbacks": {
+      "Coustard": "Prata"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "de8189cf2d791f0ccf83b583b7775afe1b24e643ad7b29d4dfac705d0aef0c13",
+    "slide_count": 24,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "coronavirus-covid-19.pptx": {
+    "id": "native-medical",
+    "name": "Контрастный обзор",
+    "service_slides": [
+      2,
+      21,
+      22,
+      23,
+      24
+    ],
+    "exclude_slides": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "cover_slide": 1,
+    "closing_slide": 20,
+    "data_slides": [
+      15,
+      16,
+      17
+    ],
+    "semantic_keywords": [
+      "медицина",
+      "здоровье",
+      "вирус",
+      "биология"
+    ],
+    "vector_slide_policy": {
+      "1": "virus-specific graphics, not generic; replace/hide on unrelated topic",
+      "7": "symptom pictograms; retain only matching medical meaning",
+      "8": "transmission pictograms; retain only matching medical meaning",
+      "12": "hygiene pictograms; retain only matching medical meaning",
+      "17": "editable geographic map with fake source data: excluded from generic output",
+      "18": "video-loop/media demo: excluded",
+      "19": "break/timer demo: excluded",
+      "21-23": "medical and generic vector icon libraries: service only"
+    },
+    "notes": "Ubuntu, бело-красно-чёрная схема. Служебные21–24 содержат иконки и источники. Примерные данные2020 и карта17 не должны попадать в выдачу. Вирусы/медицинские пиктограммы условны по смыслу, не сохранять для произвольных тем.",
+    "fonts": [
+      "Ubuntu"
+    ],
+    "colors": [
+      "353536",
+      "FFFFFF",
+      "006AF0",
+      "A93332",
+      "FF0000",
+      "000102",
+      "011627",
+      "07090A",
+      "262934",
+      "ECA7B0",
+      "A4A3A4",
+      "44546A"
+    ],
+    "body_slides": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [],
+    "branding_shape_ids": {},
+    "branding_media": [
+      "ppt/media/image70.png"
+    ],
+    "semantic_media": {
+      "ppt/media/image2.png": [
+        "вирус",
+        "инфекц",
+        "коронавирус",
+        "covid",
+        "virus",
+        "эпидем",
+        "пандем"
+      ],
+      "ppt/media/image3.png": [
+        "вирус",
+        "инфекц",
+        "коронавирус",
+        "covid",
+        "virus",
+        "эпидем",
+        "пандем"
+      ],
+      "ppt/media/image17.png": [
+        "вирус",
+        "инфекц",
+        "коронавирус",
+        "covid",
+        "virus",
+        "эпидем",
+        "пандем"
+      ],
+      "ppt/media/image29.png": [
+        "вирус",
+        "инфекц",
+        "коронавирус",
+        "covid",
+        "virus",
+        "эпидем",
+        "пандем"
+      ],
+      "ppt/media/image30.png": [
+        "вирус",
+        "инфекц",
+        "коронавирус",
+        "covid",
+        "virus",
+        "эпидем",
+        "пандем"
+      ],
+      "ppt/media/image6.png": [
+        "дых",
+        "легк",
+        "лёгк",
+        "пневмон",
+        "breath",
+        "lung"
+      ],
+      "ppt/media/image8.png": [
+        "температур",
+        "лихорад",
+        "жар",
+        "fever",
+        "симптом"
+      ],
+      "ppt/media/image11.png": [
+        "каш",
+        "капель",
+        "передач",
+        "респиратор",
+        "cough",
+        "droplet"
+      ],
+      "ppt/media/image13.png": [
+        "симптом",
+        "насмор",
+        "выделен",
+        "nose"
+      ],
+      "ppt/media/image15.png": [
+        "маск",
+        "защит",
+        "профилакти",
+        "предотвращ",
+        "mask",
+        "protect"
+      ],
+      "ppt/media/image19.png": [
+        "маск",
+        "защит",
+        "профилакти",
+        "предотвращ",
+        "mask",
+        "protect"
+      ],
+      "ppt/media/image21.png": [
+        "мыл",
+        "рук",
+        "гигиен",
+        "wash",
+        "soap"
+      ],
+      "ppt/media/image31.png": [
+        "смерт",
+        "леталь",
+        "death",
+        "mortality"
+      ],
+      "ppt/media/image33.png": [
+        "пандем",
+        "глобал",
+        "распростран",
+        "эпидем",
+        "pandemic"
+      ],
+      "ppt/media/image36.png": [
+        "симптом",
+        "инфекц",
+        "заболев",
+        "illness"
+      ],
+      "ppt/media/image38.png": [
+        "больниц",
+        "медицин",
+        "госпитал",
+        "hospital"
+      ],
+      "ppt/media/image40.png": [
+        "безопас",
+        "защит",
+        "предотвращ",
+        "risk",
+        "профилакти"
+      ],
+      "ppt/media/image42.png": [
+        "госпитал",
+        "стационар",
+        "терап",
+        "лечен",
+        "patient"
+      ],
+      "ppt/media/image44.png": [
+        "контакт",
+        "прикоснов",
+        "гигиен",
+        "face",
+        "touch"
+      ],
+      "ppt/media/image46.png": [
+        "дезинф",
+        "санитар",
+        "поверхност",
+        "disinfect"
+      ],
+      "ppt/media/image48.png": [
+        "диагност",
+        "выявлен",
+        "тестир",
+        "исследован",
+        "test",
+        "diagnos"
+      ],
+      "ppt/media/image50.png": [
+        "каш",
+        "капель",
+        "респиратор",
+        "cough"
+      ],
+      "ppt/media/image52.png": [
+        "медсестр",
+        "врач",
+        "медицин",
+        "помощь",
+        "персонал"
+      ],
+      "ppt/media/image54.png": [
+        "скор",
+        "неотлож",
+        "транспорт",
+        "ambulance"
+      ],
+      "ppt/media/image56.png": [
+        "карантин",
+        "изоляц",
+        "quarant"
+      ],
+      "ppt/media/image58.png": [
+        "мыть",
+        "рук",
+        "гигиен",
+        "wash"
+      ],
+      "ppt/media/image60.png": [
+        "животн",
+        "летуч",
+        "зооноз",
+        "animal",
+        "bat"
+      ],
+      "ppt/media/image62.png": [
+        "гигиен",
+        "бумаг",
+        "санитар",
+        "toilet"
+      ],
+      "ppt/media/image64.png": [
+        "протокол",
+        "анамнез",
+        "запис",
+        "медицин",
+        "record"
+      ],
+      "ppt/media/image66.png": [
+        "лекар",
+        "медикамент",
+        "терап",
+        "лечен",
+        "medicine"
+      ],
+      "ppt/media/image68.png": [
+        "насмор",
+        "чих",
+        "симптом",
+        "sneez"
+      ]
+    },
+    "font_fallbacks": {},
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "ae9a0b1e4cbfbc654bb4189694358d5c3757bb190a08f3cc553cd7e9ce6762a2",
+    "slide_count": 24,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": [
+      "Source instruction slide references Creative Commons Attribution4.0/Slidecore. Keep original terms and resource credits in raw/internal source metadata."
+    ]
+  },
+  "gron-climate-change.pptx": {
+    "id": "native-climate",
+    "name": "Зелёный акцент",
+    "service_slides": [
+      2,
+      25,
+      26,
+      27
+    ],
+    "exclude_slides": [
+      6,
+      24
+    ],
+    "cover_slide": 1,
+    "closing_slide": 23,
+    "data_slides": [
+      6,
+      9
+    ],
+    "semantic_keywords": [
+      "экология",
+      "природа",
+      "климат",
+      "устойчивое развитие"
+    ],
+    "vector_slide_policy": {
+      "6": "four source-era climate numbers, excluded from generic rotation",
+      "9": "photo collage; replace each content photo, do not preserve old year/statistical prose",
+      "16": "portrait of Greta Thunberg and quotation; replace the portrait/text unless the slide really concerns her",
+      "25": "ecology icon library, service only",
+      "26": "general vector library, service only"
+    },
+    "notes": "Oswald + Century Gothic; контрастные зелёные/тёмные поля.24 — альтернативная обложка, сохранена в raw, не включается в контентную ротацию. Экологические пиктограммы использовать только при совпадении темы.",
+    "fonts": [
+      "+mj-lt",
+      "Arial",
+      "Century Gothic",
+      "Oswald"
+    ],
+    "colors": [
+      "FBAE40",
+      "006AF0",
+      "011627",
+      "C00000",
+      "F6F6F9",
+      "0D0A17",
+      "C7C7C5",
+      "BEBAB9",
+      "A4A3A4",
+      "0D0A0B",
+      "FFFFFF",
+      "454955"
+    ],
+    "body_slides": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [],
+    "branding_shape_ids": {},
+    "branding_media": [
+      "ppt/media/image67.png"
+    ],
+    "semantic_media": {
+      "ppt/media/image1.png": [
+        "географ",
+        "планет",
+        "земл",
+        "глобал",
+        "международ",
+        "климат",
+        "эколог",
+        "geograph",
+        "global",
+        "planet"
+      ],
+      "ppt/media/image36.png": [
+        "географ",
+        "планет",
+        "земл",
+        "глобал",
+        "международ",
+        "климат",
+        "эколог",
+        "geograph",
+        "global",
+        "planet"
+      ],
+      "ppt/media/image24.png": [
+        "эколог",
+        "природ",
+        "биоразно",
+        "лес",
+        "дерев",
+        "растен",
+        "сохране",
+        "nature",
+        "plant",
+        "forest"
+      ],
+      "ppt/media/image27.png": [
+        "эколог",
+        "природ",
+        "биоразно",
+        "лес",
+        "дерев",
+        "растен",
+        "сохране",
+        "nature",
+        "plant",
+        "forest"
+      ],
+      "ppt/media/image28.png": [
+        "эколог",
+        "природ",
+        "биоразно",
+        "лес",
+        "дерев",
+        "растен",
+        "сохране",
+        "nature",
+        "plant",
+        "forest"
+      ],
+      "ppt/media/image34.png": [
+        "эколог",
+        "природ",
+        "биоразно",
+        "лес",
+        "дерев",
+        "растен",
+        "сохране",
+        "nature",
+        "plant",
+        "forest"
+      ],
+      "ppt/media/image37.png": [
+        "атом",
+        "ядер",
+        "физик",
+        "nuclear",
+        "atom"
+      ],
+      "ppt/media/image39.png": [
+        "аккумулят",
+        "батар",
+        "накопител",
+        "battery",
+        "storage"
+      ],
+      "ppt/media/image41.png": [
+        "биотоплив",
+        "топлив",
+        "бензин",
+        "заправ",
+        "fuel"
+      ],
+      "ppt/media/image43.png": [
+        "насеком",
+        "биоразно",
+        "экосистем",
+        "insect"
+      ],
+      "ppt/media/image45.png": [
+        "биоразно",
+        "природ",
+        "эколог",
+        "сохране",
+        "nature"
+      ],
+      "ppt/media/image47.png": [
+        "энерг",
+        "солн",
+        "возобнов",
+        "переход",
+        "solar",
+        "energy"
+      ],
+      "ppt/media/image49.png": [
+        "электромоб",
+        "автомоб",
+        "транспорт",
+        "заряд",
+        "electric",
+        "vehicle"
+      ],
+      "ppt/media/image51.png": [
+        "растен",
+        "лес",
+        "дерев",
+        "биоразно",
+        "plant",
+        "forest"
+      ],
+      "ppt/media/image53.png": [
+        "иде",
+        "решен",
+        "инновац",
+        "солн",
+        "энерг",
+        "idea"
+      ],
+      "ppt/media/image55.png": [
+        "вод",
+        "океан",
+        "мор",
+        "water",
+        "ocean"
+      ],
+      "ppt/media/image57.png": [
+        "лед",
+        "лёд",
+        "ледник",
+        "тая",
+        "потеплен",
+        "ice",
+        "glacier"
+      ],
+      "ppt/media/image59.png": [
+        "ветр",
+        "турбин",
+        "возобнов",
+        "wind"
+      ],
+      "ppt/media/image61.png": [
+        "географ",
+        "глобал",
+        "планет",
+        "земл",
+        "климат",
+        "planet",
+        "earth"
+      ],
+      "ppt/media/image63.png": [
+        "дом",
+        "энергоэффектив",
+        "здан",
+        "солн",
+        "home",
+        "building"
+      ],
+      "ppt/media/image65.png": [
+        "погод",
+        "шторм",
+        "гроз",
+        "потеплен",
+        "климат",
+        "weather",
+        "storm"
+      ]
+    },
+    "font_fallbacks": {},
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "8c4a90d7f80e7ffb6197064c73706888630700b352e82183cdefd7bc3116ddb0",
+    "slide_count": 27,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": [
+      "Source instruction slide references Creative Commons Attribution4.0/Slidecore. Keep original terms and resource credits in raw/internal source metadata."
+    ]
+  },
+  "journalistic-layout.pptx": {
+    "id": "native-newspaper",
+    "name": "Газетная полоса",
+    "service_slides": [
+      19,
+      20,
+      21
+    ],
+    "exclude_slides": [
+      11,
+      16,
+      17
+    ],
+    "cover_slide": 1,
+    "closing_slide": 18,
+    "data_slides": [
+      11
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "газета",
+      "исследование",
+      "гуманитарный"
+    ],
+    "vector_slide_policy": {
+      "11": "hand-built bar chart with sample percentages; excluded",
+      "16": "device mockup: only useful for app/web topic, not generic rotation",
+      "17": "device mockup: only useful for app/web topic, not generic rotation",
+      "20-21": "vector icon library, service only"
+    },
+    "notes": "Newsreader Regular/SemiBold; газетные рамки, линии и колонки. Повторяющиеся Title of your presentation/section labels являются динамическими слотами, не новым содержанием. Структурные номера и шапку нужно обновлять последовательно.",
+    "fonts": [
+      "Newsreader",
+      "Newsreader SemiBold"
+    ],
+    "colors": [
+      "000000",
+      "3F3F3F",
+      "FFFFFF",
+      "FFCB25",
+      "434343",
+      "252525",
+      "424242",
+      "010101",
+      "262A2D",
+      "686A6E",
+      "262626",
+      "4E4F51"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image9.jpg"
+    ],
+    "branding_shape_ids": {
+      "ppt/slideMasters/slideMaster1.xml": [
+        10
+      ]
+    },
+    "branding_media": [
+      "ppt/media/image1.png",
+      "ppt/media/image2.png",
+      "ppt/media/image3.png",
+      "ppt/media/image4.png",
+      "ppt/media/image5.png"
+    ],
+    "semantic_media": {},
+    "font_fallbacks": {
+      "Newsreader": "Prata",
+      "Newsreader SemiBold": "Prata"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "71f8fdec31e6c1a7a08f58ff60e7d131f15c64ec362c6150ece4194fcb845344",
+    "slide_count": 21,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": [
+      "Embedded instructions in a service layout state not to remove slidesmania.com side attribution and not to sell the template as-is/modified. Attribution/redistribution terms require operator review; this audit preserves exact source instructions internally."
+    ]
+  },
+  "шаблон1.pptx": {
+    "id": "native-future",
+    "name": "Будущее связи",
+    "service_slides": [],
+    "exclude_slides": [],
+    "cover_slide": 1,
+    "closing_slide": 15,
+    "data_slides": [],
+    "semantic_keywords": [
+      "универсальный",
+      "технологии",
+      "коммуникация"
+    ],
+    "vector_slide_policy": {},
+    "notes": "Vollkorn + HK Grotesk, открытие и завершение крупной мыслью. Слайды1/15 — полноценные типографические макеты, не служебные. Полноценные изображения зачастую находятся в a:blipFill у обычных фигур, а не в p:pic.",
+    "fonts": [
+      "HK Grotesk Bold",
+      "HK Grotesk Medium",
+      "Noto Sans JP",
+      "Vollkorn",
+      "Vollkorn Italics"
+    ],
+    "colors": [
+      "FFFFFF",
+      "000000",
+      "4D1354",
+      "731F7D",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D",
+      "9BBB59",
+      "8064A2",
+      "4BACC6",
+      "F79646"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image1.png",
+      "ppt/media/image2.png",
+      "ppt/media/image3.png",
+      "ppt/media/image4.png",
+      "ppt/media/image5.png"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [],
+    "semantic_media": {},
+    "font_fallbacks": {},
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "017fde35cacc0dcaa8e023bbc5795e3d5a6406f3cda1f148e2e3cee72bde759b",
+    "slide_count": 15,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "шаблон2.pptx": {
+    "id": "native-office",
+    "name": "Рабочая встреча",
+    "service_slides": [],
+    "exclude_slides": [],
+    "cover_slide": 1,
+    "closing_slide": 13,
+    "data_slides": [],
+    "semantic_keywords": [
+      "универсальный",
+      "деловой",
+      "совещание"
+    ],
+    "vector_slide_policy": {},
+    "notes": "HK Grotesk, спокойная деловая сетка. ТН/название компании/дата/контакт в футерах — образцы идентичности, а не часть новой темы. Слайды3 и11 содержат текст внутри групп: не считать пустыми.",
+    "fonts": [
+      "HK Grotesk Bold",
+      "HK Grotesk Medium",
+      "HK Grotesk Semi-Bold"
+    ],
+    "colors": [
+      "141414",
+      "FFFFFF",
+      "283EFF",
+      "3CDA7D",
+      "F6F6F6",
+      "000000",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D",
+      "9BBB59",
+      "8064A2"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image1.png",
+      "ppt/media/image3.png",
+      "ppt/media/image5.png",
+      "ppt/media/image15.png",
+      "ppt/media/image18.png",
+      "ppt/media/image21.png",
+      "ppt/media/image23.png"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [],
+    "semantic_media": {
+      "ppt/media/image9.png": [
+        "документ",
+        "сертификат",
+        "достижен",
+        "результат",
+        "качество",
+        "document",
+        "certificate"
+      ],
+      "ppt/media/image11.png": [
+        "почт",
+        "сообщен",
+        "коммуникац",
+        "обратн",
+        "связ",
+        "mail",
+        "message"
+      ],
+      "ppt/media/image13.png": [
+        "сайт",
+        "браузер",
+        "интерфейс",
+        "цифров",
+        "систем",
+        "информац",
+        "website",
+        "browser"
+      ]
+    },
+    "font_fallbacks": {},
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "e6425bda75de6d2bc98915180e9186df8de7264aa52cff305cb5a3cd1e77e7ea",
+    "slide_count": 13,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "шаблон3.pptx": {
+    "id": "native-war",
+    "name": "Сдержанная история",
+    "service_slides": [],
+    "exclude_slides": [
+      12
+    ],
+    "cover_slide": 1,
+    "closing_slide": 15,
+    "data_slides": [
+      12
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "история",
+      "аналитика"
+    ],
+    "vector_slide_policy": {
+      "12": "native table with source casualty data; excluded until native table values are rebound"
+    },
+    "notes": "Droid Serif + Lato. Фотографии внутри заливок фигур, почти нет p:pic. Исходная военная тематика заменяется содержимым заказа, а не остаётся нейтральным фоном. Контакт/сайт на15 — sample footer.",
+    "fonts": [
+      "Droid Serif",
+      "Lato",
+      "Lato Bold"
+    ],
+    "colors": [
+      "141412",
+      "B52232",
+      "F6F5F3",
+      "000000",
+      "CF3140",
+      "F6F6F4",
+      "FFFFFF",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D",
+      "9BBB59"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [],
+    "branding_shape_ids": {},
+    "branding_media": [],
+    "semantic_media": {},
+    "font_fallbacks": {},
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "a4cb83b60738e1bd94e11678fb7a8da5b091c0931caa6c38c93e4af38e200bf5",
+    "slide_count": 15,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "шаблон4.pptx": {
+    "id": "native-pitch",
+    "name": "Смелый питч",
+    "service_slides": [],
+    "exclude_slides": [
+      4,
+      5,
+      7,
+      9,
+      15
+    ],
+    "cover_slide": 1,
+    "closing_slide": 16,
+    "data_slides": [
+      7,
+      9
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "питч",
+      "проект"
+    ],
+    "vector_slide_policy": {
+      "4": "device mockup, not in generic rotation",
+      "5": "device mockup, not in generic rotation",
+      "7": "bar chart image with stale source values, excluded",
+      "9": "donut chart image with stale source values, excluded",
+      "6": "timeline labels are dynamic; do not retain sample years as facts",
+      "14": "timeline labels are dynamic; do not retain sample years as facts"
+    },
+    "notes": "Horizon + Montserrat, крупные разорванные слова/плашки и графическая иерархия.15 — образцы контактов, исключён. Повторяющиеся Product/Traction и похожие строки могут быть намеренными дубликатами с разным оформлением, заменять согласованно, не удалять как водяной знак.",
+    "fonts": [
+      "Horizon",
+      "Montserrat",
+      "Montserrat Bold",
+      "Montserrat Heavy",
+      "Montserrat Italics",
+      "Montserrat Medium"
+    ],
+    "colors": [
+      "FFFFFF",
+      "000000",
+      "F8F4EB",
+      "2E2D2D",
+      "333333",
+      "BCBCBB",
+      "2E2E2E",
+      "010101",
+      "E9E8E9",
+      "555555",
+      "727171",
+      "969696"
+    ],
+    "body_slides": [
+      2,
+      3,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image1.jpeg",
+      "ppt/media/image2.png",
+      "ppt/media/image3.png",
+      "ppt/media/image4.png",
+      "ppt/media/image6.png",
+      "ppt/media/image7.png",
+      "ppt/media/image8.png",
+      "ppt/media/image11.jpeg"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [],
+    "semantic_media": {},
+    "font_fallbacks": {
+      "Horizon": "Manrope"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "16d725301234ddb1c7436e36c67444cde17f02a414ded8dabdcf617f5d43df32",
+    "slide_count": 16,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "шаблон5.pptx": {
+    "id": "native-corporate",
+    "name": "Корпоративный ритм",
+    "service_slides": [],
+    "exclude_slides": [
+      8
+    ],
+    "cover_slide": 1,
+    "closing_slide": 10,
+    "data_slides": [
+      8
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "компания",
+      "проект"
+    ],
+    "vector_slide_policy": {
+      "8": "chart/raster plot with sample series, excluded until data is rebound"
+    },
+    "notes": "Cy Grotesk V3 Grand + Garet + Horizon, корпоративная типографика и контрастные формы.8 — графики/образцы серий. СайтыReallyGreatSite и образцы имён/компаний не должны оставаться в новой работе.",
+    "fonts": [
+      "Cy Grotesk V3 Grand",
+      "Garet",
+      "Garet Bold",
+      "Horizon"
+    ],
+    "colors": [
+      "FFFFFF",
+      "444E55",
+      "000000",
+      "0D0D0D",
+      "545454",
+      "97A4AF",
+      "737373",
+      "F1F1F1",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image2.jpeg",
+      "ppt/media/image18.png"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [],
+    "semantic_media": {},
+    "font_fallbacks": {
+      "Horizon": "Manrope"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "c7308e5c7f6fe7ff72693428a1d319055e23c765378404b200199002f935f2ab",
+    "slide_count": 10,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "шаблон6.pptx": {
+    "id": "native-venture",
+    "name": "Новая перспектива",
+    "service_slides": [],
+    "exclude_slides": [
+      11
+    ],
+    "cover_slide": 1,
+    "closing_slide": 14,
+    "data_slides": [
+      11
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "проект",
+      "бизнес",
+      "стартап"
+    ],
+    "vector_slide_policy": {
+      "11": "financial forecast chart image, excluded until data is rebound"
+    },
+    "notes": "Agrandir + Palm Club; свободная композиция и крупные выразительные слова. ПовторяющиесяINGOUDE COMPANY, дата12JUNE2030, контакты и @reallygreatsite — образцы идентичности/служебные подписи. Фото в заливках фигур.",
+    "fonts": [
+      "Agrandir",
+      "Agrandir Bold",
+      "Agrandir Grand Bold",
+      "Agrandir Grand Heavy",
+      "Palm Club"
+    ],
+    "colors": [
+      "FFFFFF",
+      "E9480D",
+      "000000",
+      "242424",
+      "F0F0F0",
+      "616161",
+      "FFB093",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D",
+      "9BBB59"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image1.png",
+      "ppt/media/image3.png",
+      "ppt/media/image23.png"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [],
+    "semantic_media": {
+      "ppt/media/image5.png": [
+        "анализ",
+        "исследован",
+        "данн",
+        "оценк",
+        "показател",
+        "изучен",
+        "analytics",
+        "research"
+      ],
+      "ppt/media/image7.png": [
+        "рост",
+        "развит",
+        "динамик",
+        "прогресс",
+        "увелич",
+        "перспектив",
+        "growth"
+      ],
+      "ppt/media/image9.png": [
+        "иде",
+        "команд",
+        "совмест",
+        "участник",
+        "ideas",
+        "teamwork"
+      ],
+      "ppt/media/image11.png": [
+        "команд",
+        "люд",
+        "участник",
+        "коллектив",
+        "сотрудник",
+        "team"
+      ],
+      "ppt/media/image32.png": [
+        "прогресс",
+        "этап",
+        "развит",
+        "будущ",
+        "стратег",
+        "план",
+        "progress",
+        "roadmap"
+      ]
+    },
+    "font_fallbacks": {
+      "Agrandir": "Manrope",
+      "Agrandir Bold": "Manrope",
+      "Agrandir Grand Bold": "Manrope",
+      "Agrandir Grand Heavy": "Manrope",
+      "Palm Club": "Prata"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "8205a5792f030a08adc7d8b366dcd05bb45a74e7228a9a68564d78dc30b11f7b",
+    "slide_count": 14,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "шаблон7.pptx": {
+    "id": "native-milk",
+    "name": "Мягкая редакция",
+    "service_slides": [],
+    "exclude_slides": [
+      9
+    ],
+    "cover_slide": 1,
+    "closing_slide": 10,
+    "data_slides": [],
+    "semantic_keywords": [
+      "продукты",
+      "питание",
+      "молоко",
+      "ферма",
+      "редакционный"
+    ],
+    "vector_slide_policy": {
+      "1": "milk-themed illustrations; retain only if new slide concerns dairy/food; otherwise replace in same bounds",
+      "3": "farm/dairy process imagery is topic-specific",
+      "4": "milk varieties and product imagery is topic-specific",
+      "6": "plant-based milk imagery is topic-specific",
+      "7": "source percentage must be replaced with provided number or a structural count, never kept"
+    },
+    "notes": "Bugaki + The Youngest Serif + Work Sans. Town & Co. и контакты повторяются в группах.9 — контакты, исключён. Декоративные фигуры сохраняются, но молочная продукция/ферма не должна сохраняться на посторонних темах.",
+    "fonts": [
+      "Bugaki",
+      "The Youngest Serif",
+      "Work Sans"
+    ],
+    "colors": [
+      "001C59",
+      "FDF9F2",
+      "1D56CF",
+      "000000",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D",
+      "9BBB59",
+      "8064A2",
+      "4BACC6",
+      "F79646"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image1.png",
+      "ppt/media/image5.png",
+      "ppt/media/image16.png"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [],
+    "semantic_media": {},
+    "font_fallbacks": {
+      "Bugaki": "Prata",
+      "The Youngest Serif": "Prata",
+      "Work Sans": "Golos Text"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "cdfb3371607307520e57dcb0561d3d2d768d67a8cd24f8575658cd7fdddb6d92",
+    "slide_count": 10,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  },
+  "шаблон8.pptx": {
+    "id": "native-thesis",
+    "name": "Академический контраст",
+    "service_slides": [],
+    "exclude_slides": [
+      6,
+      8
+    ],
+    "cover_slide": 1,
+    "closing_slide": 10,
+    "data_slides": [
+      6,
+      8
+    ],
+    "semantic_keywords": [
+      "универсальный",
+      "защита",
+      "исследование",
+      "аналитика"
+    ],
+    "vector_slide_policy": {
+      "6": "sample87%/42% metrics with source geometry; excluded until data is rebound",
+      "8": "comparative table with sample data, excluded until native table values are rebound"
+    },
+    "notes": "Archivo Black + Poppins, академическая геометрия. Presented by James Porter/Northline Group/2026 повторяются на каждом слайде как sample footer. Слайд2 agenda содержит8 пунктов: заполнять смысловыми разделами, а не считать фиксированным общим количеством слайдов.",
+    "fonts": [
+      "Archivo Black",
+      "Poppins",
+      "Poppins Bold"
+    ],
+    "colors": [
+      "292B2D",
+      "F6F4F1",
+      "000000",
+      "1F497D",
+      "EEECE1",
+      "4F81BD",
+      "C0504D",
+      "9BBB59",
+      "8064A2",
+      "4BACC6",
+      "F79646",
+      "0000FF"
+    ],
+    "body_slides": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      9
+    ],
+    "branding_patterns": [
+      "slidesmania(?:\\.com)?",
+      "slidesgo(?:\\.com)?",
+      "slidecore(?:templates)?(?:\\.com)?",
+      "(?:www\\.)?reallygreat(?:web)?site\\.com",
+      "@reallygreatsite",
+      "\\+123[- ]456[- ]7890",
+      "hello@(?:mail\\.com|reallygreatsite\\.com)",
+      "helllo@reallygreatsite\\.com",
+      "youremail@freepik\\.com",
+      "yourwebsite\\.com",
+      "mydomain\\.com",
+      "Town\\s*&\\s*Co\\.",
+      "INGOUDE COMPANY",
+      "Presented by James Porter",
+      "Northline Group",
+      "privyet@super-website\\.ru"
+    ],
+    "decorative_media": [
+      "ppt/media/image3.png",
+      "ppt/media/image5.png",
+      "ppt/media/image9.png"
+    ],
+    "branding_shape_ids": {},
+    "branding_media": [
+      "ppt/media/image1.png"
+    ],
+    "semantic_media": {},
+    "font_fallbacks": {
+      "Archivo Black": "Manrope",
+      "Poppins": "Manrope",
+      "Poppins Bold": "Manrope"
+    },
+    "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+    "visually_reviewed": true,
+    "embedded_fonts": true,
+    "source_sha256": "74982b0ff93b26071e2ccfd0e46c3738e259f65b6f5fbdddbbf898fa46a7d353",
+    "slide_count": 10,
+    "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+    "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+    "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+    "license_notes": []
+  }
+}

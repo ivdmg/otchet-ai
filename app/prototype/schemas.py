@@ -64,13 +64,15 @@ def safe_text(v):
 
 class Draft(Input):
     topic: str = Field(min_length=8, max_length=400)
-    doc_type: Literal['abstract', 'coursework', 'vkr'] = 'abstract'
+    doc_type: Literal['abstract', 'coursework', 'vkr', 'presentation'] = 'abstract'
     anonymized: Literal[True]
     pages: int = Field(default=10, ge=1, strict=True)
-    chapters: int = Field(default=2, ge=2, le=3, strict=True)
+    chapters: int = Field(default=2, ge=0, le=3, strict=True)
     subject: str = Field(default='', max_length=200)
     notes: str = Field(default='', max_length=4000)
     include_materials: bool = Field(default=False, strict=True)
+    image_style: Literal['realistic', 'cartoon', 'graphic'] = 'realistic'
+    presentation_template: str = 'auto'
     input_version: str = 'personal-2026-11-v2'
     _safe = field_validator('topic')(safe_text)
 
@@ -78,6 +80,16 @@ class Draft(Input):
     def valid_volume(self):
         from .catalog import CATALOG, VERSION
         from .layout import minimum_pages
+        if self.doc_type == 'presentation':
+            from .presentation_templates import BY_ID
+            from .native_presentations import is_native
+            if self.presentation_template != 'auto' and self.presentation_template not in BY_ID and not is_native(self.model_dump()):
+                raise ValueError('unknown_presentation_template')
+            if not 10 <= self.pages <= 30 or self.include_materials or self.input_version != VERSION:
+                raise ValueError('invalid_presentation_settings')
+            return self
+        if self.chapters not in (2,3):
+            raise ValueError('invalid_chapter_count')
         if not minimum_pages(self.chapters) <= self.pages <= CATALOG[self.doc_type]['max_pages'] or self.input_version != VERSION:
             raise ValueError('invalid_catalog_volume_or_version')
         return self
@@ -108,3 +120,77 @@ class Buy(Input):
 
 class MaterialOptions(Input):
     include_materials: bool = Field(strict=True)
+
+
+class PresentationSlide(Input):
+    title: str = Field(min_length=3, max_length=120)
+    subtitle: str = Field(default='', max_length=180)
+    purpose: str = Field(default='', max_length=220)
+    _safe_title = field_validator('title')(safe_text)
+
+
+class PresentationPlan(Input):
+    slides: list[PresentationSlide] = Field(min_length=10, max_length=30)
+
+    @model_validator(mode='after')
+    def unique_titles(self):
+        titles = [s.title.strip().casefold() for s in self.slides]
+        if len(set(titles)) != len(titles):
+            raise ValueError('duplicate_slide_titles')
+        return self
+
+
+class SlideMetric(Input):
+    value: str = Field(min_length=1,max_length=24)
+    label: str = Field(min_length=3,max_length=80)
+
+
+class SlideContent(Input):
+    title: str = Field(min_length=3, max_length=120)
+    subtitle: str = Field(default='', max_length=180)
+    bullets: list[str] = Field(default_factory=list, max_length=4)
+    image_prompt: str = Field(min_length=12, max_length=600)
+    notes: str = Field(default='', max_length=600)
+    eyebrow: str = Field(default='',max_length=40)
+    lead: str = Field(default='',max_length=240)
+    metrics: list['SlideMetric'] = Field(default_factory=list,max_length=2)
+
+    @model_validator(mode='after')
+    def readable(self):
+        if any(not isinstance(b, str) or not 3 <= len(b.strip()) <= 180 for b in self.bullets):
+            raise ValueError('invalid_slide_bullets')
+        values = [self.title, self.subtitle, self.image_prompt, self.notes, self.lead, self.eyebrow, *self.bullets,
+                  *[value for metric in self.metrics for value in (metric.value,metric.label)]]
+        if any(any(ord(c) < 32 and c not in '\n\t' for c in value) for value in values):
+            raise ValueError('invalid_slide_characters')
+        return self
+
+
+class NativeSlideContent(Input):
+    """Only content slots; template geometry never comes from the model."""
+    slots: dict[str, str] = Field(default_factory=dict, max_length=80)
+    images: dict[str, str] = Field(default_factory=dict, max_length=20)
+    notes: str = Field(default='', max_length=1200)
+    asset_tags: list[str] = Field(default_factory=list, max_length=8)
+
+    @model_validator(mode='after')
+    def checked(self):
+        for key,value in [*self.slots.items(),*self.images.items()]:
+            if not 1<=len(key)<=80 or len(value)>2000:
+                raise ValueError('invalid_template_slot')
+        if any(not 12<=len(value)<=600 for value in self.images.values()):
+            raise ValueError('invalid_native_image_prompt')
+        if any(not 1<=len(tag)<=40 for tag in self.asset_tags):
+            raise ValueError('invalid_asset_tag')
+        for value in [*self.slots.values(),*self.images.values(),self.notes,*self.asset_tags]:
+            if any(ord(c)<32 and c not in '\n\t' for c in value):
+                raise ValueError('invalid_slide_characters')
+        return self
+
+
+def validate_plan(value, doc_type, pages=None):
+    model = PresentationPlan if doc_type == 'presentation' else Plan
+    result = model.model_validate(value).model_dump()
+    if doc_type == 'presentation' and pages is not None and len(result['slides']) != pages:
+        raise ValueError('slide_count_mismatch')
+    return result

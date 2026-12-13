@@ -92,6 +92,11 @@ class Content(BaseModel):
 
 
 def pipeline(plan, settings=None):
+    if (settings or {}).get('doc_type') == 'presentation':
+        from . import native_presentations
+        if native_presentations.is_native(settings):return native_presentations.pipeline(plan,settings)
+        from .presentations import pipeline as presentation_pipeline
+        return presentation_pipeline(plan,settings)
     from .layout import body_units
     body = body_units(plan, settings or {})
     return [('intro','Введение',5)] + [(u['key'], u['heading'],70/len(body)) for u in body] + [
@@ -100,6 +105,8 @@ def pipeline(plan, settings=None):
 
 
 def freeze_units(settings, plan):
+    if settings.get('doc_type') == 'presentation':
+        return [{'key':key,'heading':heading,'weight':weight} for key,heading,weight in pipeline(plan,settings)]
     from .layout import body_units, minimum_pages
     body = {u['key']:u for u in body_units(plan,settings)}
     requested = settings.get('pages',minimum_pages(len(plan['chapters'])))
@@ -240,7 +247,7 @@ def store(document, data, attempt_token):
         document.file_bytes = data
     folder = cfg.DATA_DIR / 'documents'
     folder.mkdir(parents=True, exist_ok=True)
-    target = folder / f'{document.id}-{attempt_token}.docx'
+    target = folder / f"{document.id}-{attempt_token}.{'pptx' if document.doc_type == 'presentation' else 'docx'}"
     temporary = target.with_suffix('.tmp')
     with temporary.open('wb') as f:
         f.write(data)
@@ -258,7 +265,12 @@ def read(document):
     data = document.file_bytes if document.file_bytes is not None else Path(document.file_path).read_bytes()
     if hashlib.sha256(data).hexdigest() != document.file_hash:
         raise ValueError('file_integrity_error')
-    verify_docx(data)
+    if document.doc_type == 'presentation':
+        from . import native_presentations,presentations
+        renderer=native_presentations if native_presentations.is_native(document.settings) else presentations
+        renderer.verify_pptx(data,document.settings.get('pages',10))
+    else:
+        verify_docx(data)
     return data
 
 
@@ -402,7 +414,7 @@ def expire(db):
                 path = Path(file).resolve()
                 if path.is_relative_to(root): path.unlink(missing_ok=True)
         for path in root.glob(document.id+'-*'):
-            if path.is_file() and path.suffix in ('.tmp','.docx','.pdf'): path.unlink(missing_ok=True)
+            if path.is_file() and path.suffix in ('.tmp','.docx','.pdf','.pptx','.png','.bin'): path.unlink(missing_ok=True)
         document.file_bytes = document.file_path = document.pdf_path = None
         document.title_data = {}
         document.file_hash = document.pdf_hash = None

@@ -1,0 +1,2599 @@
+{
+  "id": "native-climate",
+  "name": "Зелёный акцент",
+  "service_slides": [
+    2,
+    25,
+    26,
+    27
+  ],
+  "exclude_slides": [
+    6,
+    24
+  ],
+  "cover_slide": 1,
+  "closing_slide": 23,
+  "data_slides": [
+    6,
+    9
+  ],
+  "semantic_keywords": [
+    "экология",
+    "природа",
+    "климат",
+    "устойчивое развитие"
+  ],
+  "vector_slide_policy": {
+    "6": "four source-era climate numbers, excluded from generic rotation",
+    "9": "photo collage; replace each content photo, do not preserve old year/statistical prose",
+    "16": "portrait of Greta Thunberg and quotation; replace the portrait/text unless the slide really concerns her",
+    "25": "ecology icon library, service only",
+    "26": "general vector library, service only"
+  },
+  "notes": "Oswald + Century Gothic; контрастные зелёные/тёмные поля.24 — альтернативная обложка, сохранена в raw, не включается в контентную ротацию. Экологические пиктограммы использовать только при совпадении темы.",
+  "fonts": [
+    "+mj-lt",
+    "Arial",
+    "Century Gothic",
+    "Oswald"
+  ],
+  "colors": [
+    "FBAE40",
+    "006AF0",
+    "011627",
+    "C00000",
+    "F6F6F9",
+    "0D0A17",
+    "C7C7C5",
+    "BEBAB9",
+    "A4A3A4",
+    "0D0A0B",
+    "FFFFFF",
+    "454955"
+  ],
+  "body_slides": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [],
+  "branding_shape_ids": {},
+  "branding_media": [
+    "ppt/media/image67.png"
+  ],
+  "semantic_media": {
+    "ppt/media/image1.png": [
+      "географ",
+      "планет",
+      "земл",
+      "глобал",
+      "международ",
+      "климат",
+      "эколог",
+      "geograph",
+      "global",
+      "planet"
+    ],
+    "ppt/media/image36.png": [
+      "географ",
+      "планет",
+      "земл",
+      "глобал",
+      "международ",
+      "климат",
+      "эколог",
+      "geograph",
+      "global",
+      "planet"
+    ],
+    "ppt/media/image24.png": [
+      "эколог",
+      "природ",
+      "биоразно",
+      "лес",
+      "дерев",
+      "растен",
+      "сохране",
+      "nature",
+      "plant",
+      "forest"
+    ],
+    "ppt/media/image27.png": [
+      "эколог",
+      "природ",
+      "биоразно",
+      "лес",
+      "дерев",
+      "растен",
+      "сохране",
+      "nature",
+      "plant",
+      "forest"
+    ],
+    "ppt/media/image28.png": [
+      "эколог",
+      "природ",
+      "биоразно",
+      "лес",
+      "дерев",
+      "растен",
+      "сохране",
+      "nature",
+      "plant",
+      "forest"
+    ],
+    "ppt/media/image34.png": [
+      "эколог",
+      "природ",
+      "биоразно",
+      "лес",
+      "дерев",
+      "растен",
+      "сохране",
+      "nature",
+      "plant",
+      "forest"
+    ],
+    "ppt/media/image37.png": [
+      "атом",
+      "ядер",
+      "физик",
+      "nuclear",
+      "atom"
+    ],
+    "ppt/media/image39.png": [
+      "аккумулят",
+      "батар",
+      "накопител",
+      "battery",
+      "storage"
+    ],
+    "ppt/media/image41.png": [
+      "биотоплив",
+      "топлив",
+      "бензин",
+      "заправ",
+      "fuel"
+    ],
+    "ppt/media/image43.png": [
+      "насеком",
+      "биоразно",
+      "экосистем",
+      "insect"
+    ],
+    "ppt/media/image45.png": [
+      "биоразно",
+      "природ",
+      "эколог",
+      "сохране",
+      "nature"
+    ],
+    "ppt/media/image47.png": [
+      "энерг",
+      "солн",
+      "возобнов",
+      "переход",
+      "solar",
+      "energy"
+    ],
+    "ppt/media/image49.png": [
+      "электромоб",
+      "автомоб",
+      "транспорт",
+      "заряд",
+      "electric",
+      "vehicle"
+    ],
+    "ppt/media/image51.png": [
+      "растен",
+      "лес",
+      "дерев",
+      "биоразно",
+      "plant",
+      "forest"
+    ],
+    "ppt/media/image53.png": [
+      "иде",
+      "решен",
+      "инновац",
+      "солн",
+      "энерг",
+      "idea"
+    ],
+    "ppt/media/image55.png": [
+      "вод",
+      "океан",
+      "мор",
+      "water",
+      "ocean"
+    ],
+    "ppt/media/image57.png": [
+      "лед",
+      "лёд",
+      "ледник",
+      "тая",
+      "потеплен",
+      "ice",
+      "glacier"
+    ],
+    "ppt/media/image59.png": [
+      "ветр",
+      "турбин",
+      "возобнов",
+      "wind"
+    ],
+    "ppt/media/image61.png": [
+      "географ",
+      "глобал",
+      "планет",
+      "земл",
+      "климат",
+      "planet",
+      "earth"
+    ],
+    "ppt/media/image63.png": [
+      "дом",
+      "энергоэффектив",
+      "здан",
+      "солн",
+      "home",
+      "building"
+    ],
+    "ppt/media/image65.png": [
+      "погод",
+      "шторм",
+      "гроз",
+      "потеплен",
+      "климат",
+      "weather",
+      "storm"
+    ]
+  },
+  "font_fallbacks": {},
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "8c4a90d7f80e7ffb6197064c73706888630700b352e82183cdefd7bc3116ddb0",
+  "slide_count": 27,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [
+    "Source instruction slide references Creative Commons Attribution4.0/Slidecore. Keep original terms and resource credits in raw/internal source metadata."
+  ],
+  "source_file": "gron-climate-change.pptx",
+  "fingerprint": "93974b52b4fb84eac251bd789ae489b27943e499e04425cf6a24ba71a85fbb91",
+  "dimensions": [
+    12192000,
+    6858000
+  ],
+  "working_source_slides": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "MAKE EARTH GREAT AGAIN",
+          "font": "Oswald",
+          "size_pt": 64.0,
+          "bold": false,
+          "width_pt": 944.42,
+          "height_pt": 80.04,
+          "line_height": 1.14,
+          "box": [
+            0,
+            1744490,
+            12177009,
+            1107996
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s9",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            830278,
+            2773180,
+            10531444,
+            4084821
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image1.png",
+          "reuse_keywords": [
+            "географ",
+            "планет",
+            "земл",
+            "глобал",
+            "международ",
+            "климат",
+            "эколог",
+            "geograph",
+            "global",
+            "planet"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "INTRODUCTION",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 189.27,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            461394,
+            3642848,
+            2586605,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 190.6,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            3338702,
+            3642848,
+            2603498,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "SOLUTIONS",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 189.27,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            6249800,
+            3642848,
+            2586603,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s15",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "CONCLUSION",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 190.6,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            9127107,
+            3642848,
+            2603499,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "rect",
+          "box": [
+            444500,
+            1511300,
+            2603500,
+            5346700
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image3.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "INTRODUCTION",
+          "font": "Oswald",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 945.6,
+          "height_pt": 72.77,
+          "line_height": 1.14,
+          "box": [
+            0,
+            3159399,
+            12192000,
+            1015663
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            12192000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image6.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Global warming is the long-term rise in the average temperature o",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 331.3,
+          "height_pt": 225.94,
+          "line_height": 1.14,
+          "box": [
+            775474,
+            3064250,
+            4390415,
+            2960875
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "GLOBAL WARMING PROBLEM",
+          "font": "Oswald",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 331.3,
+          "height_pt": 87.31,
+          "line_height": 1.14,
+          "box": [
+            775474,
+            1214584,
+            4390414,
+            1200329
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            6096000,
+            0,
+            6096000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image7.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 945.6,
+          "height_pt": 72.77,
+          "line_height": 1.14,
+          "box": [
+            0,
+            3159399,
+            12192000,
+            1015663
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            12192000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image9.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 145,
+          "sample": "The concentration of carbon dioxide (CO2)​​​​​​​ in our atmospher",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 112.8,
+          "line_height": 1.14,
+          "box": [
+            519560,
+            3282759,
+            3272952,
+            1524007
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "408 PART​S PER MILLION",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            519559,
+            1678315,
+            3272952,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            519559,
+            860077,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            4467069,
+            0,
+            7724931,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image10.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "NASA and NOAA data show that global averages in 2016 were 1.78 de",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 258.21,
+          "line_height": 1.14,
+          "box": [
+            8524308,
+            3427620,
+            3272952,
+            3370666
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 35,
+          "sample": "2016 ​WAS THE WARMEST YEAR ON RECORD",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 116.4,
+          "line_height": 1.14,
+          "box": [
+            8524307,
+            1678315,
+            3272952,
+            1569660
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s11",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            8524307,
+            860077,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 199,
+          "sample": "Eleven percent of all global greenhouse gas emissions caused by h",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 296.81,
+          "height_pt": 98.71,
+          "line_height": 1.14,
+          "box": [
+            2392114,
+            2731258,
+            3952388,
+            1345048
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "11% OF EMISSIONS.",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 38.85,
+          "line_height": 1.14,
+          "box": [
+            2392114,
+            2082474,
+            3272952,
+            584775
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s7",
+          "kind": "label",
+          "max_chars": 11,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 130.35,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            2392114,
+            1631133,
+            1838363,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s13",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            12192000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image15.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 81,
+          "sample": "In the Amazon, 1% of tree species sequester 50% of the region’s c",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 273.41,
+          "height_pt": 54.64,
+          "line_height": 1.14,
+          "box": [
+            954186,
+            3839899,
+            3655146,
+            785343
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "THE AMAZON IS A CARBON-STORING POWERHOUSE",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 339.33,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            954186,
+            2610768,
+            4492428,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s9",
+          "kind": "label",
+          "max_chars": 11,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 130.35,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            954186,
+            2151078,
+            1838363,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s10"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1536x1024",
+          "aspect_ratio": "3:2",
+          "mask": "rect",
+          "box": [
+            1905918,
+            0,
+            10286083,
+            6857999
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:2 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image16.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 291,
+          "sample": "Eleven percent of the world’s population is currently vulnerable ",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 229.13,
+          "line_height": 1.14,
+          "box": [
+            519560,
+            2909841,
+            3272952,
+            3001334
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "800 MILLION PEOPLE",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            519559,
+            1678315,
+            3272952,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            519559,
+            860077,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            4986628,
+            0,
+            7205372,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image17.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Conserving ecosystems is ​often more cost-effective than human-ma",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 225.94,
+          "line_height": 1.14,
+          "box": [
+            8244491,
+            2909841,
+            3272952,
+            2960875
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "SAVE NATURE. \nIT’S CHEAPER",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            8244490,
+            1678315,
+            3272952,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s9",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            8244490,
+            860077,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            7716838,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image18.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s10",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            7716838,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image19.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 232,
+          "sample": "An area of coastal ecosystems larger than New York City is destro",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 339.33,
+          "height_pt": 98.71,
+          "line_height": 1.14,
+          "box": [
+            954185,
+            3556217,
+            4492429,
+            1345048
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s2"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "NEARLY 1 MILLION HECTARES LOST",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 316.44,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            954186,
+            2393188,
+            4201708,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s2"
+        },
+        {
+          "id": "s9",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "FACTS TO KNOW",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            954185,
+            1865770,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s4"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s12",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            1817104,
+            528811,
+            10374895,
+            5794872
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image20.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 15,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "SOLUTIONS",
+          "font": "Oswald",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 945.6,
+          "height_pt": 72.77,
+          "line_height": 1.14,
+          "box": [
+            0,
+            3159399,
+            12192000,
+            1015663
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "rect",
+          "box": [
+            2667000,
+            -2667001,
+            6857999,
+            12192000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image21.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 13,
+      "role": "body"
+    },
+    {
+      "source_slide": 16,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 183,
+          "sample": "“We can't save the world by playing by the rules, because the rul",
+          "font": "Arial",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 422.33,
+          "height_pt": 156.59,
+          "line_height": 1.14,
+          "box": [
+            1521943,
+            710897,
+            5546514,
+            2080121
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "label",
+          "max_chars": 34,
+          "sample": "GRETA THUMBERG",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 430.48,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            1521942,
+            3090446,
+            5650038,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            12192000,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image22.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 14,
+      "role": "body"
+    },
+    {
+      "source_slide": 17,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "REDUCE",
+          "font": "Oswald",
+          "size_pt": 28.0,
+          "bold": false,
+          "width_pt": 118.21,
+          "height_pt": 34.0,
+          "line_height": 1.14,
+          "box": [
+            1421397,
+            4271618,
+            1684145,
+            523220
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "REUSE",
+          "font": "Oswald",
+          "size_pt": 28.0,
+          "bold": false,
+          "width_pt": 118.21,
+          "height_pt": 34.0,
+          "line_height": 1.14,
+          "box": [
+            5208296,
+            4271618,
+            1684145,
+            523220
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 6,
+          "sample": "RECYCLE",
+          "font": "Oswald",
+          "size_pt": 28.0,
+          "bold": false,
+          "width_pt": 118.21,
+          "height_pt": 34.0,
+          "line_height": 1.14,
+          "box": [
+            9057452,
+            4271618,
+            1684145,
+            523220
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s31",
+          "kind": "body",
+          "max_chars": 148,
+          "sample": "Cut down on what you throw away. Follow the three \"R's\" to conser",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 496.05,
+          "height_pt": 54.64,
+          "line_height": 1.14,
+          "box": [
+            2854661,
+            5632709,
+            6482678,
+            785343
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s14",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            1553066,
+            2094611,
+            1552476,
+            1689223
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image23.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s22",
+          "kind": "illustration",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            117023,
+            128591,
+            3268398,
+            2798937
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image24.png",
+          "reuse_keywords": [
+            "эколог",
+            "природ",
+            "биоразно",
+            "лес",
+            "дерев",
+            "растен",
+            "сохране",
+            "nature",
+            "plant",
+            "forest"
+          ]
+        },
+        {
+          "id": "s15",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            5339965,
+            2094611,
+            1552476,
+            1689223
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image25.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s16",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9186990,
+            2094611,
+            1552476,
+            1689223
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image26.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s30",
+          "kind": "illustration",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            10750461,
+            1523320,
+            1101708,
+            908909
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image27.png",
+          "reuse_keywords": [
+            "эколог",
+            "природ",
+            "биоразно",
+            "лес",
+            "дерев",
+            "растен",
+            "сохране",
+            "nature",
+            "plant",
+            "forest"
+          ]
+        },
+        {
+          "id": "s28",
+          "kind": "illustration",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            7313401,
+            316093,
+            1796049,
+            834882
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image28.png",
+          "reuse_keywords": [
+            "эколог",
+            "природ",
+            "биоразно",
+            "лес",
+            "дерев",
+            "растен",
+            "сохране",
+            "nature",
+            "plant",
+            "forest"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-4",
+      "clean_slide": 15,
+      "role": "body"
+    },
+    {
+      "source_slide": 18,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 136,
+          "sample": "Volunteer for cleanups in your community. You can get involved in",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 73.26,
+          "line_height": 1.14,
+          "box": [
+            6958610,
+            3613953,
+            3970124,
+            1021883
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s2"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 15,
+          "sample": "VOLUNTEER",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 316.44,
+          "height_pt": 38.85,
+          "line_height": 1.14,
+          "box": [
+            6958610,
+            2841472,
+            4201708,
+            584775
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s2"
+        },
+        {
+          "id": "s8",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "SOLUTIONS",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            6947309,
+            2315212,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s11",
+          "kind": "photo",
+          "size": "1536x1024",
+          "aspect_ratio": "3:2",
+          "mask": "rect",
+          "box": [
+            539826,
+            528811,
+            9000781,
+            5794873
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:2 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image29.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 16,
+      "role": "body"
+    },
+    {
+      "source_slide": 19,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 133,
+          "sample": "When you further your own education, you can help others understa",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 296.81,
+          "height_pt": 73.26,
+          "line_height": 1.14,
+          "box": [
+            3523355,
+            2247586,
+            3952388,
+            1021883
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "EDUCATE",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 243.31,
+          "height_pt": 38.85,
+          "line_height": 1.14,
+          "box": [
+            3523355,
+            1662811,
+            3272952,
+            584775
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s7",
+          "kind": "label",
+          "max_chars": 11,
+          "sample": "SOLUTIONS",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 130.35,
+          "height_pt": 17.03,
+          "line_height": 1.14,
+          "box": [
+            3523355,
+            1227016,
+            1838363,
+            307777
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s12",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            4332518,
+            3690133,
+            4122058,
+            3167866
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image30.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 17,
+      "role": "body"
+    },
+    {
+      "source_slide": 20,
+      "text_slots": [
+        {
+          "id": "s17",
+          "kind": "body",
+          "max_chars": 104,
+          "sample": "The less water you use, the less runoff and wastewater that event",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 297.38,
+          "height_pt": 94.18,
+          "line_height": 1.14,
+          "box": [
+            7184208,
+            1079497,
+            3959575,
+            1287468
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s18",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "CONSERVE WATER",
+          "font": "Oswald",
+          "size_pt": 44.0,
+          "bold": false,
+          "width_pt": 229.45,
+          "height_pt": 106.7,
+          "line_height": 1.14,
+          "box": [
+            1824368,
+            4716383,
+            3096859,
+            1446550
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s31",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "SOLUTIONS",
+          "font": "Oswald",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 229.45,
+          "height_pt": 17.55,
+          "line_height": 1.14,
+          "box": [
+            1824368,
+            4199586,
+            3096859,
+            314356
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 18,
+      "role": "body"
+    },
+    {
+      "source_slide": 21,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "CONCLUSION",
+          "font": "Oswald",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 945.6,
+          "height_pt": 72.77,
+          "line_height": 1.14,
+          "box": [
+            0,
+            3159399,
+            12192000,
+            1015663
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            -1,
+            12192000,
+            6858001
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image33.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 19,
+      "role": "body"
+    },
+    {
+      "source_slide": 22,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 199,
+          "sample": "Global warming is the major challenge for our global society. The",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 339.33,
+          "height_pt": 112.8,
+          "line_height": 1.14,
+          "box": [
+            1603571,
+            3659270,
+            4492429,
+            1524007
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "PROTECTING THE PLANET STARTS WITH YOU",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 316.44,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            1603572,
+            2406033,
+            4201708,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s5",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "CONCLUSION",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            1603571,
+            1865770,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s3"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "1024x1536",
+          "aspect_ratio": "2:3",
+          "mask": "rect",
+          "box": [
+            6374116,
+            0,
+            4574300,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 2:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image34.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 20,
+      "role": "body"
+    },
+    {
+      "source_slide": 23,
+      "text_slots": [
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "There  must be an international political solution. \nFunding for ",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 316.44,
+          "height_pt": 224.28,
+          "line_height": 1.14,
+          "box": [
+            6915800,
+            2855860,
+            4201709,
+            2939779
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "PROTECTING THE PLANET STARTS WITH YOU",
+          "font": "Oswald",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 316.44,
+          "height_pt": 77.62,
+          "line_height": 1.14,
+          "box": [
+            6915801,
+            1602623,
+            4201708,
+            1077218
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s11",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "CONCLUSION",
+          "font": "Oswald",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 189.8,
+          "height_pt": 19.46,
+          "line_height": 1.14,
+          "box": [
+            6915800,
+            1062360,
+            2593298,
+            338554
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "s9"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            -25402,
+            0,
+            6121402,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image35.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 21,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Century Gothic": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Oswald": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Roboto": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Roboto Light": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Roboto Th": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Sylfaen": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "微軟正黑體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "黑体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "굴림": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-climate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    }
+  }
+}

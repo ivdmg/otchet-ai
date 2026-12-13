@@ -1,0 +1,3077 @@
+{
+  "id": "native-debate",
+  "name": "Клуб идей",
+  "service_slides": [
+    2,
+    23,
+    24
+  ],
+  "exclude_slides": [
+    15,
+    21
+  ],
+  "cover_slide": 1,
+  "closing_slide": 22,
+  "data_slides": [
+    15,
+    21
+  ],
+  "semantic_keywords": [
+    "универсальный",
+    "обсуждение",
+    "образование",
+    "коллаж"
+  ],
+  "vector_slide_policy": {
+    "21": "plotted chart with sample values; excluded until chart data is rebound"
+  },
+  "notes": "Coustard + Inter; бумажные/фотоколлажные блоки. Слайд23 — resource page,24 — credits. Все фотографии/портреты в рабочих макетах должны заменяться по смыслу.",
+  "fonts": [
+    "Coustard",
+    "Inter",
+    "Inter SemiBold",
+    "Ubuntu"
+  ],
+  "colors": [
+    "143EFF",
+    "FFFFFF",
+    "000000",
+    "D8DEFF",
+    "D1D1D1",
+    "888888",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D",
+    "9BBB59",
+    "8064A2"
+  ],
+  "body_slides": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image1.png",
+    "ppt/media/image2.png",
+    "ppt/media/image3.png",
+    "ppt/media/image4.png",
+    "ppt/media/image5.png",
+    "ppt/media/image8.png",
+    "ppt/media/image9.png",
+    "ppt/media/image13.png",
+    "ppt/media/image15.png",
+    "ppt/media/image16.png",
+    "ppt/media/image18.png",
+    "ppt/media/image19.png",
+    "ppt/media/image20.png",
+    "ppt/media/image22.png",
+    "ppt/media/image23.png",
+    "ppt/media/image25.png",
+    "ppt/media/image26.png",
+    "ppt/media/image27.png",
+    "ppt/media/image29.png",
+    "ppt/media/image36.png",
+    "ppt/media/image37.png",
+    "ppt/media/image38.png",
+    "ppt/media/image39.png",
+    "ppt/media/image40.png",
+    "ppt/media/image41.png",
+    "ppt/media/image44.png",
+    "ppt/media/image45.png",
+    "ppt/media/image49.png",
+    "ppt/media/image51.png",
+    "ppt/media/image57.png",
+    "ppt/media/image59.png",
+    "ppt/media/image65.png",
+    "ppt/media/image69.png",
+    "ppt/media/image72.png",
+    "ppt/media/image77.png",
+    "ppt/media/image78.png",
+    "ppt/media/image79.png",
+    "ppt/media/image80.png",
+    "ppt/media/image82.png",
+    "ppt/media/image83.png",
+    "ppt/media/image85.png"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [
+    "ppt/media/image81.png"
+  ],
+  "semantic_media": {
+    "ppt/media/image28.png": [
+      "географ",
+      "планет",
+      "земл",
+      "глобал",
+      "международ",
+      "климат",
+      "эколог",
+      "geograph",
+      "global",
+      "planet"
+    ],
+    "ppt/media/image24.png": [
+      "запуск",
+      "развит",
+      "рост",
+      "будущ",
+      "инновац",
+      "старт",
+      "продвижен",
+      "стратег",
+      "перспектив",
+      "launch",
+      "growth"
+    ],
+    "ppt/media/image46.png": [
+      "дискус",
+      "дебат",
+      "защит",
+      "право",
+      "солидар",
+      "активизм",
+      "обществен",
+      "debate",
+      "solidar"
+    ],
+    "ppt/media/image60.png": [
+      "дискус",
+      "дебат",
+      "защит",
+      "право",
+      "солидар",
+      "активизм",
+      "обществен",
+      "debate",
+      "solidar"
+    ],
+    "ppt/media/image17.png": [
+      "команд",
+      "люд",
+      "аудитор",
+      "участник",
+      "коллектив",
+      "сотрудник",
+      "team",
+      "people"
+    ],
+    "ppt/media/image70.png": [
+      "команд",
+      "люд",
+      "аудитор",
+      "участник",
+      "коллектив",
+      "сотрудник",
+      "team",
+      "people"
+    ],
+    "ppt/media/image71.png": [
+      "связ",
+      "систем",
+      "взаимодейств",
+      "пересечен",
+      "объедин",
+      "структур",
+      "connect",
+      "system"
+    ]
+  },
+  "font_fallbacks": {
+    "Coustard": "Prata"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "de8189cf2d791f0ccf83b583b7775afe1b24e643ad7b29d4dfac705d0aef0c13",
+  "slide_count": 24,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "contest-of-ideas.pptx",
+  "fingerprint": "a7803cb3d0f967c33d5d0c67dfb5bb56478218bf87c402868318e0a0bbb826c7",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s94",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "CANVA MIDDLE/HIGH SCHOOL",
+          "font": "Inter SemiBold",
+          "size_pt": 35.91,
+          "bold": true,
+          "width_pt": 645.24,
+          "height_pt": 45.91,
+          "line_height": 1.14,
+          "box": [
+            1799313,
+            1592840,
+            8194505,
+            583028
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s100",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Debate Club",
+          "font": "Prata",
+          "size_pt": 154.95,
+          "bold": false,
+          "width_pt": 702.26,
+          "height_pt": 338.03,
+          "line_height": 1.14,
+          "box": [
+            1437201,
+            2550667,
+            8918700,
+            4293000
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s101",
+          "kind": "title",
+          "max_chars": 45,
+          "sample": "ELABORATE ON WHAT\nYOU WANT TO DISCUSS.",
+          "font": "Inter",
+          "size_pt": 33.0,
+          "bold": false,
+          "width_pt": 469.02,
+          "height_pt": 91.98,
+          "line_height": 1.14,
+          "box": [
+            2918369,
+            7310329,
+            5956500,
+            1168200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s135",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Add an Agenda Page",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 1190.0,
+          "height_pt": 96.58,
+          "line_height": 1.14,
+          "box": [
+            1587471,
+            831400,
+            15113059,
+            1226619
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s139",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "You can describe the agenda here",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 193.28,
+          "height_pt": 58.65,
+          "line_height": 1.14,
+          "box": [
+            2777084,
+            8335476,
+            2454600,
+            744900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s140",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "You can describe the agenda here",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 193.28,
+          "height_pt": 58.65,
+          "line_height": 1.14,
+          "box": [
+            7916633,
+            8335476,
+            2454600,
+            744900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s141",
+          "kind": "title",
+          "max_chars": 27,
+          "sample": "You can describe the agenda here",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 193.28,
+          "height_pt": 58.65,
+          "line_height": 1.14,
+          "box": [
+            13300185,
+            8335476,
+            2454600,
+            744900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s142",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "CLUB OVERVIEW",
+          "font": "Inter",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 338.7,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            1853691,
+            7677523,
+            4301520,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s143",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "OUR PROGRAMS",
+          "font": "Inter",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 266.53,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            7451559,
+            7677523,
+            3384882,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s144",
+          "kind": "title",
+          "max_chars": 15,
+          "sample": "ENROLLMENT",
+          "font": "Inter",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 293.35,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            12664762,
+            7677523,
+            3725581,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s126",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            13733650,
+            3628202,
+            1587800,
+            1449198
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image17.png",
+          "reuse_keywords": [
+            "команд",
+            "люд",
+            "аудитор",
+            "участник",
+            "коллектив",
+            "сотрудник",
+            "team",
+            "people"
+          ]
+        },
+        {
+          "id": "s127",
+          "kind": "illustration",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "rect",
+          "box": [
+            8599425,
+            3681892,
+            1089150,
+            1494415
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 3:4 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image46.png",
+          "reuse_keywords": [
+            "дискус",
+            "дебат",
+            "защит",
+            "право",
+            "солидар",
+            "активизм",
+            "обществен",
+            "debate",
+            "solidar"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s156",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "Hello there!",
+          "font": "Prata",
+          "size_pt": 154.95,
+          "bold": false,
+          "width_pt": 544.32,
+          "height_pt": 338.03,
+          "line_height": 1.14,
+          "box": [
+            1513365,
+            1623450,
+            6912900,
+            4293000
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s159",
+          "kind": "body",
+          "max_chars": 81,
+          "sample": "I'm Rain, and I'll be sharing with you my beautiful ideas. Follow",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 565.25,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            10154099,
+            8439518,
+            7178645,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s157",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            10569241,
+            1454012,
+            6400483,
+            5523023
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image11.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s160",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            3537874,
+            3781093,
+            7046990,
+            6534482
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image28.png",
+          "reuse_keywords": [
+            "географ",
+            "планет",
+            "земл",
+            "глобал",
+            "международ",
+            "климат",
+            "эколог",
+            "geograph",
+            "global",
+            "planet"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s177",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Name Surname",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 365.78,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            10529730,
+            4699534,
+            4645361,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s178",
+          "kind": "body",
+          "max_chars": 175,
+          "sample": "Presentations are communication tools that can be used as demonst",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 488.41,
+          "height_pt": 121.6,
+          "line_height": 1.14,
+          "box": [
+            9750978,
+            5714797,
+            6202863,
+            1544320
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s179",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Our Founder",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 1190.0,
+          "height_pt": 96.58,
+          "line_height": 1.14,
+          "box": [
+            1587471,
+            831400,
+            15113059,
+            1226619
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s175",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            1278807,
+            3309912,
+            6455541,
+            5523023
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image14.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s203",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Meet Our Team",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 668.67,
+          "height_pt": 96.0,
+          "line_height": 1.14,
+          "box": [
+            1650509,
+            835110,
+            8492114,
+            1219200
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s204",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Title or Position",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 191.32,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            6990391,
+            7991752,
+            2429727,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s205",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Title or Position",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 191.32,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            9766013,
+            5204468,
+            2429727,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s206",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Name",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 191.32,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            6990391,
+            7458972,
+            2429727,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s207",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Name",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 191.32,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            9766013,
+            4671688,
+            2429727,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s192",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            1278807,
+            3309912,
+            5518073,
+            5523023
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image12.png",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s193",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "rect",
+          "box": [
+            12354132,
+            529350,
+            5539636,
+            5523023
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image32.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s226",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Club\nOverview",
+          "font": "Prata",
+          "size_pt": 123.03,
+          "bold": false,
+          "width_pt": 625.28,
+          "height_pt": 294.75,
+          "line_height": 1.14,
+          "box": [
+            1926016,
+            3729468,
+            7941100,
+            3743325
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s228",
+          "kind": "title",
+          "max_chars": 45,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 629.16,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            1901391,
+            8192326,
+            7990349,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s213",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            -624325,
+            -451377,
+            22249083,
+            11189750
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image21.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s241",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "Our Club",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 565.38,
+          "height_pt": 96.0,
+          "line_height": 1.14,
+          "box": [
+            10176062,
+            816060,
+            7180320,
+            1219200
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s248",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Mission",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 236.52,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            1630021,
+            8180572,
+            3003854,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s249",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 222.38,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            1719863,
+            8785929,
+            2824169,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s256",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Vision",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 236.52,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            13621345,
+            8180572,
+            3003854,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s257",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 222.38,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            13711188,
+            8785929,
+            2824169,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s234",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            1278807,
+            1454235,
+            15683136,
+            7387461
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image31.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s289",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Add a main point",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 264.95,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            1895496,
+            8101685,
+            3364925,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s290",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Add a main point",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 264.95,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            7471063,
+            8101685,
+            3364925,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s291",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "Add a main point",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 264.95,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            12985311,
+            8101685,
+            3364925,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s292",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 220.23,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            2179494,
+            8676615,
+            2796930,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s293",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 220.23,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            7755060,
+            8676615,
+            2796930,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s294",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 220.23,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            13269308,
+            8676615,
+            2796930,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s295",
+          "kind": "title",
+          "max_chars": 17,
+          "sample": "Our History",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 878.87,
+          "height_pt": 96.58,
+          "line_height": 1.14,
+          "box": [
+            3563154,
+            831400,
+            11161691,
+            1226619
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s296",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "2019",
+          "font": "Prata",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 310.43,
+          "height_pt": 72.75,
+          "line_height": 1.14,
+          "box": [
+            1606711,
+            6109231,
+            3942496,
+            923925
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s297",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "2021",
+          "font": "Prata",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 310.43,
+          "height_pt": 72.75,
+          "line_height": 1.14,
+          "box": [
+            7182277,
+            6109231,
+            3942496,
+            923925
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s298",
+          "kind": "title",
+          "max_chars": 8,
+          "sample": "2023",
+          "font": "Prata",
+          "size_pt": 60.0,
+          "bold": false,
+          "width_pt": 310.43,
+          "height_pt": 72.75,
+          "line_height": 1.14,
+          "box": [
+            12696525,
+            6109231,
+            3942496,
+            923925
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s285",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            1285475,
+            3298472,
+            4584966,
+            2768180
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image6.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s286",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            6844848,
+            3298472,
+            4542698,
+            2768180
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image7.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s287",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            12368622,
+            3298472,
+            4596605,
+            2768180
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image15.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s318",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "Gallery Image",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 656.15,
+          "height_pt": 96.58,
+          "line_height": 1.14,
+          "box": [
+            1278807,
+            831400,
+            8333065,
+            1226619
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s319",
+          "kind": "title",
+          "max_chars": 74,
+          "sample": "What can you say about your projects? Share it here!",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 1027.89,
+          "height_pt": 26.67,
+          "line_height": 1.14,
+          "box": [
+            2515867,
+            9141983,
+            13054200,
+            338700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s310",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "rect",
+          "box": [
+            1278807,
+            3310111,
+            4595261,
+            5531585
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image47.png",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s311",
+          "kind": "photo",
+          "size": "1024x1536",
+          "aspect_ratio": "2:3",
+          "mask": "rect",
+          "box": [
+            6846494,
+            1444710,
+            4537861,
+            7396986
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 2:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image10.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s312",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            12355906,
+            1444710,
+            4613038,
+            3678336
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image86.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s313",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            12355906,
+            6075904,
+            4613038,
+            2765793
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image30.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s331",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Add a main point",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 360.95,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            7986949,
+            4794475,
+            4584125,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s332",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Add a main point",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 360.95,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            7986949,
+            7851350,
+            4584125,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s333",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Add a main point",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 360.95,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            13109332,
+            4794475,
+            4584125,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s334",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Add a main point",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 360.95,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            13109332,
+            7851350,
+            4584125,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s335",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "Briefly elaborate on\nwhat you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 271.96,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            8552046,
+            5445604,
+            3453931,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s336",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "Briefly elaborate on\nwhat you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 271.96,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            8552046,
+            8502479,
+            3453931,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s337",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "Briefly elaborate on\nwhat you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 271.96,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            13674429,
+            5445604,
+            3453931,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s338",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "Briefly elaborate on\nwhat you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 271.96,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            13674429,
+            8502479,
+            3453931,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s340",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "Write your topic or idea",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 1074.57,
+          "height_pt": 96.58,
+          "line_height": 1.14,
+          "box": [
+            2320478,
+            831400,
+            13647045,
+            1226619
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s363",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Our\nPrograms",
+          "font": "Prata",
+          "size_pt": 123.03,
+          "bold": false,
+          "width_pt": 625.28,
+          "height_pt": 294.75,
+          "line_height": 1.14,
+          "box": [
+            1926016,
+            3729468,
+            7941100,
+            3743325
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s365",
+          "kind": "title",
+          "max_chars": 45,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 629.16,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            1901391,
+            8192326,
+            7990349,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s350",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            -624325,
+            -451377,
+            22249083,
+            11189750
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image21.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s378",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 550.12,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            9348021,
+            9125734,
+            6986585,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s387",
+          "kind": "title",
+          "max_chars": 39,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 550.12,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            9348021,
+            11915762,
+            6986585,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s388",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Write Your Topic or Idea",
+          "font": "Prata",
+          "size_pt": 80.0,
+          "bold": false,
+          "width_pt": 639.78,
+          "height_pt": 192.75,
+          "line_height": 1.14,
+          "box": [
+            8778708,
+            5732980,
+            8125212,
+            2447925
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s374",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            6847312,
+            1458011,
+            11046317,
+            5513219
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image34.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s385",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "rect",
+          "box": [
+            1278807,
+            526558,
+            4599090,
+            9247893
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image68.png",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s386",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            4829619,
+            740743,
+            3473877,
+            3473877
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image24.png",
+          "reuse_keywords": [
+            "запуск",
+            "развит",
+            "рост",
+            "будущ",
+            "инновац",
+            "старт",
+            "продвижен",
+            "стратег",
+            "перспектив",
+            "launch",
+            "growth"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [
+        {
+          "id": "s389",
+          "mirror_of": "s378"
+        }
+      ],
+      "signature": "gallery-3",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s409",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Our Objectives",
+          "font": "Prata",
+          "size_pt": 90.0,
+          "bold": false,
+          "width_pt": 471.76,
+          "height_pt": 196.35,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            670985,
+            5991300,
+            2493600
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s410",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Objective One",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 304.78,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            7228791,
+            5561765,
+            3870752,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s411",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Objective Two",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 304.78,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            7228791,
+            8453044,
+            3870752,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s412",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 235.87,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            7666361,
+            6138546,
+            2995612,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s413",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 235.87,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            7666361,
+            9029826,
+            2995612,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s408",
+          "kind": "photo",
+          "size": "1024x1536",
+          "aspect_ratio": "2:3",
+          "mask": "rect",
+          "box": [
+            12366042,
+            528110,
+            5921958,
+            9236411
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 2:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image35.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 13,
+      "role": "body"
+    },
+    {
+      "source_slide": 16,
+      "text_slots": [
+        {
+          "id": "s435",
+          "kind": "title",
+          "max_chars": 40,
+          "sample": "Write an original statement or inspiring quote",
+          "font": "Prata",
+          "size_pt": 90.0,
+          "bold": false,
+          "width_pt": 771.41,
+          "height_pt": 324.0,
+          "line_height": 1.14,
+          "box": [
+            4245538,
+            2385055,
+            9796924,
+            4114800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s438",
+          "kind": "title",
+          "max_chars": 72,
+          "sample": "Include a credit, citation, or supporting message",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 1008.25,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            2741618,
+            7317110,
+            12804764,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 14,
+      "role": "body"
+    },
+    {
+      "source_slide": 17,
+      "text_slots": [
+        {
+          "id": "s457",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "Club\nEnrollment",
+          "font": "Prata",
+          "size_pt": 117.03,
+          "bold": false,
+          "width_pt": 735.25,
+          "height_pt": 280.5,
+          "line_height": 1.14,
+          "box": [
+            1227717,
+            3824718,
+            9337698,
+            3562350
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s459",
+          "kind": "title",
+          "max_chars": 45,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 629.16,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            1901391,
+            8192326,
+            7990349,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s444",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            -624325,
+            -451377,
+            22249083,
+            11189750
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image21.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 15,
+      "role": "body"
+    },
+    {
+      "source_slide": 18,
+      "text_slots": [
+        {
+          "id": "s482",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "Past Events",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 547.26,
+          "height_pt": 96.58,
+          "line_height": 1.14,
+          "box": [
+            5668922,
+            831400,
+            6950157,
+            1226619
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s484",
+          "kind": "title",
+          "max_chars": 17,
+          "sample": "May 2021",
+          "font": "Prata",
+          "size_pt": 35.0,
+          "bold": false,
+          "width_pt": 391.65,
+          "height_pt": 42.75,
+          "line_height": 1.14,
+          "box": [
+            95250,
+            7228657,
+            4974002,
+            542925
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s485",
+          "kind": "title",
+          "max_chars": 37,
+          "sample": "School Debate Tournament",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 368.24,
+          "height_pt": 72.71,
+          "line_height": 1.14,
+          "box": [
+            11602764,
+            7389654,
+            4676700,
+            923400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s486",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "Briefly elaborate\non the past event 1.",
+          "font": "Inter",
+          "size_pt": 23.0,
+          "bold": false,
+          "width_pt": 228.32,
+          "height_pt": 60.53,
+          "line_height": 1.14,
+          "box": [
+            12491350,
+            8532654,
+            2899620,
+            768731
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s468",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            11432261,
+            1444710,
+            6855739,
+            5545092
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image48.png",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s472",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            1304727,
+            1444710,
+            10089434,
+            8318657
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image54.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 16,
+      "role": "body"
+    },
+    {
+      "source_slide": 19,
+      "text_slots": [
+        {
+          "id": "s503",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "Past Events",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 547.26,
+          "height_pt": 96.58,
+          "line_height": 1.14,
+          "box": [
+            5668922,
+            831400,
+            6950157,
+            1226619
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s506",
+          "kind": "title",
+          "max_chars": 37,
+          "sample": "The Debate Championship",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 368.24,
+          "height_pt": 72.71,
+          "line_height": 1.14,
+          "box": [
+            1962149,
+            3679584,
+            4676700,
+            923400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s507",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "Briefly elaborate\non the past event 1.",
+          "font": "Inter",
+          "size_pt": 23.0,
+          "bold": false,
+          "width_pt": 228.32,
+          "height_pt": 60.53,
+          "line_height": 1.14,
+          "box": [
+            2850734,
+            4822584,
+            2899620,
+            768731
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s496",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            2209452,
+            2381250,
+            16173798,
+            7382117
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image75.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 17,
+      "role": "body"
+    },
+    {
+      "source_slide": 20,
+      "text_slots": [
+        {
+          "id": "s536",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "Future Plan 1",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 229.73,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            483938,
+            6622341,
+            2917521,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s537",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "Future Plan 2",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 229.73,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            4097124,
+            6622341,
+            2917521,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s538",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "Future Plan 3",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 229.73,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            7709970,
+            6622341,
+            2917521,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s539",
+          "kind": "title",
+          "max_chars": 11,
+          "sample": "Future Plan 4",
+          "font": "Inter SemiBold",
+          "size_pt": 30.0,
+          "bold": true,
+          "width_pt": 229.73,
+          "height_pt": 39.0,
+          "line_height": 1.14,
+          "box": [
+            11314474,
+            6622341,
+            2917521,
+            495300
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s540",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 229.73,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            483938,
+            7256273,
+            2917521,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s541",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 229.73,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            4097124,
+            7256273,
+            2917521,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s542",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 229.73,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            7709970,
+            7256273,
+            2917521,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s543",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "Elaborate on what you want to discuss.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 229.73,
+          "height_pt": 60.1,
+          "line_height": 1.14,
+          "box": [
+            11314474,
+            7256273,
+            2917521,
+            763270
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s544",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Future Plans",
+          "font": "Prata",
+          "size_pt": 80.48,
+          "bold": false,
+          "width_pt": 856.05,
+          "height_pt": 96.0,
+          "line_height": 1.14,
+          "box": [
+            3708091,
+            835110,
+            10871818,
+            1219200
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 18,
+      "role": "body"
+    },
+    {
+      "source_slide": 22,
+      "text_slots": [
+        {
+          "id": "s621",
+          "kind": "title",
+          "max_chars": 14,
+          "sample": "Thank you!",
+          "font": "Prata",
+          "size_pt": 90.0,
+          "bold": false,
+          "width_pt": 852.74,
+          "height_pt": 108.0,
+          "line_height": 1.14,
+          "box": [
+            8089228,
+            7281104,
+            10829854,
+            1371600
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s622",
+          "kind": "title",
+          "max_chars": 38,
+          "sample": "Write a closing statement or call-to-action here.",
+          "font": "Inter",
+          "size_pt": 22.0,
+          "bold": false,
+          "width_pt": 541.76,
+          "height_pt": 29.35,
+          "line_height": 1.14,
+          "box": [
+            10063973,
+            8885555,
+            6880363,
+            372745
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s617",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            8710784,
+            1454310,
+            9577216,
+            5517448
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image75.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 19,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Coustard": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": "Prata",
+      "metric_approximation": false,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Inter": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Inter SemiBold": {
+      "metric_font": "Golos Text",
+      "file": "fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-debate/fonts/1a9dda676e88e21301bd6e3d0a3fa822051c0eaebb4afa35ac2d27e2c03625e9.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Sylfaen": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Ubuntu": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-debate/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Prata": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-debate/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    }
+  }
+}

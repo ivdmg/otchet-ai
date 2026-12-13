@@ -1,0 +1,1960 @@
+{
+  "id": "native-war",
+  "name": "Сдержанная история",
+  "service_slides": [],
+  "exclude_slides": [
+    12
+  ],
+  "cover_slide": 1,
+  "closing_slide": 15,
+  "data_slides": [
+    12
+  ],
+  "semantic_keywords": [
+    "универсальный",
+    "история",
+    "аналитика"
+  ],
+  "vector_slide_policy": {
+    "12": "native table with source casualty data; excluded until native table values are rebound"
+  },
+  "notes": "Droid Serif + Lato. Фотографии внутри заливок фигур, почти нет p:pic. Исходная военная тематика заменяется содержимым заказа, а не остаётся нейтральным фоном. Контакт/сайт на15 — sample footer.",
+  "fonts": [
+    "Droid Serif",
+    "Lato",
+    "Lato Bold"
+  ],
+  "colors": [
+    "141412",
+    "B52232",
+    "F6F5F3",
+    "000000",
+    "CF3140",
+    "F6F6F4",
+    "FFFFFF",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D",
+    "9BBB59"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [],
+  "branding_shape_ids": {},
+  "branding_media": [],
+  "semantic_media": {},
+  "font_fallbacks": {},
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "a4cb83b60738e1bd94e11678fb7a8da5b091c0931caa6c38c93e4af38e200bf5",
+  "slide_count": 15,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон3.pptx",
+  "fingerprint": "f3cc806e52edf2614c3f658866eaf2856d87ebb0e6fc0035fef6f0b950aa775b",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "HUMAN LOSSES IN WAR",
+          "font": "Droid Serif",
+          "size_pt": 75.0,
+          "bold": false,
+          "width_pt": 379.07,
+          "height_pt": 230.25,
+          "line_height": 1.14,
+          "box": [
+            1759438,
+            2438109,
+            4814143,
+            2924175
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 202,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 379.07,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            1759438,
+            5914296,
+            4814143,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s15",
+          "kind": "label",
+          "max_chars": 12,
+          "sample": "Read More",
+          "font": "Lato Bold",
+          "size_pt": 19.99,
+          "bold": false,
+          "width_pt": 161.25,
+          "height_pt": 26.75,
+          "line_height": 1.14,
+          "box": [
+            1759438,
+            7480569,
+            2047826,
+            339692
+          ],
+          "metric_font": "Lato Bold",
+          "metric_file": "native-war/fonts/c559a802651543b8645c7f583e99243e600cecb944daf405fac964c0182e0f31.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            18288000,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image1.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s12",
+          "kind": "illustration",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            4075942,
+            7578861,
+            727480,
+            181209
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image2.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "CIVILIAN VULNERABILITY",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 444.92,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3625517,
+            5650451,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 202,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 379.07,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5689800,
+            4814143,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9030484,
+            1028700,
+            3997633,
+            3997633
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image4.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s5",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9030484,
+            5260667,
+            3997633,
+            3997633
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image5.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            13261667,
+            1028700,
+            3997633,
+            3997633
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image6.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s9",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            13261667,
+            5260667,
+            3997633,
+            3997633
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image7.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "PSYCHOLOGICAL TRAUMA",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 465.3,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6014252,
+            5909308,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 178,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 554.67,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7799766,
+            7044296,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 210,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 332.03,
+          "height_pt": 105.01,
+          "line_height": 1.14,
+          "box": [
+            11718423,
+            2341634,
+            4216781,
+            1333665
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            1028700,
+            1028700,
+            3997633,
+            3997633
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image8.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            10394327,
+            5260667,
+            6864973,
+            3997633
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image9.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "DISPLACEMENT AND REFUGEES",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 465.3,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2449990,
+            5909308,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 178,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 554.67,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            9569215,
+            7596993,
+            7044296,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 178,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 554.67,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            9569215,
+            6083675,
+            7044296,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1028700,
+            5260667,
+            6864973,
+            3997633
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image10.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "BREAKDOWN OF FAMILIES",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 363.39,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2679694,
+            4615023,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 193,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 363.39,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6635624,
+            4615023,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 193,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 363.39,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5032271,
+            4615023,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "custom",
+          "box": [
+            8516726,
+            0,
+            8742574,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image11.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "CHILD SOLDIERS",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 363.39,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2125573,
+            4615023,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 162,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 509.2,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            9401175,
+            1803261,
+            6466846,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 162,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 509.2,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            9401175,
+            2949502,
+            6466846,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1028700,
+            5289185,
+            16230605,
+            3969115
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image12.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "HEALTH SYSTEM COLLAPSE",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 280.29,
+          "height_pt": 167.76,
+          "line_height": 1.14,
+          "box": [
+            12587127,
+            2125573,
+            3559682,
+            2130524
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 207,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 391.61,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            11173370,
+            6783955,
+            4973440,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 207,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 391.61,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            11173370,
+            8191368,
+            4973440,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            0,
+            1028700,
+            9805701,
+            9258300
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image13.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "ECONOMIC HARDSHIP",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 465.3,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            9569215,
+            2449990,
+            5909308,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 178,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 554.67,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            9569215,
+            7596993,
+            7044296,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 178,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 554.67,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            9569215,
+            6083675,
+            7044296,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 216,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 209.74,
+          "height_pt": 168.02,
+          "line_height": 1.14,
+          "box": [
+            1754281,
+            6114918,
+            2663639,
+            2133865
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "custom",
+          "box": [
+            3332623,
+            1028700,
+            4561050,
+            8229600
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image14.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "GENDER-BASED VIOLENCE",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 277.3,
+          "height_pt": 167.76,
+          "line_height": 1.14,
+          "box": [
+            7383134,
+            2544215,
+            3521733,
+            2130524
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 216,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 410.57,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            7383134,
+            5640274,
+            5214259,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 207,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 277.3,
+          "height_pt": 126.02,
+          "line_height": 1.14,
+          "box": [
+            13737567,
+            5640274,
+            3521733,
+            1600399
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-2"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1024x1536",
+          "aspect_ratio": "2:3",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            6392961,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 2:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image15.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 22,
+          "sample": "EDUCATION DISRUPTION",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 777.65,
+          "height_pt": 58.25,
+          "line_height": 1.14,
+          "box": [
+            7383134,
+            2544215,
+            9876166,
+            739808
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 229,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 430.81,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            11788058,
+            7596993,
+            5471242,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 229,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 430.81,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            11788058,
+            6083675,
+            5471242,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 195,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 261.48,
+          "height_pt": 126.02,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            990600,
+            3320738,
+            1600399
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 205,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 323.89,
+          "height_pt": 105.01,
+          "line_height": 1.14,
+          "box": [
+            2149205,
+            5008898,
+            4113424,
+            1333665
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            3332623,
+            6121775,
+            7189113,
+            3136525
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image16.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "CULTURAL LOSS",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 327.96,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2544215,
+            4165108,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 178,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 554.67,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            8458101,
+            7044296,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 178,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 554.67,
+          "height_pt": 63.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7135283,
+            7044296,
+            800199
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "custom",
+          "box": [
+            13333649,
+            1918294,
+            3925651,
+            7340006
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image17.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s5",
+          "kind": "photo",
+          "size": "1536x1024",
+          "aspect_ratio": "3:2",
+          "mask": "custom",
+          "box": [
+            6795923,
+            1918294,
+            6302302,
+            4094280
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:2 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image18.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "LONG-TERM CONSEQUENCES",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 435.5,
+          "height_pt": 113.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2698429,
+            5530796,
+            1435166
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 229,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 435.5,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6616889,
+            5530796,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 229,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 435.5,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5168432,
+            5530796,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            9620044,
+            1028700,
+            7639256,
+            8229600
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image20.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "CONCLUSION",
+          "font": "Droid Serif",
+          "size_pt": 54.99,
+          "bold": false,
+          "width_pt": 457.44,
+          "height_pt": 58.25,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1123950,
+            5809485,
+            739808
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 226,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 356.89,
+          "height_pt": 105.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2421496,
+            4532478,
+            1333665
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            6711306,
+            6012574,
+            10547994,
+            3245726
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image21.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s5",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "custom",
+          "box": [
+            1028700,
+            4550335,
+            5490629,
+            4707965
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image22.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 13,
+      "role": "body"
+    },
+    {
+      "source_slide": 15,
+      "text_slots": [
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 5,
+          "sample": "THANK YOU",
+          "font": "Droid Serif",
+          "size_pt": 116.82,
+          "bold": false,
+          "width_pt": 429.99,
+          "height_pt": 239.22,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2533359,
+            5460849,
+            3038037
+          ],
+          "metric_font": "Droid Serif",
+          "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 202,
+          "sample": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellu",
+          "font": "Lato",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 379.07,
+          "height_pt": 84.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5914296,
+            4814143,
+            1066932
+          ],
+          "metric_font": "Lato",
+          "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            18288000,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image23.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 14,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Droid Serif": {
+      "metric_font": "Droid Serif",
+      "file": "fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "cyrillic": true,
+          "family": "Droid Serif",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-war/fonts/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Lato": {
+      "metric_font": "Lato",
+      "file": "fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "cyrillic": true,
+          "family": "Lato",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-war/fonts/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf"
+    },
+    "Lato Bold": {
+      "metric_font": "Lato Bold",
+      "file": "fonts/c559a802651543b8645c7f583e99243e600cecb944daf405fac964c0182e0f31.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/c559a802651543b8645c7f583e99243e600cecb944daf405fac964c0182e0f31.ttf",
+          "cyrillic": true,
+          "family": "Lato",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-war/fonts/c559a802651543b8645c7f583e99243e600cecb944daf405fac964c0182e0f31.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-war/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    }
+  }
+}

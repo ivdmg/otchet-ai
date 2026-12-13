@@ -3,6 +3,7 @@ from decimal import Decimal, InvalidOperation
 from .models import DB, Job, Order, PaymentEvent, Refund, now
 from .providers import YooKassa, ProviderError, amount_string
 from . import bonus
+from .config import cfg
 
 
 def enqueue(db, order):
@@ -14,6 +15,11 @@ def enqueue(db, order):
     doc = db.get(Document,order.document_id)
     job = Job(units=documents.freeze_units(doc.settings,doc.approved_plan),document_id=order.document_id, order_id=order.id, kind='document',
               budget=order.ai_budget, model=order.model)
+    if doc.doc_type=='presentation':
+        from .presentations import reusable_steps
+        job.steps=reusable_steps(db,doc,copy_images=True)
+        if any(k.startswith('image_') for k in job.steps):
+            job.metrics={'image_provider':{'model':cfg.IMAGE_MODEL,'base_url':cfg.IMAGE_BASE_URL.rstrip('/')}}
     db.add(job)
     order.state = 'queued'
     return job

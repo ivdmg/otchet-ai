@@ -1,0 +1,1686 @@
+{
+  "id": "native-future",
+  "name": "Будущее связи",
+  "service_slides": [],
+  "exclude_slides": [],
+  "cover_slide": 1,
+  "closing_slide": 15,
+  "data_slides": [],
+  "semantic_keywords": [
+    "универсальный",
+    "технологии",
+    "коммуникация"
+  ],
+  "vector_slide_policy": {},
+  "notes": "Vollkorn + HK Grotesk, открытие и завершение крупной мыслью. Слайды1/15 — полноценные типографические макеты, не служебные. Полноценные изображения зачастую находятся в a:blipFill у обычных фигур, а не в p:pic.",
+  "fonts": [
+    "HK Grotesk Bold",
+    "HK Grotesk Medium",
+    "Noto Sans JP",
+    "Vollkorn",
+    "Vollkorn Italics"
+  ],
+  "colors": [
+    "FFFFFF",
+    "000000",
+    "4D1354",
+    "731F7D",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D",
+    "9BBB59",
+    "8064A2",
+    "4BACC6",
+    "F79646"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image1.png",
+    "ppt/media/image2.png",
+    "ppt/media/image3.png",
+    "ppt/media/image4.png",
+    "ppt/media/image5.png"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [],
+  "semantic_media": {},
+  "font_fallbacks": {},
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "017fde35cacc0dcaa8e023bbc5795e3d5a6406f3cda1f148e2e3cee72bde759b",
+  "slide_count": 15,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон1.pptx",
+  "fingerprint": "33c5bcba38c55a0a267decd782a7e23986a7ee0c404cb2943d696f922bc7ec28",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 57,
+          "sample": "«вставьте сюда цитату или ценное предложение».",
+          "font": "HK Grotesk Medium",
+          "size_pt": 46.95,
+          "bold": false,
+          "width_pt": 859.03,
+          "height_pt": 110.63,
+          "line_height": 1.14,
+          "box": [
+            3689150,
+            3862544,
+            10909700,
+            1404982
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-future/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "— цитата",
+          "font": "Vollkorn",
+          "size_pt": 34.27,
+          "bold": false,
+          "width_pt": 666.83,
+          "height_pt": 41.33,
+          "line_height": 1.14,
+          "box": [
+            4909641,
+            5940560,
+            8468717,
+            524937
+          ],
+          "metric_font": "Vollkorn",
+          "metric_file": "native-future/fonts/37ba181c502687404c4f0c3f3176a2d4ab17405e18d9f46ea56c195c988260a9.ttf",
+          "group": "s7"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 43,
+          "sample": "Но все не может оставаться прежним.",
+          "font": "HK Grotesk Bold",
+          "size_pt": 76.42,
+          "bold": false,
+          "width_pt": 703.5,
+          "height_pt": 272.13,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3454309,
+            8934485,
+            3456022
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "s5"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "Noto Sans JP",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 445.18,
+          "height_pt": 164.94,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7163528,
+            5653813,
+            2094772
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s5"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 75,
+          "sample": "Коммуникация является центральным элементом\nнашего образа жизни.",
+          "font": "HK Grotesk Bold",
+          "size_pt": 51.4,
+          "bold": false,
+          "width_pt": 806.09,
+          "height_pt": 182.41,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6941642,
+            10237362,
+            2316658
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "s5"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 24,
+          "sample": "Что нас ждет?",
+          "font": "Vollkorn Italics",
+          "size_pt": 37.8,
+          "bold": false,
+          "width_pt": 573.13,
+          "height_pt": 49.87,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5808817,
+            7278782,
+            633397
+          ],
+          "metric_font": "Vollkorn Italics",
+          "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "group": "s5"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 40,
+          "sample": "Как мы будем коммуницировать\nв будущем?",
+          "font": "HK Grotesk Bold",
+          "size_pt": 62.12,
+          "bold": false,
+          "width_pt": 553.5,
+          "height_pt": 221.26,
+          "line_height": 1.14,
+          "box": [
+            10229815,
+            5696955,
+            7029485,
+            2810013
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-1",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 22,
+          "sample": "Вот некоторые предсказания",
+          "font": "HK Grotesk Bold",
+          "size_pt": 58.93,
+          "bold": false,
+          "width_pt": 831.92,
+          "height_pt": 69.97,
+          "line_height": 1.14,
+          "box": [
+            3861293,
+            4703937,
+            10565414,
+            888652
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-1",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Виртуальное присутствие",
+          "font": "HK Grotesk Bold",
+          "size_pt": 50.09,
+          "bold": false,
+          "width_pt": 608.42,
+          "height_pt": 59.38,
+          "line_height": 1.14,
+          "box": [
+            3657600,
+            2115832,
+            7726964,
+            754174
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Вот некоторые предсказания",
+          "font": "Vollkorn Italics",
+          "size_pt": 42.94,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 110.17,
+          "line_height": 1.14,
+          "box": [
+            3733800,
+            3988372,
+            3787282,
+            1399205
+          ],
+          "metric_font": "Vollkorn Italics",
+          "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 230,
+          "sample": "Нынешние тенденции в области виртуального присутствия обеспечат о",
+          "font": "Noto Sans JP",
+          "size_pt": 16.59,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 161.04,
+          "line_height": 1.14,
+          "box": [
+            3733800,
+            5689656,
+            3787282,
+            2045260
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Что ожидает нас?",
+          "font": "Vollkorn Italics",
+          "size_pt": 42.94,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 110.17,
+          "line_height": 1.14,
+          "box": [
+            8602909,
+            3988372,
+            3787282,
+            1399205
+          ],
+          "metric_font": "Vollkorn Italics",
+          "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 194,
+          "sample": "Следующее поколение голографических сообщений вскоре изменит то, ",
+          "font": "Noto Sans JP",
+          "size_pt": 19.36,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 188.17,
+          "line_height": 1.14,
+          "box": [
+            8602909,
+            5682512,
+            3787282,
+            2389709
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Будущее технологии",
+          "font": "Vollkorn Italics",
+          "size_pt": 42.94,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 110.17,
+          "line_height": 1.14,
+          "box": [
+            13472018,
+            3988372,
+            3787282,
+            1399205
+          ],
+          "metric_font": "Vollkorn Italics",
+          "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 243,
+          "sample": "При наличии голографических аватаров и изображений в 3D, офисы мо",
+          "font": "Noto Sans JP",
+          "size_pt": 17.52,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 194.43,
+          "line_height": 1.14,
+          "box": [
+            13472018,
+            5689656,
+            3787282,
+            2469234
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s10"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Распространение\nчат-ботов",
+          "font": "HK Grotesk Bold",
+          "size_pt": 50.09,
+          "bold": false,
+          "width_pt": 417.92,
+          "height_pt": 118.52,
+          "line_height": 1.14,
+          "box": [
+            5213878,
+            3619506,
+            5307614,
+            1505149
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "В будущем будет существовать способ автоматизации ответов на осно",
+          "font": "Noto Sans JP",
+          "size_pt": 19.38,
+          "bold": false,
+          "width_pt": 356.75,
+          "height_pt": 351.99,
+          "line_height": 1.14,
+          "box": [
+            12023740,
+            2641262,
+            4530710,
+            4470245
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 26,
+          "sample": "Подъем расширенной реальности",
+          "font": "HK Grotesk Bold",
+          "size_pt": 61.88,
+          "bold": false,
+          "width_pt": 1016.42,
+          "height_pt": 74.27,
+          "line_height": 1.14,
+          "box": [
+            2689718,
+            2385067,
+            12908564,
+            943210
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Вот некоторые предсказания",
+          "font": "Vollkorn Italics",
+          "size_pt": 41.35,
+          "bold": false,
+          "width_pt": 300.7,
+          "height_pt": 105.06,
+          "line_height": 1.14,
+          "box": [
+            2200935,
+            4548884,
+            3818865,
+            1334322
+          ],
+          "metric_font": "Vollkorn Italics",
+          "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 189,
+          "sample": "Пора смотреть на мир и взаимодействовать с ним по-другому. Сейчас",
+          "font": "Noto Sans JP",
+          "size_pt": 17.75,
+          "bold": false,
+          "width_pt": 300.7,
+          "height_pt": 147.32,
+          "line_height": 1.14,
+          "box": [
+            2200935,
+            6173279,
+            3818865,
+            1870920
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Что ожидает нас?",
+          "font": "Vollkorn Italics",
+          "size_pt": 41.35,
+          "bold": false,
+          "width_pt": 300.7,
+          "height_pt": 105.06,
+          "line_height": 1.14,
+          "box": [
+            7234568,
+            4548884,
+            3818865,
+            1334322
+          ],
+          "metric_font": "Vollkorn Italics",
+          "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 195,
+          "sample": "Реальное использование расширенной реальности возможно при провед",
+          "font": "Noto Sans JP",
+          "size_pt": 16.87,
+          "bold": false,
+          "width_pt": 300.7,
+          "height_pt": 140.04,
+          "line_height": 1.14,
+          "box": [
+            7234568,
+            6173279,
+            3818865,
+            1778446
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Будущее технологии",
+          "font": "Vollkorn Italics",
+          "size_pt": 41.35,
+          "bold": false,
+          "width_pt": 300.7,
+          "height_pt": 105.06,
+          "line_height": 1.14,
+          "box": [
+            12268200,
+            4548884,
+            3818865,
+            1334322
+          ],
+          "metric_font": "Vollkorn Italics",
+          "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 163,
+          "sample": "Расширенная реальность - это новый игрок в экономике технологий. ",
+          "font": "Noto Sans JP",
+          "size_pt": 20.42,
+          "bold": false,
+          "width_pt": 300.7,
+          "height_pt": 169.72,
+          "line_height": 1.14,
+          "box": [
+            12268200,
+            6166136,
+            3818865,
+            2155487
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s10"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 28,
+          "sample": "Полная эмуляция мозга",
+          "font": "HK Grotesk Bold",
+          "size_pt": 76.42,
+          "bold": false,
+          "width_pt": 703.5,
+          "height_pt": 181.93,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            4599846,
+            8934485,
+            2310485
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "s5"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "Noto Sans JP",
+          "size_pt": 17.0,
+          "bold": false,
+          "width_pt": 445.18,
+          "height_pt": 164.94,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7163528,
+            5653813,
+            2094772
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s5"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 36,
+          "sample": "Интерфейс между мозгом и компьютером",
+          "font": "HK Grotesk Bold",
+          "size_pt": 55.98,
+          "bold": false,
+          "width_pt": 639.0,
+          "height_pt": 133.23,
+          "line_height": 1.14,
+          "box": [
+            9144000,
+            1028700,
+            8115300,
+            1692064
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "В будущем будет существовать способ автоматизации ответов на осно",
+          "font": "Noto Sans JP",
+          "size_pt": 20.31,
+          "bold": false,
+          "width_pt": 639.0,
+          "height_pt": 226.41,
+          "line_height": 1.14,
+          "box": [
+            9144000,
+            6382836,
+            8115300,
+            2875464
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            8188922,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image6.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Цифровая телепатия",
+          "font": "HK Grotesk Bold",
+          "size_pt": 76.42,
+          "bold": false,
+          "width_pt": 639.0,
+          "height_pt": 181.93,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1028700,
+            8115300,
+            2310485
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s3",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "В будущем будет существовать способ автоматизации ответов на осно",
+          "font": "Noto Sans JP",
+          "size_pt": 17.85,
+          "bold": false,
+          "width_pt": 474.0,
+          "height_pt": 223.66,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6417756,
+            6019800,
+            2840544
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "custom",
+          "box": [
+            10099078,
+            0,
+            8188922,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image7.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Автоматический\nперевод",
+          "font": "HK Grotesk Bold",
+          "size_pt": 53.04,
+          "bold": false,
+          "width_pt": 417.92,
+          "height_pt": 126.2,
+          "line_height": 1.14,
+          "box": [
+            3721364,
+            3858046,
+            5307614,
+            1602745
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Вам больше не будет нужно изучать иностранный язык для общения с ",
+          "font": "Noto Sans JP",
+          "size_pt": 20.31,
+          "bold": false,
+          "width_pt": 356.75,
+          "height_pt": 311.72,
+          "line_height": 1.14,
+          "box": [
+            9845426,
+            3145039,
+            4530710,
+            3958822
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Распространение чат-ботов",
+          "font": "HK Grotesk Bold",
+          "size_pt": 70.72,
+          "bold": false,
+          "width_pt": 591.58,
+          "height_pt": 167.55,
+          "line_height": 1.14,
+          "box": [
+            7804678,
+            1038225,
+            7513117,
+            2127885
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 226,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "Noto Sans JP",
+          "size_pt": 19.38,
+          "bold": false,
+          "width_pt": 305.75,
+          "height_pt": 215.52,
+          "line_height": 1.14,
+          "box": [
+            7804678,
+            6521193,
+            3883010,
+            2737107
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s6"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 226,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "Noto Sans JP",
+          "size_pt": 19.38,
+          "bold": false,
+          "width_pt": 305.75,
+          "height_pt": 215.52,
+          "line_height": 1.14,
+          "box": [
+            13376290,
+            6521193,
+            3883010,
+            2737107
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "s9"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            6819900,
+            5143500
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image8.jpeg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s4",
+          "kind": "photo",
+          "size": "1368x1024",
+          "aspect_ratio": "4:3",
+          "mask": "rect",
+          "box": [
+            0,
+            5143500,
+            6819900,
+            5143500
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 4:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image9.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 13,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 18,
+          "sample": "Электронные документы",
+          "font": "HK Grotesk Bold",
+          "size_pt": 62.12,
+          "bold": false,
+          "width_pt": 727.21,
+          "height_pt": 74.58,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1028700,
+            9235582,
+            947191
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 230,
+          "sample": "Нынешние тенденции в области виртуального присутствия обеспечат о",
+          "font": "Noto Sans JP",
+          "size_pt": 16.59,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 161.61,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3071896,
+            3787282,
+            2052404
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 230,
+          "sample": "Нынешние тенденции в области виртуального присутствия обеспечат о",
+          "font": "Noto Sans JP",
+          "size_pt": 16.59,
+          "bold": false,
+          "width_pt": 298.21,
+          "height_pt": 161.61,
+          "line_height": 1.14,
+          "box": [
+            6477000,
+            3071896,
+            3787282,
+            2052404
+          ],
+          "metric_font": "Noto Sans JP",
+          "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 14,
+      "role": "body"
+    },
+    {
+      "source_slide": 15,
+      "text_slots": [
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 57,
+          "sample": "«вставьте сюда цитату или ценное предложение».",
+          "font": "HK Grotesk Medium",
+          "size_pt": 46.95,
+          "bold": false,
+          "width_pt": 859.03,
+          "height_pt": 110.63,
+          "line_height": 1.14,
+          "box": [
+            3689150,
+            3862544,
+            10909700,
+            1404982
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-future/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "— цитата",
+          "font": "Vollkorn",
+          "size_pt": 34.27,
+          "bold": false,
+          "width_pt": 666.83,
+          "height_pt": 41.33,
+          "line_height": 1.14,
+          "box": [
+            4909641,
+            5940560,
+            8468717,
+            524937
+          ],
+          "metric_font": "Vollkorn",
+          "metric_file": "native-future/fonts/37ba181c502687404c4f0c3f3176a2d4ab17405e18d9f46ea56c195c988260a9.ttf",
+          "group": "s7"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 15,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "HK Grotesk Bold": {
+      "metric_font": "HK Grotesk Bold",
+      "file": "fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "cyrillic": true,
+          "family": "HK Grotesk",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-future/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf"
+    },
+    "HK Grotesk Medium": {
+      "metric_font": "HK Grotesk Medium",
+      "file": "fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "cyrillic": true,
+          "family": "HK Grotesk",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-future/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Noto Sans JP": {
+      "metric_font": "Noto Sans JP",
+      "file": "fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "cyrillic": true,
+          "family": "Noto Sans JP",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-future/fonts/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vollkorn": {
+      "metric_font": "Vollkorn",
+      "file": "fonts/37ba181c502687404c4f0c3f3176a2d4ab17405e18d9f46ea56c195c988260a9.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/37ba181c502687404c4f0c3f3176a2d4ab17405e18d9f46ea56c195c988260a9.ttf",
+          "cyrillic": true,
+          "family": "Vollkorn",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-future/fonts/37ba181c502687404c4f0c3f3176a2d4ab17405e18d9f46ea56c195c988260a9.ttf"
+    },
+    "Vollkorn Italics": {
+      "metric_font": "Vollkorn Italics",
+      "file": "fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "cyrillic": true,
+          "family": "Vollkorn",
+          "style": "Italic"
+        }
+      },
+      "metric_file": "native-future/fonts/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-future/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    }
+  }
+}

@@ -1,0 +1,2421 @@
+{
+  "id": "native-office",
+  "name": "Рабочая встреча",
+  "service_slides": [],
+  "exclude_slides": [],
+  "cover_slide": 1,
+  "closing_slide": 13,
+  "data_slides": [],
+  "semantic_keywords": [
+    "универсальный",
+    "деловой",
+    "совещание"
+  ],
+  "vector_slide_policy": {},
+  "notes": "HK Grotesk, спокойная деловая сетка. ТН/название компании/дата/контакт в футерах — образцы идентичности, а не часть новой темы. Слайды3 и11 содержат текст внутри групп: не считать пустыми.",
+  "fonts": [
+    "HK Grotesk Bold",
+    "HK Grotesk Medium",
+    "HK Grotesk Semi-Bold"
+  ],
+  "colors": [
+    "141414",
+    "FFFFFF",
+    "283EFF",
+    "3CDA7D",
+    "F6F6F6",
+    "000000",
+    "1F497D",
+    "EEECE1",
+    "4F81BD",
+    "C0504D",
+    "9BBB59",
+    "8064A2"
+  ],
+  "body_slides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [
+    "ppt/media/image1.png",
+    "ppt/media/image3.png",
+    "ppt/media/image5.png",
+    "ppt/media/image15.png",
+    "ppt/media/image18.png",
+    "ppt/media/image21.png",
+    "ppt/media/image23.png"
+  ],
+  "branding_shape_ids": {},
+  "branding_media": [],
+  "semantic_media": {
+    "ppt/media/image9.png": [
+      "документ",
+      "сертификат",
+      "достижен",
+      "результат",
+      "качество",
+      "document",
+      "certificate"
+    ],
+    "ppt/media/image11.png": [
+      "почт",
+      "сообщен",
+      "коммуникац",
+      "обратн",
+      "связ",
+      "mail",
+      "message"
+    ],
+    "ppt/media/image13.png": [
+      "сайт",
+      "браузер",
+      "интерфейс",
+      "цифров",
+      "систем",
+      "информац",
+      "website",
+      "browser"
+    ]
+  },
+  "font_fallbacks": {},
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "e6425bda75de6d2bc98915180e9186df8de7264aa52cff305cb5a3cd1e77e7ea",
+  "slide_count": 13,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [],
+  "source_file": "шаблон2.pptx",
+  "fingerprint": "aeab109a76a3f6cd8a6b04b006591b306e0d2beb85ed5ee7e41c876e78ae7d31",
+  "dimensions": [
+    18288000,
+    10287000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 16,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Bold",
+          "size_pt": 123.74,
+          "bold": false,
+          "width_pt": 662.9,
+          "height_pt": 381.92,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2442831,
+            8418779,
+            4850387
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 32,
+          "sample": "26 ИЮЛЯ 2021 ГОДА",
+          "font": "HK Grotesk Semi-Bold",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 662.9,
+          "height_pt": 42.32,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7498531,
+            8418779,
+            537458
+          ],
+          "metric_font": "HK Grotesk Semi-Bold",
+          "metric_file": "native-office/fonts/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 31,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 416.76,
+          "height_pt": 28.94,
+          "line_height": 1.14,
+          "box": [
+            2063056,
+            8822840,
+            5292793,
+            367532
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "ВОПРОСЫ ДЛЯ ОБСУЖДЕНИЯ",
+          "font": "HK Grotesk Bold",
+          "size_pt": 76.75,
+          "bold": false,
+          "width_pt": 562.45,
+          "height_pt": 159.86,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            881327,
+            7143121,
+            2030211
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "s2"
+        },
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 24,
+          "sample": "Обзор",
+          "font": "HK Grotesk Semi-Bold",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 562.45,
+          "height_pt": 47.68,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3426512,
+            7143121,
+            605599
+          ],
+          "metric_font": "HK Grotesk Semi-Bold",
+          "metric_file": "native-office/fonts/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+          "group": "s2"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 145,
+          "sample": "Основные принципы\nСистемы и поддержка\nФазы проекта\nЦели на 3 квар",
+          "font": "HK Grotesk Medium",
+          "size_pt": 23.99,
+          "bold": false,
+          "width_pt": 373.29,
+          "height_pt": 178.01,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6997555,
+            4740818,
+            2260745
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 306.69,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            12232638,
+            8834746,
+            3895005,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s7"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 46,
+          "sample": "ОСНОВЫ ПО РАБОТЕ ИЗ ДОМА",
+          "font": "HK Grotesk Bold",
+          "size_pt": 76.75,
+          "bold": false,
+          "width_pt": 1143.11,
+          "height_pt": 159.86,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1143000,
+            14517543,
+            2030212
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 50,
+          "sample": "Напоминания",
+          "font": "HK Grotesk Semi-Bold",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 1143.11,
+          "height_pt": 47.69,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            2577174,
+            14517543,
+            605600
+          ],
+          "metric_font": "HK Grotesk Semi-Bold",
+          "metric_file": "native-office/fonts/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 21.5,
+          "bold": false,
+          "width_pt": 498.2,
+          "height_pt": 319.92,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3724935,
+            6327149,
+            4062961
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 31,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 416.76,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            2063056,
+            8834746,
+            5292793,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s7"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 38,
+          "sample": "Рабочие часы",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 628.65,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            1786195,
+            4261748,
+            7983823,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 133,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 628.65,
+          "height_pt": 43.3,
+          "line_height": 1.14,
+          "box": [
+            1786195,
+            4917007,
+            7983823,
+            549942
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 13,
+          "sample": "ТРЕБОВАНИЯ ОФИСА",
+          "font": "HK Grotesk Bold",
+          "size_pt": 87.99,
+          "bold": false,
+          "width_pt": 768.0,
+          "height_pt": 180.1,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1200150,
+            9753600,
+            2287320
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 38,
+          "sample": "Ежедневные сверки",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 628.65,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            1786195,
+            6077488,
+            7983823,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 133,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 628.65,
+          "height_pt": 43.3,
+          "line_height": 1.14,
+          "box": [
+            1786195,
+            6732747,
+            7983823,
+            549942
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s15",
+          "kind": "title",
+          "max_chars": 38,
+          "sample": "Еженедельные планерки",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 628.65,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            1786195,
+            7893230,
+            7983823,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s14"
+        },
+        {
+          "id": "s16",
+          "kind": "body",
+          "max_chars": 133,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 628.65,
+          "height_pt": 43.3,
+          "line_height": 1.14,
+          "box": [
+            1786195,
+            8548488,
+            7983823,
+            549942
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s14"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "custom",
+          "box": [
+            12282572,
+            0,
+            6005428,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image7.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "НЕКОТОРЫЕ УКАЗАНИЯ",
+          "font": "HK Grotesk Bold",
+          "size_pt": 87.99,
+          "bold": false,
+          "width_pt": 574.29,
+          "height_pt": 180.1,
+          "line_height": 1.14,
+          "box": [
+            9965782,
+            1200150,
+            7293518,
+            2287320
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 35,
+          "sample": "Выделенные часы",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 574.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            9965782,
+            4432632,
+            7293518,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 133,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 574.29,
+          "height_pt": 39.37,
+          "line_height": 1.14,
+          "box": [
+            9965782,
+            5309710,
+            7293518,
+            499945
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 35,
+          "sample": "Отдельное пространство",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 574.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            9965782,
+            6156955,
+            7293518,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 133,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 574.29,
+          "height_pt": 39.37,
+          "line_height": 1.14,
+          "box": [
+            9965782,
+            7034032,
+            7293518,
+            499945
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 35,
+          "sample": "Перерывы",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 574.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            9965782,
+            7881278,
+            7293518,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 133,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 574.29,
+          "height_pt": 39.37,
+          "line_height": 1.14,
+          "box": [
+            9965782,
+            8758355,
+            7293518,
+            499945
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s10",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            0,
+            0,
+            9144000,
+            10287000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image8.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "ПОДДЕРЖКА СО СТОРОНЫ КОМПАНИИ",
+          "font": "HK Grotesk Bold",
+          "size_pt": 60.5,
+          "bold": false,
+          "width_pt": 1180.17,
+          "height_pt": 63.61,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1143000,
+            14988122,
+            807835
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 22,
+          "sample": "Премии",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 370.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            12556582,
+            6038431,
+            4702718,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s6"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 216,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 370.29,
+          "height_pt": 80.61,
+          "line_height": 1.14,
+          "box": [
+            12556582,
+            6699391,
+            4702718,
+            1023708
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s6"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 22,
+          "sample": "Оплачиваемый отпуск",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 370.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            6792641,
+            6038431,
+            4702718,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 216,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 370.29,
+          "height_pt": 80.61,
+          "line_height": 1.14,
+          "box": [
+            6792641,
+            6699391,
+            4702718,
+            1023708
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s9"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 22,
+          "sample": "Льготы для сотрудников",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 370.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6038431,
+            4702718,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s12"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 216,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 370.29,
+          "height_pt": 80.61,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6699391,
+            4702718,
+            1023708
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s12"
+        },
+        {
+          "id": "s16",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 306.69,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            12232638,
+            8834746,
+            3895005,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s15"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s3",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            8299741,
+            3831081,
+            1688519,
+            1700889
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image9.png",
+          "reuse_keywords": [
+            "документ",
+            "сертификат",
+            "достижен",
+            "результат",
+            "качество",
+            "document",
+            "certificate"
+          ]
+        },
+        {
+          "id": "s4",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            14133263,
+            3831081,
+            1549355,
+            1700889
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image11.png",
+          "reuse_keywords": [
+            "почт",
+            "сообщен",
+            "коммуникац",
+            "обратн",
+            "связ",
+            "mail",
+            "message"
+          ]
+        },
+        {
+          "id": "s5",
+          "kind": "illustration",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "custom",
+          "box": [
+            2548170,
+            3831081,
+            1663778,
+            1700889
+          ],
+          "prompt_hint": "A clear standalone illustration of this slide, not a repeated cover scene. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask. Isolated subject with a plain uniform background matching the template palette; no letters.",
+          "original_media": "ppt/media/image13.png",
+          "reuse_keywords": [
+            "сайт",
+            "браузер",
+            "интерфейс",
+            "цифров",
+            "систем",
+            "информац",
+            "website",
+            "browser"
+          ]
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "gallery-5",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 31,
+          "sample": "Слово нашего исполнительного директора",
+          "font": "HK Grotesk Semi-Bold",
+          "size_pt": 22.25,
+          "bold": false,
+          "width_pt": 444.91,
+          "height_pt": 30.44,
+          "line_height": 1.14,
+          "box": [
+            2314414,
+            1173160,
+            5650379,
+            386570
+          ],
+          "metric_font": "HK Grotesk Semi-Bold",
+          "metric_file": "native-office/fonts/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 306.69,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            12232638,
+            8834746,
+            3895005,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s10",
+          "kind": "title",
+          "max_chars": 68,
+          "sample": "\"Наша компания - это семья. Мы сделаем все возможное, чтобы позаб",
+          "font": "HK Grotesk Bold",
+          "size_pt": 64.0,
+          "bold": false,
+          "width_pt": 687.98,
+          "height_pt": 283.51,
+          "line_height": 1.14,
+          "box": [
+            8521993,
+            2593414,
+            8737307,
+            3600529
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 42,
+          "sample": "Георгий Басков",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 687.98,
+          "height_pt": 35.69,
+          "line_height": 1.14,
+          "box": [
+            8521993,
+            6117653,
+            8737307,
+            453238
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-4",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 29,
+          "sample": "ПОДДЕРЖКА\nСО СТОРОНЫ КОМПАНИИ",
+          "font": "HK Grotesk Bold",
+          "size_pt": 64.25,
+          "bold": false,
+          "width_pt": 419.03,
+          "height_pt": 260.88,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1000085,
+            5321636,
+            3313166
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "Льготы для сотрудников",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 329.2,
+          "height_pt": 35.69,
+          "line_height": 1.14,
+          "box": [
+            8078028,
+            1059076,
+            4180889,
+            453238
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Презентации - средства коммуникации, которые могут быть демонстра",
+          "font": "HK Grotesk Medium",
+          "size_pt": 17.5,
+          "bold": false,
+          "width_pt": 329.2,
+          "height_pt": 235.45,
+          "line_height": 1.14,
+          "box": [
+            8078028,
+            1764066,
+            4180889,
+            2990205
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 19,
+          "sample": "Оплачиваемый отпуск",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 329.2,
+          "height_pt": 35.69,
+          "line_height": 1.14,
+          "box": [
+            13078411,
+            1059076,
+            4180889,
+            453238
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 291,
+          "sample": "Для создания потрясающей презентации лучше всего сделать доводы б",
+          "font": "HK Grotesk Medium",
+          "size_pt": 16.25,
+          "bold": false,
+          "width_pt": 329.2,
+          "height_pt": 170.21,
+          "line_height": 1.14,
+          "box": [
+            13078411,
+            1764066,
+            4180889,
+            2161707
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 44,
+          "sample": "Премии",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 722.93,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            8078028,
+            5475784,
+            9181272,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Затем можно сгруппировать их во введение, основную часть и заключ",
+          "font": "HK Grotesk Medium",
+          "size_pt": 17.5,
+          "bold": false,
+          "width_pt": 722.93,
+          "height_pt": 103.1,
+          "line_height": 1.14,
+          "box": [
+            8078028,
+            6196018,
+            9181272,
+            1309400
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s7"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 31,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 416.76,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            2063056,
+            8834746,
+            5292793,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s10"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Расширение штата",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 354.18,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            12761225,
+            985837,
+            4498075,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 129,
+          "sample": "Презентации - это средства коммуникации, которые могут использова",
+          "font": "HK Grotesk Medium",
+          "size_pt": 17.5,
+          "bold": false,
+          "width_pt": 354.18,
+          "height_pt": 76.86,
+          "line_height": 1.14,
+          "box": [
+            12761225,
+            1633952,
+            4498075,
+            976096
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "Запуск сайта компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 354.18,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            12761225,
+            3075207,
+            4498075,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 189,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 354.18,
+          "height_pt": 88.29,
+          "line_height": 1.14,
+          "box": [
+            12761225,
+            3730466,
+            4498075,
+            1121320
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 25,
+          "sample": "Запуск аутсорсингового агентства",
+          "font": "HK Grotesk Medium",
+          "size_pt": 22.25,
+          "bold": false,
+          "width_pt": 354.18,
+          "height_pt": 29.5,
+          "line_height": 1.14,
+          "box": [
+            12761225,
+            5546868,
+            4498075,
+            374669
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 189,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 354.18,
+          "height_pt": 88.29,
+          "line_height": 1.14,
+          "box": [
+            12761225,
+            6194983,
+            4498075,
+            1121320
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s11",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 306.69,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            12232638,
+            8834746,
+            3895005,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s10"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 10,
+          "sample": "ДОСТИЖЕНИЯ В ЭТОМ ГОДУ",
+          "font": "HK Grotesk Bold",
+          "size_pt": 111.74,
+          "bold": false,
+          "width_pt": 805.48,
+          "height_pt": 229.34,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            994287,
+            10229648,
+            2912652
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            1028700,
+            4038986,
+            10229648,
+            4995533
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image17.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 17,
+          "sample": "ЦЕЛИ НА 3-Й КВАРТАЛ",
+          "font": "HK Grotesk Bold",
+          "size_pt": 68.0,
+          "bold": false,
+          "width_pt": 750.25,
+          "height_pt": 71.86,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1152525,
+            9528206,
+            912585
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "Выделенные часы",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 565.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            2238844,
+            3764417,
+            7179218,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 131,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 565.29,
+          "height_pt": 39.37,
+          "line_height": 1.14,
+          "box": [
+            2238844,
+            4425376,
+            7179218,
+            499945
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s4"
+        },
+        {
+          "id": "s9",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "Отдельное пространство",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 565.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            2238844,
+            5823773,
+            7179218,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s8"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 131,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 565.29,
+          "height_pt": 39.37,
+          "line_height": 1.14,
+          "box": [
+            2238844,
+            6484732,
+            7179218,
+            499945
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s8"
+        },
+        {
+          "id": "s13",
+          "kind": "title",
+          "max_chars": 34,
+          "sample": "Перерывы",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 565.29,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            2238844,
+            7883129,
+            7179218,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s12"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 131,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 565.29,
+          "height_pt": 39.37,
+          "line_height": 1.14,
+          "box": [
+            2238844,
+            8544088,
+            7179218,
+            499945
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s12"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 30,
+          "sample": "Обзор",
+          "font": "HK Grotesk Semi-Bold",
+          "size_pt": 36.0,
+          "bold": false,
+          "width_pt": 688.29,
+          "height_pt": 47.68,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6969685,
+            8741318,
+            605599
+          ],
+          "metric_font": "HK Grotesk Semi-Bold",
+          "metric_file": "native-office/fonts/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 248,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 17.75,
+          "bold": false,
+          "width_pt": 688.29,
+          "height_pt": 77.91,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            8236974,
+            8741318,
+            989425
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s7",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 306.69,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            12232638,
+            8834746,
+            3895005,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s6"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s2",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "custom",
+          "box": [
+            0,
+            -57150,
+            18288000,
+            6211615
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image20.jpeg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 12,
+          "sample": "НАПОМИНАНИЯ",
+          "font": "HK Grotesk Bold",
+          "size_pt": 87.99,
+          "bold": false,
+          "width_pt": 720.25,
+          "height_pt": 92.1,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            1200150,
+            9147206,
+            1169695
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 26,
+          "sample": "Баланс работы и личной жизни",
+          "font": "HK Grotesk Medium",
+          "size_pt": 24.75,
+          "bold": false,
+          "width_pt": 402.12,
+          "height_pt": 32.5,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            3192373,
+            5106947,
+            412761
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 187,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 402.12,
+          "height_pt": 59.99,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            4162298,
+            5106947,
+            761826
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s6",
+          "kind": "title",
+          "max_chars": 24,
+          "sample": "Отдых и восстановление",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 402.12,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            5353248,
+            5106947,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 187,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 402.12,
+          "height_pt": 59.99,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6349362,
+            5106947,
+            761826
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 24,
+          "sample": "Здоровый образ жизни",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 402.12,
+          "height_pt": 34.56,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            7540313,
+            5106947,
+            438950
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 187,
+          "sample": "Презентации являются средствами коммуникации, которые могут испол",
+          "font": "HK Grotesk Medium",
+          "size_pt": 13.75,
+          "bold": false,
+          "width_pt": 402.12,
+          "height_pt": 59.99,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            8536428,
+            5106947,
+            761826
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 23,
+          "sample": "Планерка компании",
+          "font": "HK Grotesk Medium",
+          "size_pt": 20.99,
+          "bold": false,
+          "width_pt": 306.69,
+          "height_pt": 28.0,
+          "line_height": 1.14,
+          "box": [
+            12232638,
+            8834746,
+            3895005,
+            355626
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s11"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 21,
+          "sample": "СПАСИБО ЗА УЧАСТИЕ!",
+          "font": "HK Grotesk Bold",
+          "size_pt": 87.99,
+          "bold": false,
+          "width_pt": 593.22,
+          "height_pt": 183.48,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            4275635,
+            7533913,
+            2330182
+          ],
+          "metric_font": "HK Grotesk Bold",
+          "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "group": "s3"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 156,
+          "sample": "Наша цель - помочь вам!\n\nКомментарии и вопросы направляйте на адр",
+          "font": "HK Grotesk Medium",
+          "size_pt": 26.0,
+          "bold": false,
+          "width_pt": 431.98,
+          "height_pt": 180.12,
+          "line_height": 1.14,
+          "box": [
+            1028700,
+            6872710,
+            5486111,
+            2287462
+          ],
+          "metric_font": "HK Grotesk Medium",
+          "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "group": "s3"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 13,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "HK Grotesk Bold": {
+      "metric_font": "HK Grotesk Bold",
+      "file": "fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "cyrillic": true,
+          "family": "HK Grotesk",
+          "style": "Bold"
+        }
+      },
+      "metric_file": "native-office/fonts/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf"
+    },
+    "HK Grotesk Medium": {
+      "metric_font": "HK Grotesk Medium",
+      "file": "fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "cyrillic": true,
+          "family": "HK Grotesk",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-office/fonts/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf"
+    },
+    "HK Grotesk Semi-Bold": {
+      "metric_font": "HK Grotesk Semi-Bold",
+      "file": "fonts/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "source_cyrillic": true,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": ".local/native-template-audit/font-cache/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+          "cyrillic": true,
+          "family": "HK Grotesk",
+          "style": "Regular"
+        }
+      },
+      "metric_file": "native-office/fonts/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-office/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    }
+  }
+}

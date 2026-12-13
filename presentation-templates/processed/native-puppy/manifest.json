@@ -1,0 +1,3915 @@
+{
+  "id": "native-puppy",
+  "name": "Тёплый коллаж",
+  "service_slides": [
+    2,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "exclude_slides": [
+    19,
+    21,
+    22,
+    23,
+    24,
+    27,
+    28,
+    29,
+    31
+  ],
+  "cover_slide": 1,
+  "closing_slide": 35,
+  "data_slides": [
+    19,
+    27,
+    28,
+    29,
+    31
+  ],
+  "semantic_keywords": [
+    "животные",
+    "собаки",
+    "питомцы",
+    "офис",
+    "иллюстрация"
+  ],
+  "vector_slide_policy": {
+    "1": "animal-specific decorative artwork; retain only for pets/dogs topic, otherwise replace illustration in its original frame",
+    "24": "fixed world map; excluded from generic runtime",
+    "27": "fixed office plan/table; excluded from generic runtime",
+    "28": "chart image and sample data; excluded",
+    "29": "percentage chart image; excluded",
+    "36": "dog-themed icon pack, service only",
+    "43-56": "generic and domain-specific vector libraries; service only, choose individual semantic matches"
+  },
+  "notes": "Libre Baskerville + Anek Devanagari, тёплая бумага и терракотовый акцент. Служебные36–56 содержат стили, лицензии, исходники и наборы векторных ресурсов. Собачьи иллюстрации не являются нейтральными украшениями.",
+  "fonts": [
+    "Anek Devanagari",
+    "Libre Baskerville"
+  ],
+  "colors": [
+    "5F7D95",
+    "657E93",
+    "5F8195",
+    "869FB2",
+    "CFD9E0",
+    "000000",
+    "E3E9ED",
+    "FFFFFF",
+    "A5B7C5",
+    "F2F2F2",
+    "869FB1",
+    "667E92"
+  ],
+  "body_slides": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    25,
+    26,
+    30,
+    32,
+    33,
+    34
+  ],
+  "branding_patterns": [
+    "slidesmania(?:\\.com)?",
+    "slidesgo(?:\\.com)?",
+    "slidecore(?:templates)?(?:\\.com)?",
+    "(?:www\\.)?reallygreat(?:web)?site\\.com",
+    "@reallygreatsite",
+    "\\+123[- ]456[- ]7890",
+    "hello@(?:mail\\.com|reallygreatsite\\.com)",
+    "helllo@reallygreatsite\\.com",
+    "youremail@freepik\\.com",
+    "yourwebsite\\.com",
+    "mydomain\\.com",
+    "Town\\s*&\\s*Co\\.",
+    "INGOUDE COMPANY",
+    "Presented by James Porter",
+    "Northline Group",
+    "privyet@super-website\\.ru"
+  ],
+  "decorative_media": [],
+  "branding_shape_ids": {},
+  "branding_media": [
+    "ppt/media/image29.png"
+  ],
+  "semantic_media": {},
+  "font_fallbacks": {
+    "Anek Devanagari": "Golos Text",
+    "Libre Baskerville": "Prata"
+  },
+  "font_policy": "Preserve original embedded font when glyph coverage is verified. For Cyrillic missing from source font, apply nearest licensed Cyrillic family at the same size, weight, alignment and bounds; never leave missing glyphs. Fallback declarations are conditional, not permission to change supported fonts.",
+  "visually_reviewed": true,
+  "embedded_fonts": true,
+  "source_sha256": "ebcd43b62c164258930d5075205d29e1513d758098222f36b92ae47fedfbe170",
+  "slide_count": 56,
+  "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
+  "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
+  "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
+  "license_notes": [
+    "Source slides39/40 distinguish free (keep attribution/Thanks) and premium (may remove attribution) use. Source restrictions also mention templates/database/redistribution. Retain source terms internally and confirm operator rights before public distribution."
+  ],
+  "source_file": "commemorate-take-your-puppy-to-the-office-day.pptx",
+  "fingerprint": "da2c21dcaf7acfddd24a9f796bb36230098678e21419a567cf72f83acd423704",
+  "dimensions": [
+    9144000,
+    5143500
+  ],
+  "working_source_slides": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    25,
+    26,
+    30,
+    32,
+    33,
+    34,
+    35
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s293",
+          "kind": "title",
+          "max_chars": 35,
+          "sample": "Let's Celebrate Take Your Dog to Work Day!",
+          "font": "Arial",
+          "size_pt": 41.0,
+          "bold": false,
+          "width_pt": 308.55,
+          "height_pt": 153.41,
+          "line_height": 1.14,
+          "box": [
+            709825,
+            1244313,
+            4284300,
+            2131200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s294",
+          "kind": "label",
+          "max_chars": 32,
+          "sample": "Here is where your presentation begins",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 367.41,
+          "height_pt": 19.52,
+          "line_height": 1.14,
+          "box": [
+            709825,
+            3468388,
+            5031900,
+            430800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s295",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "flowChartDelay",
+          "box": [
+            5033875,
+            217275,
+            3910500,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image23.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s326",
+          "kind": "title",
+          "max_chars": 139,
+          "sample": "Whoa!",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 313.03,
+          "height_pt": 100.62,
+          "line_height": 1.14,
+          "box": [
+            778475,
+            1605200,
+            4158300,
+            1460700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s327",
+          "kind": "label",
+          "max_chars": 27,
+          "sample": "This can be the part of the presentation where you introduce your",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 313.03,
+          "height_pt": 28.81,
+          "line_height": 1.14,
+          "box": [
+            778475,
+            2989600,
+            4158300,
+            548700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s328",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            5210525,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image11.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s344",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Table of contents",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s345",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can describe the topic of the section here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            712125,
+            3849238,
+            2578500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s346",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can describe the topic of the section here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            712125,
+            2161550,
+            2578500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s347",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can describe the topic of the section here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            3282750,
+            2161550,
+            2578500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s348",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can describe the topic of the section here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            3282750,
+            3849238,
+            2578500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s349",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can describe the topic of the section here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5853373,
+            2161550,
+            2578500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s350",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can describe the topic of the section here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 23.85,
+          "line_height": 1.14,
+          "box": [
+            5853373,
+            3850157,
+            2578500,
+            485700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s357",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Introduction",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            712125,
+            1788875,
+            2578500,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s358",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Benefits",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            3282750,
+            1788875,
+            2578500,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s359",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Prepare your dog",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            5853375,
+            1788875,
+            2578500,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s360",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Regulations",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 22.31,
+          "line_height": 1.14,
+          "box": [
+            712125,
+            3458163,
+            2578500,
+            466200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s361",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Considerations",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 22.31,
+          "line_height": 1.14,
+          "box": [
+            3282750,
+            3458163,
+            2578500,
+            466200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s362",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Conclusion",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 188.63,
+          "height_pt": 22.41,
+          "line_height": 1.14,
+          "box": [
+            5853375,
+            3458163,
+            2578500,
+            467400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s367",
+          "kind": "title",
+          "max_chars": 135,
+          "sample": "The best way to have a perfect time at work!",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 255.93,
+          "height_pt": 119.85,
+          "line_height": 1.14,
+          "box": [
+            1143000,
+            1137863,
+            3433200,
+            1704900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s368",
+          "kind": "body",
+          "max_chars": 67,
+          "sample": "You can give a brief description of the topic you want to talk ab",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 255.93,
+          "height_pt": 77.16,
+          "line_height": 1.14,
+          "box": [
+            1143000,
+            2842838,
+            3433200,
+            1162800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s369",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            5210525,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image4.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s378",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Introduction",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 296.99,
+          "height_pt": 51.89,
+          "line_height": 1.14,
+          "box": [
+            4215025,
+            2758050,
+            3954600,
+            841800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s380",
+          "kind": "label",
+          "max_chars": 26,
+          "sample": "You can enter a subtitle here if you need it",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 296.99,
+          "height_pt": 18.86,
+          "line_height": 1.14,
+          "box": [
+            4215025,
+            3599850,
+            3954600,
+            422400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s385",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            195550,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image25.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s390",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "The history and significance of this day",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s391",
+          "kind": "body",
+          "max_chars": 126,
+          "sample": "Speaking of craters, many of them were named after artists or aut",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 290.42,
+          "height_pt": 112.17,
+          "line_height": 1.14,
+          "box": [
+            945602,
+            2988088,
+            3871200,
+            1607400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s392",
+          "kind": "body",
+          "max_chars": 126,
+          "sample": "Mercury is the closest planet to the Sun and the smallest one in ",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 290.42,
+          "height_pt": 112.17,
+          "line_height": 1.14,
+          "box": [
+            945600,
+            1298713,
+            3871200,
+            1607400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s393",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "ellipse",
+          "box": [
+            5396350,
+            1548050,
+            2876400,
+            2798100
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image9.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s403",
+          "kind": "title",
+          "max_chars": 70,
+          "sample": "Our four-legged friends",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 269.28,
+          "height_pt": 71.96,
+          "line_height": 1.14,
+          "box": [
+            4399650,
+            1116688,
+            3602700,
+            1096800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s404",
+          "kind": "body",
+          "max_chars": 140,
+          "sample": "Do you know what helps you make your point crystal clear? Lists l",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 269.28,
+          "height_pt": 128.37,
+          "line_height": 1.14,
+          "box": [
+            4399650,
+            2213613,
+            3602700,
+            1813200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s405",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            195550,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image7.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 9,
+      "text_slots": [
+        {
+          "id": "s420",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Future directions to promote this day",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s421",
+          "kind": "label",
+          "max_chars": 27,
+          "sample": "Venus has a beautiful name and is the second planet from the Sun.",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 157.05,
+          "height_pt": 53.49,
+          "line_height": 1.14,
+          "box": [
+            5000949,
+            2923625,
+            2177400,
+            862200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s422",
+          "kind": "label",
+          "max_chars": 27,
+          "sample": "Mercury is the closest planet to the Sun and the smallest one in ",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 157.05,
+          "height_pt": 53.49,
+          "line_height": 1.14,
+          "box": [
+            1965650,
+            2923625,
+            2177400,
+            862200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s423",
+          "kind": "label",
+          "max_chars": 13,
+          "sample": "Mercury",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 157.05,
+          "height_pt": 29.61,
+          "line_height": 1.14,
+          "box": [
+            1965650,
+            2456850,
+            2177400,
+            558900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s424",
+          "kind": "label",
+          "max_chars": 13,
+          "sample": "Venus",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 157.05,
+          "height_pt": 29.61,
+          "line_height": 1.14,
+          "box": [
+            5000951,
+            2456850,
+            2177400,
+            558900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 8,
+      "role": "body"
+    },
+    {
+      "source_slide": 10,
+      "text_slots": [
+        {
+          "id": "s453",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Regulations for dogs in the workplace",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s454",
+          "kind": "label",
+          "max_chars": 22,
+          "sample": "Mercury is the closest planet to the Sun and the smallest of them",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 259.24,
+          "height_pt": 27.15,
+          "line_height": 1.14,
+          "box": [
+            3923888,
+            1711402,
+            3475200,
+            527700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s455",
+          "kind": "label",
+          "max_chars": 22,
+          "sample": "Venus has a beautiful name and is the second planet from the Sun",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 259.24,
+          "height_pt": 27.15,
+          "line_height": 1.14,
+          "box": [
+            3923888,
+            2822720,
+            3475200,
+            527700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s456",
+          "kind": "label",
+          "max_chars": 22,
+          "sample": "Despite being red, Mars is actually a cold place. It’s full of ir",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 259.24,
+          "height_pt": 27.15,
+          "line_height": 1.14,
+          "box": [
+            3923888,
+            3921623,
+            3475200,
+            527700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s457",
+          "kind": "label",
+          "max_chars": 22,
+          "sample": "Mercury",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 259.24,
+          "height_pt": 27.15,
+          "line_height": 1.14,
+          "box": [
+            3923894,
+            1288225,
+            3475200,
+            527700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s458",
+          "kind": "label",
+          "max_chars": 22,
+          "sample": "Venus",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 259.24,
+          "height_pt": 27.15,
+          "line_height": 1.14,
+          "box": [
+            3923894,
+            2399554,
+            3475200,
+            527700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s459",
+          "kind": "label",
+          "max_chars": 22,
+          "sample": "Mars",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 259.24,
+          "height_pt": 27.15,
+          "line_height": 1.14,
+          "box": [
+            3923894,
+            3498446,
+            3475200,
+            527700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 9,
+      "role": "body"
+    },
+    {
+      "source_slide": 11,
+      "text_slots": [
+        {
+          "id": "s478",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Addressing concerns of non-dog owners",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s479",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Despite being red, Mars is a very cold place",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 26.28,
+          "line_height": 1.14,
+          "box": [
+            2505763,
+            1977788,
+            1766100,
+            516600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s480",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Venus has extremely high temperatures",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 26.28,
+          "line_height": 1.14,
+          "box": [
+            4872138,
+            1977788,
+            1766100,
+            516600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s481",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Jupiter is the biggest planet of them all",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 26.28,
+          "line_height": 1.14,
+          "box": [
+            2505763,
+            3486138,
+            1766100,
+            516600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s482",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Saturn is a gas giant and has several rings",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 26.28,
+          "line_height": 1.14,
+          "box": [
+            4872139,
+            3486138,
+            1766100,
+            516600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s483",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Mars",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 19.85,
+          "line_height": 1.14,
+          "box": [
+            2505763,
+            1647013,
+            1766100,
+            435000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s484",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Jupiter",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 19.85,
+          "line_height": 1.14,
+          "box": [
+            2505763,
+            3155413,
+            1766100,
+            435000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s485",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Venus",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 19.85,
+          "line_height": 1.14,
+          "box": [
+            4872138,
+            1647013,
+            1766100,
+            435000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s486",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "Saturn",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 124.67,
+          "height_pt": 19.85,
+          "line_height": 1.14,
+          "box": [
+            4872138,
+            3155413,
+            1766100,
+            435000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 10,
+      "role": "body"
+    },
+    {
+      "source_slide": 12,
+      "text_slots": [
+        {
+          "id": "s550",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Venus is the second planet from the Sun",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.15,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            3717016,
+            2289875,
+            1708800,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s551",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Neptune is very far from the Sun",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            5800822,
+            2289875,
+            1711200,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s552",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "“It improves morale in the workplace”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s553",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Mars is actually a very cold place",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            1631589,
+            2289875,
+            1711500,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s554",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Mercury is the closest planet from the Sun",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            1631589,
+            4044075,
+            1711500,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s555",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "It’s composed of hydrogen and helium",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.15,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            3717016,
+            4044075,
+            1708800,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s556",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Jupiter is the biggest planet of them all",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            5800822,
+            4044075,
+            1711200,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s557",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Mars",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            1630275,
+            1897150,
+            1714200,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s558",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Venus",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            3715713,
+            1897150,
+            1711200,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s559",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Neptune",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5799525,
+            1897150,
+            1714200,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s560",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Mercury",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            1630275,
+            3650194,
+            1714200,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s561",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Saturn",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            3715713,
+            3650194,
+            1711200,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s562",
+          "kind": "label",
+          "max_chars": 9,
+          "sample": "Jupiter",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5799525,
+            3650194,
+            1714200,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 11,
+      "role": "body"
+    },
+    {
+      "source_slide": 13,
+      "text_slots": [
+        {
+          "id": "s568",
+          "kind": "title",
+          "max_chars": 195,
+          "sample": "Awesome words",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 317.59,
+          "height_pt": 158.19,
+          "line_height": 1.14,
+          "box": [
+            713225,
+            1475850,
+            4216200,
+            2191800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s569",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            5210525,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image26.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 12,
+      "role": "body"
+    },
+    {
+      "source_slide": 14,
+      "text_slots": [
+        {
+          "id": "s582",
+          "kind": "title",
+          "max_chars": 111,
+          "sample": "“This is a quote, words full of wisdom that someone important sai",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 319.19,
+          "height_pt": 81.98,
+          "line_height": 1.14,
+          "box": [
+            4194177,
+            1638450,
+            4236600,
+            1224000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s583",
+          "kind": "label",
+          "max_chars": 27,
+          "sample": "—Someone Famous",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 319.19,
+          "height_pt": 27.48,
+          "line_height": 1.14,
+          "box": [
+            4194100,
+            2973151,
+            4236600,
+            531900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s584",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            195550,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image8.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 13,
+      "role": "body"
+    },
+    {
+      "source_slide": 15,
+      "text_slots": [
+        {
+          "id": "s598",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "A picture is worth a thousand words",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            4014450,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s597",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            0,
+            0,
+            9144003,
+            5143501
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image28.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-1",
+      "clean_slide": 14,
+      "role": "body"
+    },
+    {
+      "source_slide": 16,
+      "text_slots": [
+        {
+          "id": "s603",
+          "kind": "title",
+          "max_chars": 103,
+          "sample": "A picture always reinforces the concept",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.98,
+          "height_pt": 100.85,
+          "line_height": 1.14,
+          "box": [
+            1378525,
+            1696825,
+            3205200,
+            1463700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s604",
+          "kind": "body",
+          "max_chars": 62,
+          "sample": "Images reveal large amounts of data, so remember: use an image in",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.98,
+          "height_pt": 57.72,
+          "line_height": 1.14,
+          "box": [
+            1378525,
+            3160325,
+            3205200,
+            915900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s605",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            5210525,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image10.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 15,
+      "role": "body"
+    },
+    {
+      "source_slide": 17,
+      "text_slots": [
+        {
+          "id": "s612",
+          "kind": "title",
+          "max_chars": 94,
+          "sample": "8,300,000",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 360.67,
+          "height_pt": 63.67,
+          "line_height": 1.14,
+          "box": [
+            3667325,
+            1781025,
+            4763400,
+            991500
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s613",
+          "kind": "label",
+          "max_chars": 31,
+          "sample": "Big numbers catch your audience’s attention",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 360.67,
+          "height_pt": 19.93,
+          "line_height": 1.14,
+          "box": [
+            3667325,
+            2926575,
+            4763400,
+            435900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s614",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            195550,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image17.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 16,
+      "role": "body"
+    },
+    {
+      "source_slide": 18,
+      "text_slots": [
+        {
+          "id": "s622",
+          "kind": "title",
+          "max_chars": 20,
+          "sample": "Mars is actually a very cold place",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.89,
+          "height_pt": 18.0,
+          "line_height": 1.14,
+          "box": [
+            1386050,
+            1428225,
+            3204000,
+            372600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s623",
+          "kind": "number",
+          "max_chars": 41,
+          "sample": "1,587",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.89,
+          "height_pt": 46.15,
+          "line_height": 1.14,
+          "box": [
+            1386050,
+            670225,
+            3204000,
+            768900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s624",
+          "kind": "number",
+          "max_chars": 41,
+          "sample": "93,684",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.89,
+          "height_pt": 46.15,
+          "line_height": 1.14,
+          "box": [
+            1386050,
+            1967929,
+            3204000,
+            768900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s625",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Venus is the second planet from the Sun",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.89,
+          "height_pt": 18.0,
+          "line_height": 1.14,
+          "box": [
+            1386050,
+            2728500,
+            3204000,
+            372600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s626",
+          "kind": "number",
+          "max_chars": 41,
+          "sample": "157,485",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.89,
+          "height_pt": 46.15,
+          "line_height": 1.14,
+          "box": [
+            1386050,
+            3265634,
+            3204000,
+            768900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s627",
+          "kind": "label",
+          "max_chars": 20,
+          "sample": "Neptune is very far from Earth",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 237.89,
+          "height_pt": 18.0,
+          "line_height": 1.14,
+          "box": [
+            1386050,
+            4028776,
+            3204000,
+            372600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s628",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            5210525,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image20.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 17,
+      "role": "body"
+    },
+    {
+      "source_slide": 20,
+      "text_slots": [
+        {
+          "id": "s656",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Benefits",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 296.99,
+          "height_pt": 51.89,
+          "line_height": 1.14,
+          "box": [
+            713225,
+            2625600,
+            3954600,
+            841800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s658",
+          "kind": "label",
+          "max_chars": 26,
+          "sample": "You can enter a subtitle here if you need it",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 296.99,
+          "height_pt": 18.86,
+          "line_height": 1.14,
+          "box": [
+            713225,
+            3467400,
+            3954600,
+            422400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s659",
+          "kind": "photo",
+          "size": "1024x1368",
+          "aspect_ratio": "3:4",
+          "mask": "flowChartDelay",
+          "box": [
+            5223350,
+            219600,
+            3724200,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 3:4 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image24.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "hero-2",
+      "clean_slide": 18,
+      "role": "body"
+    },
+    {
+      "source_slide": 25,
+      "text_slots": [
+        {
+          "id": "s803",
+          "kind": "body",
+          "max_chars": 52,
+          "sample": "Tips for a successful day with your dog",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s804",
+          "kind": "label",
+          "max_chars": 30,
+          "sample": "Venus is the second planet from the Sun",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.15,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            4594903,
+            3741812,
+            1708800,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s805",
+          "kind": "label",
+          "max_chars": 30,
+          "sample": "Neptune is very far from the Sun",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            6347834,
+            1704037,
+            1711200,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s806",
+          "kind": "label",
+          "max_chars": 30,
+          "sample": "Mars is actually a very cold place",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            2839001,
+            1704037,
+            1711500,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s807",
+          "kind": "label",
+          "max_chars": 30,
+          "sample": "Mercury is the closest planet from the Sun",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            1084576,
+            3742963,
+            1711500,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s808",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Mars",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            2837688,
+            1311313,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s809",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Venus",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            4593600,
+            3349088,
+            1711200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s810",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Neptune",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            6346538,
+            1311313,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-2"
+        },
+        {
+          "id": "s811",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Mercury",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            1083263,
+            3349081,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 19,
+      "role": "body"
+    },
+    {
+      "source_slide": 26,
+      "text_slots": [
+        {
+          "id": "s867",
+          "kind": "body",
+          "max_chars": 52,
+          "sample": "Promote adoption in this special day",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s868",
+          "kind": "label",
+          "max_chars": 15,
+          "sample": "Venus is the second planet from the Sun",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.15,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5724300,
+            4048027,
+            1708800,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s869",
+          "kind": "label",
+          "max_chars": 15,
+          "sample": "Mars is actually a very cold place",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5722800,
+            1661527,
+            1711500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s870",
+          "kind": "label",
+          "max_chars": 15,
+          "sample": "Mercury is the closest planet from the Sun",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5722900,
+            2857988,
+            1711500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s871",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Mars",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5721488,
+            1268813,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s872",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Venus",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5723000,
+            3655313,
+            1711200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s873",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Mercury",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5721588,
+            2464106,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s877",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "ellipse",
+          "box": [
+            1708200,
+            1843100,
+            2180100,
+            2120700
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image13.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 20,
+      "role": "body"
+    },
+    {
+      "source_slide": 30,
+      "text_slots": [
+        {
+          "id": "s920",
+          "kind": "body",
+          "max_chars": 52,
+          "sample": "Organizing this day",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s921",
+          "kind": "label",
+          "max_chars": 15,
+          "sample": "Mars is actually a very cold place",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            1462550,
+            3871027,
+            1711500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s922",
+          "kind": "label",
+          "max_chars": 15,
+          "sample": "Mercury is the closest planet from the Sun",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.37,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5940250,
+            3872213,
+            1711500,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s923",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Mars",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            1461238,
+            3478313,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s924",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Mercury",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            5938938,
+            3478331,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s927",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Work day",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.58,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            3700088,
+            1480781,
+            1714200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s930",
+          "kind": "label",
+          "max_chars": 15,
+          "sample": "Venus is the second planet from the Sun",
+          "font": "Golos Text",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 120.15,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            3702788,
+            3871027,
+            1708800,
+            484800
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s931",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "Venus",
+          "font": "Prata",
+          "size_pt": 20.0,
+          "bold": false,
+          "width_pt": 120.34,
+          "height_pt": 23.78,
+          "line_height": 1.14,
+          "box": [
+            3701588,
+            3478313,
+            1711200,
+            484800
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 21,
+      "role": "body"
+    },
+    {
+      "source_slide": 32,
+      "text_slots": [
+        {
+          "id": "s944",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Benefits of this day",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s945",
+          "kind": "body",
+          "max_chars": 72,
+          "sample": "Write here the benefits your dog receives\nWrite here the benefits",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 169.83,
+          "height_pt": 113.0,
+          "line_height": 1.14,
+          "box": [
+            5032997,
+            2640325,
+            2339700,
+            1617900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s946",
+          "kind": "body",
+          "max_chars": 72,
+          "sample": "Write your benefits here\nWrite your benefits here\nWrite your bene",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 169.83,
+          "height_pt": 113.0,
+          "line_height": 1.14,
+          "box": [
+            1771300,
+            2640325,
+            2339700,
+            1617900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s947",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "Person",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 169.83,
+          "height_pt": 23.59,
+          "line_height": 1.14,
+          "box": [
+            1771300,
+            2250050,
+            2339700,
+            482400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s948",
+          "kind": "label",
+          "max_chars": 14,
+          "sample": "Dog",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 169.83,
+          "height_pt": 23.59,
+          "line_height": 1.14,
+          "box": [
+            5032998,
+            2250050,
+            2339700,
+            482400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 22,
+      "role": "body"
+    },
+    {
+      "source_slide": 33,
+      "text_slots": [
+        {
+          "id": "s967",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Testimonials",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 593.28,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            713225,
+            445025,
+            7717500,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s968",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "“Mars is actually a very cold place”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 129.01,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            2332100,
+            1371900,
+            1821300,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s970",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "“Venus is the second planet from the Sun”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 129.01,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            2332100,
+            2221075,
+            1821300,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s972",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "“Neptune is the farthest planet from the Sun”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 129.01,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            2332100,
+            3070250,
+            1821300,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s974",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "“Mercury is the closest planet from the Sun”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 129.01,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            2332100,
+            3919425,
+            1821300,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s976",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "“Saturn is composed of hydrogen and helium”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 129.01,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            5877650,
+            1796500,
+            1821300,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s978",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "“Jupiter is the biggest planet of them all”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 129.01,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            5877650,
+            2645675,
+            1821300,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s980",
+          "kind": "label",
+          "max_chars": 10,
+          "sample": "“Pluto is now considered a dwarf planet”",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 129.01,
+          "height_pt": 20.85,
+          "line_height": 1.14,
+          "box": [
+            5877650,
+            3494850,
+            1821300,
+            447600
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 23,
+      "role": "body"
+    },
+    {
+      "source_slide": 34,
+      "text_slots": [
+        {
+          "id": "s996",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Timmy Jimmy",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 182.89,
+          "height_pt": 25.12,
+          "line_height": 1.14,
+          "box": [
+            4848400,
+            3310825,
+            2505600,
+            501900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s997",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "Jenna Doe",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 182.89,
+          "height_pt": 25.12,
+          "line_height": 1.14,
+          "box": [
+            1790000,
+            3310825,
+            2505600,
+            501900
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s1000",
+          "kind": "title",
+          "max_chars": 52,
+          "sample": "Our team",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 592.22,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            720000,
+            445025,
+            7704000,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s1001",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can speak a bit about this person here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 182.89,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            4848409,
+            3714899,
+            2505600,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s1002",
+          "kind": "label",
+          "max_chars": 16,
+          "sample": "You can speak a bit about this person here",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 182.89,
+          "height_pt": 30.7,
+          "line_height": 1.14,
+          "box": [
+            1790225,
+            3714899,
+            2505600,
+            572700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s998",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "ellipse",
+          "box": [
+            5297214,
+            1545025,
+            1608000,
+            1608000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image19.jpg",
+          "reuse_keywords": []
+        },
+        {
+          "id": "s999",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "ellipse",
+          "box": [
+            2238789,
+            1544975,
+            1608000,
+            1608000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image22.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 24,
+      "role": "body"
+    },
+    {
+      "source_slide": 35,
+      "text_slots": [
+        {
+          "id": "s1008",
+          "kind": "title",
+          "max_chars": 70,
+          "sample": "Thanks",
+          "font": "Arial",
+          "size_pt": 18.0,
+          "bold": false,
+          "width_pt": 266.89,
+          "height_pt": 61.19,
+          "line_height": 1.14,
+          "box": [
+            1147525,
+            881450,
+            3572400,
+            960000
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s1009",
+          "kind": "body",
+          "max_chars": 122,
+          "sample": "DO YOU HAVE ANY QUESTIONS?\n\n+34 654 321 432",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": true,
+          "width_pt": 266.89,
+          "height_pt": 68.96,
+          "line_height": 1.14,
+          "box": [
+            1147499,
+            1841450,
+            3572400,
+            1058700
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s1010",
+          "kind": "label",
+          "max_chars": 28,
+          "sample": "Please keep this slide for attribution",
+          "font": "Prata",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 217.62,
+          "height_pt": 13.78,
+          "line_height": 1.14,
+          "box": [
+            1460425,
+            4125850,
+            2946600,
+            357900
+          ],
+          "metric_font": "Prata",
+          "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s1011",
+          "kind": "photo",
+          "size": "1024x1024",
+          "aspect_ratio": "1:1",
+          "mask": "flowChartDelay",
+          "box": [
+            5075950,
+            216750,
+            3868500,
+            4710000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 1:1 frame; keep essential subject away from the edges. Place the main subject in the center for the original shaped mask.",
+          "original_media": "ppt/media/image27.jpg",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [],
+      "mirror_slots": [],
+      "signature": "split-3",
+      "clean_slide": 25,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "Amatic SC": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Anaheim": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Anek Devanagari": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": true,
+      "replacement": "Golos Text",
+      "metric_approximation": false,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Bebas Neue": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Libre Baskerville": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": "Prata",
+      "metric_approximation": false,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nunito Light": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "PT Sans": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Proxima Nova": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Roboto Medium": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Sylfaen": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Urbanist": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": true,
+      "variants": {
+        "regular": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "bold": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "italic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        },
+        "boldItalic": {
+          "file": null,
+          "cyrillic": null,
+          "compressed_or_unreadable": true
+        }
+      },
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Urbanist Light": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Golos Text": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-puppy/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Prata": {
+      "metric_font": "Prata",
+      "file": "fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf",
+      "cyrillic": true,
+      "replacement": null,
+      "metric_approximation": false,
+      "original_embedded_preserved": false,
+      "bundled_fallback": true,
+      "metric_file": "native-puppy/fonts/3b2b880737be3bda5f03554297b758516876157c88f9e3b3bae8fa1fc96a2c2c.ttf"
+    }
+  }
+}

@@ -12,3 +12,7 @@ httpx==0.28.1
 pytest==9.1.1
 pypdf==6.21.4
 tiktoken==0.14.0
+
+python-pptx>=1.0.2,<2
+reportlab>=4.2,<5
+Pillow>=11,<13
