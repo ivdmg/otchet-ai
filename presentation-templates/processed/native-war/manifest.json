@@ -85,7 +85,7 @@
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
   "source_file": "шаблон3.pptx",
-  "fingerprint": "f3cc806e52edf2614c3f658866eaf2856d87ebb0e6fc0035fef6f0b950aa775b",
+  "fingerprint": "9264d2f0e21430bd107689cd93531ef927f6100cc899f642ca67f930df96a5ce",
   "dimensions": [
     18288000,
     10287000
@@ -1637,7 +1637,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/8c7e3589973aabee86afd3d5e1217a5bfde0276d15afa9c709e79e9de97ad7c2.ttf",
           "cyrillic": true,
           "family": "Droid Serif",
           "style": "Regular"
@@ -1732,7 +1732,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/87ff9cad548d1fb09328a128633e6f92c08cd7b5cad4fdd469978d5d791e6d58.ttf",
           "cyrillic": true,
           "family": "Lato",
           "style": "Regular"
@@ -1750,7 +1750,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/c559a802651543b8645c7f583e99243e600cecb944daf405fac964c0182e0f31.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/c559a802651543b8645c7f583e99243e600cecb944daf405fac964c0182e0f31.ttf",
           "cyrillic": true,
           "family": "Lato",
           "style": "Bold"

@@ -75,6 +75,9 @@ def slide_details(root,slide_num,slide_size,rels,parts,override,font_info):
   if not value or not re.search(r'\w',value) or not box:continue
   if value.strip() in ('ТН','TN'):
    shape.getparent().remove(shape);continue
+  holder=shape.find('{'+P+'}nvSpPr/{'+P+'}cNvPr')
+  if holder is not None and str(holder.get('name','')).startswith('STATIC'):
+   continue
   font,size,bold=text_style(shape)
   if size<6:continue
   x,y,w,h=box
@@ -227,15 +230,8 @@ def main():
   # Instructive context is kept inside the system, not in customer slide lists.
   (folder/'llm-guide.txt').write_text('Заполни только существующие блоки по теме слайда. Сохрани композицию. max_chars — жёсткий предел. Картинки только по image_slots; разные смысловые сцены. Подробности в notes. Не выдумывай данные. Не копируй образцы и контакты. '+override['notes'][:240])
   colors=override.get('colors',[])[:3]
-  catalog.append({'id':override['id'],'name':override['name'],'description':override['notes'].split('. ')[0][:160],
-                  'tags':['PPTX-шаблон',str(len(working))+' макетов'],'colors':colors,'preview_count':len(working),'preview_format':'png',
-                  'preview_width':round(dimensions[0]/9525),'preview_height':round(dimensions[1]/9525)})
   print(override['id'],len(working),'working,',sum(len(s['image_slots']) for s in slides),'imageframes')
- n.CATALOG.write_text(json.dumps(catalog,ensure_ascii=False,indent=2))
- public=ROOT/'public/presentation-templates';public.mkdir(exist_ok=True)
- auto={'id':'auto','name':'Без шаблона','description':'Свободная композиция с крупной типографикой, карточками и изображениями по смыслу.','tags':['Автоматическое оформление'],'colors':['F4EEE4','242720','A84C36'],'preview_count':5,'preview_format':'svg'}
- for page in range(1,6):
-  src=public/f'editorial-{page}.svg'
-  if src.exists():(public/f'auto-{page}.svg').write_bytes(src.read_bytes())
- (public/'catalog.json').write_text(json.dumps([auto]+catalog,ensure_ascii=False,indent=2))
+ import native_catalog
+ native_catalog.write()
+ print('Run scripts/render_native_previews.py to refresh the 204 slide previews.')
 if __name__=='__main__':main()

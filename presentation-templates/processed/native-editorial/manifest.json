@@ -1,0 +1,1447 @@
+{
+  "id": "native-editorial",
+  "name": "Редакция",
+  "service_slides": [],
+  "exclude_slides": [],
+  "cover_slide": 1,
+  "closing_slide": 8,
+  "data_slides": [],
+  "semantic_keywords": [
+    "культура",
+    "история",
+    "образование",
+    "исследование"
+  ],
+  "vector_slide_policy": {},
+  "notes": "Тёплая бумага, антиква в заголовках, терракотовый акцент, портретные кадры и тонкие линии.",
+  "fonts": [
+    "Georgia",
+    "Arial"
+  ],
+  "colors": [
+    "F5F1E8",
+    "B9482F",
+    "14110E"
+  ],
+  "license_notes": [
+    "Собственный макет, создан для проекта ГОСТ.docx."
+  ],
+  "source_file": "design-editorial.pptx",
+  "fingerprint": "7f95722dadd0075e5cf61708c6c4c929e8d9f90eacfa09083c5e280ec7a33585",
+  "dimensions": [
+    12191695,
+    6858000
+  ],
+  "working_source_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "body",
+          "max_chars": 66,
+          "sample": "РЕДАКЦИОННЫЙ МАКЕТ",
+          "font": "Arial",
+          "size_pt": 11.0,
+          "bold": false,
+          "width_pt": 230.4,
+          "height_pt": 23.04,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            640080,
+            2926080,
+            292608
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 40,
+          "sample": "Название вашей работы",
+          "font": "Georgia",
+          "size_pt": 62.0,
+          "bold": false,
+          "width_pt": 547.2,
+          "height_pt": 230.4,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            1051560,
+            6949440,
+            2926080
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 205,
+          "sample": "Подзаголовок: одна фраза, которая объясняет суть работы.",
+          "font": "Georgia",
+          "size_pt": 16.0,
+          "bold": false,
+          "width_pt": 518.4,
+          "height_pt": 72.0,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            4389120,
+            6583680,
+            914400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 145,
+          "sample": "Автор · Предмет · Год",
+          "font": "Arial",
+          "size_pt": 11.0,
+          "bold": false,
+          "width_pt": 504.0,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            6035040,
+            6400800,
+            365760
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s7",
+          "kind": "photo",
+          "size": "864x1536",
+          "aspect_ratio": "9:16",
+          "mask": "rect",
+          "box": [
+            8366760,
+            0,
+            3822191,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 9:16 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image1.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [
+        {
+          "id": "s8"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 1,
+      "role": "cover"
+    },
+    {
+      "source_slide": 2,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 43,
+          "sample": "Заголовок раздела",
+          "font": "Georgia",
+          "size_pt": 34.0,
+          "bold": false,
+          "width_pt": 475.2,
+          "height_pt": 79.2,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            731520,
+            6035040,
+            1005840
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Основной текст: два-три предложения по теме слайда. Здесь уместно",
+          "font": "Georgia",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 460.8,
+          "height_pt": 259.2,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            2011680,
+            5852160,
+            3291840
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 106,
+          "sample": "ПОДПИСЬ К ИЛЛЮСТРАЦИИ",
+          "font": "Arial",
+          "size_pt": 10.0,
+          "bold": false,
+          "width_pt": 331.2,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            7269480,
+            731520,
+            4206240,
+            365760
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 238,
+          "sample": "Пояснение: что видно на изображении и как это связано с текстом.",
+          "font": "Arial",
+          "size_pt": 11.0,
+          "bold": false,
+          "width_pt": 331.2,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            7269480,
+            4343400,
+            4206240,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s6",
+          "kind": "photo",
+          "size": "1024x1536",
+          "aspect_ratio": "2:3",
+          "mask": "rect",
+          "box": [
+            7452360,
+            0,
+            4736592,
+            6858000
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 2:3 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image1.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [
+        {
+          "id": "s8"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "split-4",
+      "clean_slide": 2,
+      "role": "body"
+    },
+    {
+      "source_slide": 3,
+      "text_slots": [
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 105,
+          "sample": "Крупная цитата или ключевая мысль раздела на две-три строки.",
+          "font": "Georgia",
+          "size_pt": 30.0,
+          "bold": false,
+          "width_pt": 662.4,
+          "height_pt": 122.4,
+          "line_height": 1.14,
+          "box": [
+            2743200,
+            914400,
+            8412480,
+            1554480
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Расшифровка мысли: что это значит на практике и почему так происх",
+          "font": "Arial",
+          "size_pt": 13.0,
+          "bold": false,
+          "width_pt": 403.2,
+          "height_pt": 158.4,
+          "line_height": 1.14,
+          "box": [
+            2743200,
+            2880360,
+            5120640,
+            2011680
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 127,
+          "sample": "ИСТОЧНИК ИЛИ КОММЕНТАРИЙ",
+          "font": "Arial",
+          "size_pt": 10.0,
+          "bold": false,
+          "width_pt": 403.2,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            2743200,
+            5349240,
+            5120640,
+            365760
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [
+        {
+          "id": "s7"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 3,
+      "role": "body"
+    },
+    {
+      "source_slide": 4,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 61,
+          "sample": "Четыре пункта",
+          "font": "Georgia",
+          "size_pt": 30.0,
+          "bold": false,
+          "width_pt": 576.0,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            731520,
+            7315200,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 77,
+          "sample": "Первый пункт с пояснением",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 388.8,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            1371600,
+            1874520,
+            4937760,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 201,
+          "sample": "Одно предложение, которое раскрывает пункт.",
+          "font": "Arial",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 381.6,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            6583680,
+            1874520,
+            4846320,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s8",
+          "kind": "body",
+          "max_chars": 77,
+          "sample": "Второй пункт с пояснением",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 388.8,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            1371600,
+            2834640,
+            4937760,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 201,
+          "sample": "Одно предложение, которое раскрывает пункт.",
+          "font": "Arial",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 381.6,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            6583680,
+            2834640,
+            4846320,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s11",
+          "kind": "body",
+          "max_chars": 77,
+          "sample": "Третий пункт с пояснением",
+          "font": "Arial",
+          "size_pt": 16.0,
+          "bold": true,
+          "width_pt": 388.8,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            1371600,
+            3794760,
+            4937760,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s12",
+          "kind": "body",
+          "max_chars": 201,
+          "sample": "Одно предложение, которое раскрывает пункт.",
+          "font": "Arial",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 381.6,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            6583680,
+            3794760,
+            4846320,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [
+        {
+          "id": "s13",
+          "kind": "photo",
+          "size": "1536x864",
+          "aspect_ratio": "16:9",
+          "mask": "rect",
+          "box": [
+            731520,
+            5074920,
+            4937760,
+            1234440
+          ],
+          "prompt_hint": "A contextual photograph explaining this slide. Compose for 16:9 frame; keep essential subject away from the edges.",
+          "original_media": "ppt/media/image2.png",
+          "reuse_keywords": []
+        }
+      ],
+      "page_slots": [
+        {
+          "id": "s14"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "split-5",
+      "clean_slide": 4,
+      "role": "body"
+    },
+    {
+      "source_slide": 5,
+      "text_slots": [
+        {
+          "id": "s5",
+          "kind": "title",
+          "max_chars": 45,
+          "sample": "Название раздела",
+          "font": "Georgia",
+          "size_pt": 40.0,
+          "bold": false,
+          "width_pt": 576.0,
+          "height_pt": 86.4,
+          "line_height": 1.14,
+          "box": [
+            822960,
+            3017520,
+            7315200,
+            1097280
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Короткое вступление к разделу: о чём пойдёт речь и почему это важ",
+          "font": "Arial",
+          "size_pt": 14.0,
+          "bold": false,
+          "width_pt": 604.8,
+          "height_pt": 86.4,
+          "line_height": 1.14,
+          "box": [
+            822960,
+            4206240,
+            7680960,
+            1097280
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [
+        {
+          "id": "s7"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "text-2",
+      "clean_slide": 5,
+      "role": "body"
+    },
+    {
+      "source_slide": 6,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 84,
+          "sample": "Ключевые числа",
+          "font": "Georgia",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 842.4,
+          "height_pt": 72.0,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            731520,
+            10698480,
+            914400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "42%",
+          "font": "Georgia",
+          "size_pt": 44.0,
+          "bold": false,
+          "width_pt": 259.2,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            2103120,
+            3291840,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "Что означает цифра",
+          "font": "Arial",
+          "size_pt": 13.0,
+          "bold": true,
+          "width_pt": 259.2,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            3017520,
+            3291840,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 273,
+          "sample": "Пояснение к показателю в одном-двух предложениях.",
+          "font": "Arial",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 259.2,
+          "height_pt": 115.2,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            3520440,
+            3291840,
+            1463040
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s8",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "42%",
+          "font": "Georgia",
+          "size_pt": 44.0,
+          "bold": false,
+          "width_pt": 259.2,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            4389120,
+            2103120,
+            3291840,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s9",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "Что означает цифра",
+          "font": "Arial",
+          "size_pt": 13.0,
+          "bold": true,
+          "width_pt": 259.2,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            4389120,
+            3017520,
+            3291840,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s10",
+          "kind": "body",
+          "max_chars": 273,
+          "sample": "Пояснение к показателю в одном-двух предложениях.",
+          "font": "Arial",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 259.2,
+          "height_pt": 115.2,
+          "line_height": 1.14,
+          "box": [
+            4389120,
+            3520440,
+            3291840,
+            1463040
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s12",
+          "kind": "title",
+          "max_chars": 9,
+          "sample": "42%",
+          "font": "Georgia",
+          "size_pt": 44.0,
+          "bold": false,
+          "width_pt": 259.2,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            8046720,
+            2103120,
+            3291840,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s13",
+          "kind": "body",
+          "max_chars": 63,
+          "sample": "Что означает цифра",
+          "font": "Arial",
+          "size_pt": 13.0,
+          "bold": true,
+          "width_pt": 259.2,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            8046720,
+            3017520,
+            3291840,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s14",
+          "kind": "body",
+          "max_chars": 273,
+          "sample": "Пояснение к показателю в одном-двух предложениях.",
+          "font": "Arial",
+          "size_pt": 12.0,
+          "bold": false,
+          "width_pt": 259.2,
+          "height_pt": 115.2,
+          "line_height": 1.14,
+          "box": [
+            8046720,
+            3520440,
+            3291840,
+            1463040
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [
+        {
+          "id": "s15"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 6,
+      "role": "body"
+    },
+    {
+      "source_slide": 7,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "title",
+          "max_chars": 84,
+          "sample": "Две колонки текста",
+          "font": "Georgia",
+          "size_pt": 32.0,
+          "bold": false,
+          "width_pt": 842.4,
+          "height_pt": 72.0,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            731520,
+            10698480,
+            914400
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s4",
+          "kind": "body",
+          "max_chars": 84,
+          "sample": "Первый тезис",
+          "font": "Arial",
+          "size_pt": 15.0,
+          "bold": true,
+          "width_pt": 396.0,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            2011680,
+            5029200,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Абзац на три-четыре предложения: раскрывает тезис, приводит приме",
+          "font": "Georgia",
+          "size_pt": 13.0,
+          "bold": false,
+          "width_pt": 396.0,
+          "height_pt": 244.8,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            2514600,
+            5029200,
+            3108960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s6",
+          "kind": "body",
+          "max_chars": 84,
+          "sample": "Второй тезис",
+          "font": "Arial",
+          "size_pt": 15.0,
+          "bold": true,
+          "width_pt": 396.0,
+          "height_pt": 36.0,
+          "line_height": 1.14,
+          "box": [
+            6217920,
+            2011680,
+            5029200,
+            457200
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        },
+        {
+          "id": "s7",
+          "kind": "body",
+          "max_chars": 320,
+          "sample": "Абзац на три-четыре предложения: раскрывает тезис, приводит приме",
+          "font": "Georgia",
+          "size_pt": 13.0,
+          "bold": false,
+          "width_pt": 396.0,
+          "height_pt": 244.8,
+          "line_height": 1.14,
+          "box": [
+            6217920,
+            2514600,
+            5029200,
+            3108960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-1"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [
+        {
+          "id": "s8"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "text-5",
+      "clean_slide": 7,
+      "role": "body"
+    },
+    {
+      "source_slide": 8,
+      "text_slots": [
+        {
+          "id": "s2",
+          "kind": "label",
+          "max_chars": 41,
+          "sample": "ВЫВОД",
+          "font": "Arial",
+          "size_pt": 11.0,
+          "bold": false,
+          "width_pt": 144.0,
+          "height_pt": 28.8,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            1371600,
+            1828800,
+            365760
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s3",
+          "kind": "title",
+          "max_chars": 64,
+          "sample": "Финальная мысль работы в одном предложении.",
+          "font": "Georgia",
+          "size_pt": 44.0,
+          "bold": false,
+          "width_pt": 604.8,
+          "height_pt": 172.8,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            1828800,
+            7680960,
+            2194560
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        },
+        {
+          "id": "s5",
+          "kind": "body",
+          "max_chars": 137,
+          "sample": "Спасибо за внимание.",
+          "font": "Georgia",
+          "size_pt": 15.0,
+          "bold": false,
+          "width_pt": 432.0,
+          "height_pt": 64.8,
+          "line_height": 1.14,
+          "box": [
+            731520,
+            4572000,
+            5486400,
+            822960
+          ],
+          "metric_font": "Golos Text",
+          "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+          "group": "column-0"
+        }
+      ],
+      "image_slots": [],
+      "page_slots": [
+        {
+          "id": "s6"
+        }
+      ],
+      "mirror_slots": [],
+      "signature": "text-3",
+      "clean_slide": 8,
+      "role": "closing"
+    }
+  ],
+  "font_info": {
+    "+mj-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mj-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-cs": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-ea": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "+mn-lt": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Angsana New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Arial": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Calibri": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Cordia New": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DaunPenh": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "DokChampa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Estrangelo Edessa": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Euphemia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Gautami": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Georgia": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Iskoola Pota": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kalinga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Kartika": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Latha": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MV Boli": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mangal": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Himalaya": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Uighur": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Microsoft Yi Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Mongolian Baiti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "MoolBoran": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Nyala": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Plantagenet Cherokee": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Raavi": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Shruti": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Sylfaen": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Times New Roman": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Tunga": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "Vrinda": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "宋体": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "新細明體": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "맑은 고딕": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    },
+    "ＭＳ Ｐゴシック": {
+      "metric_font": "Golos Text",
+      "file": "fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf",
+      "cyrillic": null,
+      "replacement": null,
+      "metric_approximation": true,
+      "source_cyrillic": null,
+      "original_embedded_preserved": false,
+      "variants": {},
+      "metric_file": "native-editorial/fonts/c2abc536374f6677e54cf74eeb767a5a4357558288c70986331c2736d77e2d54.ttf"
+    }
+  }
+}

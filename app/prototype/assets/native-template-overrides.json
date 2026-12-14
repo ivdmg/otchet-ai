@@ -112,7 +112,8 @@
     "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
     "license_notes": [
       "Embedded instructions in a service layout state not to remove slidesmania.com side attribution and not to sell the template as-is/modified. Attribution/redistribution terms require operator review; this audit preserves exact source instructions internally."
-    ]
+    ],
+    "hidden": false
   },
   "commemorate-take-your-puppy-to-the-office-day.pptx": {
     "id": "native-puppy",
@@ -1627,7 +1628,8 @@
     "service_context_policy": "Keep original service/library slides in raw source/internal assets; never include them in generated customer decks.",
     "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
     "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
-    "license_notes": []
+    "license_notes": [],
+    "hidden": true
   },
   "шаблон5.pptx": {
     "id": "native-corporate",
@@ -2050,5 +2052,90 @@
     "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
     "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
     "license_notes": []
+  },
+  "design-aurora.pptx": {
+    "id": "native-aurora",
+    "name": "Аврора",
+    "service_slides": [],
+    "exclude_slides": [],
+    "cover_slide": 1,
+    "closing_slide": 9,
+    "data_slides": [],
+    "semantic_keywords": [
+      "технологии",
+      "данные",
+      "будущее",
+      "наука"
+    ],
+    "vector_slide_policy": {},
+    "notes": "Тёмный фон, градиентные пятна, акценты лаванда и мята. Крупный заголовок на обложке, разделитель с широким кадром, карточки с иконками.",
+    "fonts": [
+      "Arial"
+    ],
+    "colors": [
+      "0E1116",
+      "7C5CFF",
+      "62E6C4"
+    ],
+    "license_notes": [
+      "Собственный макет, создан для проекта ГОСТ.docx."
+    ]
+  },
+  "design-editorial.pptx": {
+    "id": "native-editorial",
+    "name": "Редакция",
+    "service_slides": [],
+    "exclude_slides": [],
+    "cover_slide": 1,
+    "closing_slide": 8,
+    "data_slides": [],
+    "semantic_keywords": [
+      "культура",
+      "история",
+      "образование",
+      "исследование"
+    ],
+    "vector_slide_policy": {},
+    "notes": "Тёплая бумага, антиква в заголовках, терракотовый акцент, портретные кадры и тонкие линии.",
+    "fonts": [
+      "Georgia",
+      "Arial"
+    ],
+    "colors": [
+      "F5F1E8",
+      "B9482F",
+      "14110E"
+    ],
+    "license_notes": [
+      "Собственный макет, создан для проекта ГОСТ.docx."
+    ]
+  },
+  "design-grid.pptx": {
+    "id": "native-grid",
+    "name": "Сетка",
+    "service_slides": [],
+    "exclude_slides": [],
+    "cover_slide": 1,
+    "closing_slide": 8,
+    "data_slides": [],
+    "semantic_keywords": [
+      "аналитика",
+      "бизнес",
+      "проект",
+      "технологии"
+    ],
+    "vector_slide_policy": {},
+    "notes": "Белый фон, модульная сетка, синий акцент, карточки с иконками и строгие подписи.",
+    "fonts": [
+      "Arial"
+    ],
+    "colors": [
+      "FFFFFF",
+      "1B5BFF",
+      "0B0B0C"
+    ],
+    "license_notes": [
+      "Собственный макет, создан для проекта ГОСТ.docx."
+    ]
   }
 }

@@ -86,7 +86,7 @@
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
   "source_file": "шаблон5.pptx",
-  "fingerprint": "770f3ac480724e77fa06b7ff60b64402b31017628fc38524f8e6b84870b97c36",
+  "fingerprint": "0a70bedfac22575771b0f9e9a8cd433b13de3a263de07407c82fd73d2d778f28",
   "dimensions": [
     18288000,
     10287000
@@ -1670,7 +1670,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/59b05ccd9d40aa6642dc6de038f81c3d0bde09a06f6af690fe00ad4427b83445.ttf",
           "cyrillic": true,
           "family": "Cy Grotesk V3 Grand",
           "style": "Regular"
@@ -1732,7 +1732,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/4e40878ee50828e8626872d07434f97fc25d799af3ef1d669601578c41bea85c.ttf",
           "cyrillic": true,
           "family": "Garet",
           "style": "Regular"
@@ -1750,7 +1750,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/dc0b6a0d56ff54473b892e774d3a4ba8bb3caaafd80f635aa16546abbe8c4afb.ttf",
           "cyrillic": true,
           "family": "Garet",
           "style": "Bold"
@@ -1779,7 +1779,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/9f88f5aa281dfc249079047f8ffdfcef96ec9291b2c62fd8ac4db3c0bed00e72.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/9f88f5aa281dfc249079047f8ffdfcef96ec9291b2c62fd8ac4db3c0bed00e72.ttf",
           "cyrillic": false,
           "family": "Horizon",
           "style": "Bold"

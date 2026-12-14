@@ -112,8 +112,9 @@
   "license_notes": [
     "Embedded instructions in a service layout state not to remove slidesmania.com side attribution and not to sell the template as-is/modified. Attribution/redistribution terms require operator review; this audit preserves exact source instructions internally."
   ],
+  "hidden": false,
   "source_file": "clean-and-elegant-black-and-white-design.pptx",
-  "fingerprint": "0a8b901d3e94efe20ccc9c10c124c595e36092d9b0309625226820a05f373871",
+  "fingerprint": "e8514536f8f7aa000dec5631af1a6fbd455ccbc0f853fa7b80d9cbd2864a458d",
   "dimensions": [
     12192000,
     6858000

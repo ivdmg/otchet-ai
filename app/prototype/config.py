@@ -32,8 +32,12 @@ class Config(BaseSettings):
     MOCK_EMAIL: bool = False
     AI_MAX_ATTEMPTS: int = 5
     MAX_DOCS: int = 200
-    PLAN_HOURLY: int = 3
-    PLAN_DAILY: int = 5
+    # Paid image generations per presentation. Keeps a 100 ₽ deck above the 50%
+    # margin target even at a conservative 1.5 ₽ per image (see economics.py).
+    PRESENTATION_IMAGE_BUDGET: int = 24
+    # 0 disables the cap: the product is in pilot mode and plans are free to retry.
+    PLAN_HOURLY: int = 0
+    PLAN_DAILY: int = 0
     REFERRAL_STANDARD_PRICE: int = 19900
     REFERRAL_VERSION: str = "personal-mock-v2"
     CASHBACK_BPS: int = 500

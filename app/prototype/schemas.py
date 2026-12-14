@@ -72,7 +72,9 @@ class Draft(Input):
     notes: str = Field(default='', max_length=4000)
     include_materials: bool = Field(default=False, strict=True)
     image_style: Literal['realistic', 'cartoon', 'graphic'] = 'realistic'
-    presentation_template: str = 'auto'
+    presentation_template: str = 'native-mono'
+    # Server-set cap when the image provider quota cannot cover every planned frame.
+    image_limit: int = Field(default=-1, ge=-1, le=100, strict=True)
     input_version: str = 'personal-2026-11-v2'
     _safe = field_validator('topic')(safe_text)
 

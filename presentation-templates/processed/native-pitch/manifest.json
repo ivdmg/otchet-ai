@@ -105,8 +105,9 @@
   "image_policy": "Inspect every a:blip, including shape-fill and group images. Preserve frame geometry, srcRect crop, masks and z-order. Replace content imagery by slide meaning; retain neutral textures/decorations.",
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
+  "hidden": true,
   "source_file": "шаблон4.pptx",
-  "fingerprint": "9c7c690dd26ddd795ae79ca9252040cbc1b3acfc7befefa560d752ad323776d6",
+  "fingerprint": "2eeb2e6fc5c8d066308eab8663776b8faa724dc69623618afe1d13987cddbf86",
   "dimensions": [
     18288000,
     10287000
@@ -2066,7 +2067,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/9f88f5aa281dfc249079047f8ffdfcef96ec9291b2c62fd8ac4db3c0bed00e72.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/9f88f5aa281dfc249079047f8ffdfcef96ec9291b2c62fd8ac4db3c0bed00e72.ttf",
           "cyrillic": false,
           "family": "Horizon",
           "style": "Bold"
@@ -2194,7 +2195,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/df738f354367e5ab07f2ede5a07860e791127ff9ea9964b25cf539ec9dc187ac.ttf",
           "cyrillic": true,
           "family": "Montserrat",
           "style": "Regular"
@@ -2212,7 +2213,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/63483d1d2ea1f202563d04625eaf3036c7d6da0831c6211a9eecb973995d72ca.ttf",
           "cyrillic": true,
           "family": "Montserrat",
           "style": "Bold"
@@ -2230,7 +2231,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/95c1eb5fe669c84e2f8fa0b858ede6b77fbf1e79395256b9a9f20cf5f11d0f34.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/95c1eb5fe669c84e2f8fa0b858ede6b77fbf1e79395256b9a9f20cf5f11d0f34.ttf",
           "cyrillic": true,
           "family": "Montserrat",
           "style": "Regular"
@@ -2248,7 +2249,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/e4f06b07a5364c201613999937e9ad41cf713c03e2b2d6923e6998d717c96ef4.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/e4f06b07a5364c201613999937e9ad41cf713c03e2b2d6923e6998d717c96ef4.ttf",
           "cyrillic": true,
           "family": "Montserrat",
           "style": "Italic"
@@ -2266,7 +2267,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/9b2a9eb2cc1d610ecdf19f5e549d557408fc2334bf381351ff14e1c8622f3b34.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/9b2a9eb2cc1d610ecdf19f5e549d557408fc2334bf381351ff14e1c8622f3b34.ttf",
           "cyrillic": true,
           "family": "Montserrat",
           "style": "Regular"

@@ -159,7 +159,6 @@ def native_layout():
 
 @pytest.mark.parametrize('change,reason',[
     ({'slots':{'unknown':'Транспорт'}},'native_slot_mismatch'),
-    ({'slots':{'s2':'А'*81}},'native_text_budget'),
     ({'slots':{'s2':'Lorem ipsum'}},'native_placeholder_leak'),
     ({'slots':{'s2':'Транспорт\x01'}},'native_text_overflow'),
 ])
@@ -168,6 +167,17 @@ def test_real_native_slot_validation_rejects_bad_copy(change,reason):
     value={'slots':{'s2':'Транспорт и безопасность'},'images':{},'notes':''}
     value.update(change)
     with pytest.raises(ValueError,match=reason):native.prepare_slide_content(value,native_layout(),{},0,10)
+
+
+def test_long_copy_is_shrunk_to_the_frame_instead_of_failing_the_order():
+    from app.prototype import native_presentations as native
+    value={'slots':{'s2':'А'*81},'images':{},'notes':''}
+    result=native.prepare_slide_content(value,native_layout(),{},0,10)
+    plan=result['typography']['s2']
+    # Never truncates: either shrinks, grows into free space, or both.
+    assert plan['size']<=20
+    assert plan['lines'] and all(plan['lines'])
+    assert len(' '.join(plan['lines']))>=len('А'*81)
 
 
 def test_real_native_rejects_duplicate_image_scenes():

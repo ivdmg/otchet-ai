@@ -265,7 +265,7 @@ def generate_saved(id: str,request: Request,user=Depends(current_user),db=Depend
     counter(db,'draft-admission')
     if not limit(db,f'plans-hour:{user.id}:{now()//3600}',cfg.PLAN_HOURLY):
         raise HTTPException(429,'plan_hourly_limit')
-    if not limit(db,f'plans:{user.id}:{now()//86400}',cfg.PLAN_DAILY):
+    if cfg.PLAN_DAILY>0 and not limit(db,f'plans:{user.id}:{now()//86400}',cfg.PLAN_DAILY):
         raise HTTPException(429,'plan_daily_limit')
     reserve_budget(db,7000)
     doc.state = 'planning'
@@ -288,7 +288,7 @@ def create_draft(body: Draft,request: Request,user=Depends(current_user),db=Depe
     rate(db,request,'plan',10)
     if not limit(db,f'plans-hour:{user.id}:{now()//3600}',cfg.PLAN_HOURLY):
         raise HTTPException(429,'plan_hourly_limit')
-    if not limit(db,f'plans:{user.id}:{now()//86400}',cfg.PLAN_DAILY):
+    if cfg.PLAN_DAILY>0 and not limit(db,f'plans:{user.id}:{now()//86400}',cfg.PLAN_DAILY):
         raise HTTPException(429,'plan_daily_limit')
     reserve_budget(db,7000)
     doc = Document(user_id=user.id,topic=body.topic,doc_type=body.doc_type,settings=body.model_dump())
@@ -390,21 +390,51 @@ def archive_draft(id: str,user=Depends(current_user),db=Depends(get_db)):
     return {'archived':True,'ai_budget_not_refunded':True}
 
 
+def fit_image_limit(db,doc):
+    """Cap paid frames to what the image quota can cover instead of blocking the order.
+
+    A topped-up quota restores the full budget on the next approval.
+    """
+    from . import native_presentations as native
+    from .presentations import check_image_capacity
+    from .providers import ProviderError
+    settings=dict(doc.settings)
+    settings.pop('image_limit',None)
+    if not native.is_native(settings):return settings
+    try:tasks=native.image_tasks(settings,doc.approved_plan)
+    except ValueError:return doc.settings
+    if not tasks:return settings
+    try:
+        check_image_capacity(db,len(tasks),doc.id)
+        return settings
+    except ProviderError as exc:
+        if exc.code!='image_credits_required':raise
+        required=exc.diagnostics.get('required') or 0
+        available=exc.diagnostics.get('available') or 0
+        per_image=max(1,required/len(tasks))
+        allowed=int(available//per_image)
+        if allowed<1:raise HTTPException(503,'image_credits_required')
+        settings['image_limit']=min(allowed,len(tasks))
+        return settings
+
+
 @app.post('/api/v1/documents/{id}/approve')
 def approve(id: str,user=Depends(current_user),db=Depends(get_db)):
     doc = owned(db,Document,id,user)
     db.refresh(doc,with_for_update=True)
     if doc.state == 'approved':
-        return {'approved_plan':doc.approved_plan,'approval_hash':doc.approval_hash,**quote_price(doc.doc_type,doc.settings)}
+        return {'approved_plan':doc.approved_plan,'approval_hash':doc.approval_hash,'image_limit':doc.settings.get('image_limit',-1),**quote_price(doc.doc_type,doc.settings)}
     if doc.state != 'plan_ready':
         raise HTTPException(409,'plan_not_ready')
     doc.approved_plan = validate_plan(doc.plan,doc.doc_type,doc.settings.get('pages'))
+    if doc.doc_type == 'presentation':
+        doc.settings = fit_image_limit(db,doc)
     from datetime import datetime
     doc.title_data = {**(user.profile_data or {}), 'year':datetime.now().year}
     doc.approval_hash = hashlib.sha256(json.dumps({'settings':doc.settings,'plan':doc.approved_plan,'catalog':VERSION},sort_keys=True,ensure_ascii=False).encode()).hexdigest()
     doc.state = 'approved'
     db.commit()
-    return {'approved_plan':doc.approved_plan,'approval_hash':doc.approval_hash,**quote_price(doc.doc_type,doc.settings)}
+    return {'approved_plan':doc.approved_plan,'approval_hash':doc.approval_hash,'image_limit':doc.settings.get('image_limit',-1),**quote_price(doc.doc_type,doc.settings)}
 
 
 def order_view(db,o):
@@ -507,7 +537,7 @@ def regenerate_plan(id:str,user=Depends(current_user),db=Depends(get_db)):
     if doc.plan_regenerations>=1: raise HTTPException(409,'plan_regeneration_used')
     counter(db,'draft-admission')
     if not limit(db,f'plans-hour:{user.id}:{now()//3600}',cfg.PLAN_HOURLY): raise HTTPException(429,'plan_hourly_limit')
-    if not limit(db,f'plans:{user.id}:{now()//86400}',cfg.PLAN_DAILY): raise HTTPException(429,'plan_daily_limit')
+    if cfg.PLAN_DAILY>0 and not limit(db,f'plans:{user.id}:{now()//86400}',cfg.PLAN_DAILY): raise HTTPException(429,'plan_daily_limit')
     reserve_budget(db,7000)
     job=db.scalar(select(Job).where(Job.document_id==id,Job.kind=='plan').with_for_update())
     if not job:

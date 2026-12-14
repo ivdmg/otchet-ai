@@ -143,7 +143,7 @@
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
   "source_file": "шаблон6.pptx",
-  "fingerprint": "aeccd5779904fcd55043eb494ec701ba4037283ad71a23c2888d134d938eefa5",
+  "fingerprint": "ab39daa58d7b0175a7a8f064c8e3b4bd3c4dce86a752dfcf4cf9d72c848c844d",
   "dimensions": [
     18288000,
     10287000
@@ -1927,7 +1927,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/dd8c12ee85ae20ceefc6ce6be206460ce4c7816ac77636e923c59c74c3013079.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/dd8c12ee85ae20ceefc6ce6be206460ce4c7816ac77636e923c59c74c3013079.ttf",
           "cyrillic": false,
           "family": "Agrandir",
           "style": "Regular"
@@ -1945,7 +1945,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/8607c0fd08255ae40d223bf81c0c75df9d571f42363773158fbda00afb44a0f0.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/8607c0fd08255ae40d223bf81c0c75df9d571f42363773158fbda00afb44a0f0.ttf",
           "cyrillic": false,
           "family": "Agrandir",
           "style": "Bold"
@@ -1963,7 +1963,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/ec4fd239a89eb7ab212063f80b5c59bd2ef49dbf2c81efcbeba983b18c7b4c8b.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/ec4fd239a89eb7ab212063f80b5c59bd2ef49dbf2c81efcbeba983b18c7b4c8b.ttf",
           "cyrillic": false,
           "family": "Agrandir Grand",
           "style": "Bold"
@@ -1981,7 +1981,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/9bfc466e90d9657035539cb259a493b413c5a5728b7ee762c2ff9e348a22db18.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/9bfc466e90d9657035539cb259a493b413c5a5728b7ee762c2ff9e348a22db18.ttf",
           "cyrillic": false,
           "family": "Agrandir Grand",
           "style": "Regular"
@@ -2230,7 +2230,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/ac9aa780aea7e39120a924b8c59fb3f4121db3d7a2ce58392ce5689cd39f7996.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/ac9aa780aea7e39120a924b8c59fb3f4121db3d7a2ce58392ce5689cd39f7996.ttf",
           "cyrillic": false,
           "family": "Palm Club",
           "style": "Regular"

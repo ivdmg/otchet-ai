@@ -20,7 +20,7 @@ export function PresentationOutline({ slides, count, loading, onChange }: {
     onChange(next);
   };
   return <div className="presentation-outline">
-    <p className="quiet-note">{count} слайдов: первый — тема и подзаголовок, последний — выводы. На каждом слайде будет изображение.</p>
+    <p className="quiet-note">{count} слайдов: первый — тема и подзаголовок, последний — выводы. Изображения появятся только там, где их предусматривает выбранный шаблон.</p>
     {items.map((slide, index) => <section className="chapter-block slide-plan-block" key={index}>
       <div className="chapter-heading">
         <span className="chapter-number">{String(index + 1).padStart(2, '0')}</span>

@@ -175,14 +175,14 @@ const initialForm: FormData = {
   notes: "",
   include_materials:false,
   image_style:"realistic",
-  presentation_template:"auto",
+  presentation_template:"native-mono",
   file: null,
 };
 const demoTitle = "Искусственный интеллект в банковской сфере";
 const FAQ = [
   [
     "Что я получу в итоге?",
-    "Для реферата, курсовой и дипломной — редактируемый Word и PDF с оформлением по ГОСТу. Для презентации — PowerPoint и PDF с изображениями на каждом слайде. Файлы доступны 90 дней после завершения.",
+    "Для реферата, курсовой и дипломной — редактируемый Word и PDF с оформлением по ГОСТу. Для презентации — PowerPoint и PDF по выбранному шаблону: изображения появляются там, где их предусматривает макет. Файлы доступны 90 дней после завершения.",
   ],
   [
     "Можно использовать требования моего вуза?",
@@ -2391,6 +2391,7 @@ export default function Studio() {
           <ChromeButton type="button" aria-pressed={paymentMethod==='bonus'} className={paymentMethod==='bonus'?'selected':''} disabled={busy || !!account?.debt || (account?.available || 0)<(approval?.price_kopecks || 0)} onClick={()=>setPaymentMethod('bonus')}><Gift size={23}/><strong>Кредиты</strong><b>{money(approval?.price_kopecks || 0)}</b><small>Доступно: {money(account?.available || 0)}</small></ChromeButton>
         </fieldset>
         {!!account?.debt ? <p className="quiet-note">Оплата кредитами недоступна: есть бонусный долг.</p> : (account?.available || 0)<(approval?.price_kopecks || 0) && <p className="quiet-note">Для оплаты кредитами не хватает {money((approval?.price_kopecks || 0)-(account?.available || 0))}. Можно выбрать рубли.</p>}
+        {typeof approval?.image_limit === 'number' && approval.image_limit >= 0 && <p className="quiet-note">Лимит изображений сервиса меньше числа кадров в шаблоне: сгенерируем {approval.image_limit}, остальные рамки оформим нейтральной заливкой. Полный набор вернётся после пополнения лимита.</p>}
         <div className="payment-total"><span>Итого</span><strong>{money(approval?.price_kopecks || 0)} {paymentMethod==='cash'?'₽':'кредитов'}</strong></div>
         <p className="quiet-note">После подтверждения начнётся генерация по вашему плану. Готовые файлы доступны для скачивания 90 дней.</p>
         {error && <p role="alert" className="form-error">{error}</p>}

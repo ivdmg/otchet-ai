@@ -1,20 +1,5 @@
 [
   {
-    "id": "auto",
-    "name": "Без шаблона",
-    "description": "Свободная композиция с крупной типографикой, карточками и изображениями по смыслу.",
-    "tags": [
-      "Автоматическое оформление"
-    ],
-    "colors": [
-      "F4EEE4",
-      "242720",
-      "A84C36"
-    ],
-    "preview_count": 5,
-    "preview_format": "svg"
-  },
-  {
     "id": "native-mono",
     "name": "Монохром",
     "description": "Белый фон, строгая геометрия, Poppins Light/SemiBold",
@@ -27,8 +12,12 @@
       "3F3F3F",
       "FFFFFF"
     ],
+    "fonts": [
+      "Poppins"
+    ],
+    "image_frames": 7,
     "preview_count": 18,
-    "preview_format": "png",
+    "preview_format": "webp",
     "preview_width": 1280,
     "preview_height": 720
   },
@@ -45,10 +34,15 @@
       "657E93",
       "5F8195"
     ],
+    "fonts": [
+      "Anek Devanagari",
+      "Libre Baskerville"
+    ],
+    "image_frames": 17,
     "preview_count": 25,
-    "preview_format": "png",
-    "preview_width": 960,
-    "preview_height": 540
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 721
   },
   {
     "id": "native-debate",
@@ -63,10 +57,15 @@
       "FFFFFF",
       "000000"
     ],
+    "fonts": [
+      "Coustard",
+      "Inter"
+    ],
+    "image_frames": 26,
     "preview_count": 19,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
   },
   {
     "id": "native-medical",
@@ -81,15 +80,19 @@
       "FFFFFF",
       "006AF0"
     ],
+    "fonts": [
+      "Ubuntu"
+    ],
+    "image_frames": 27,
     "preview_count": 14,
-    "preview_format": "png",
+    "preview_format": "webp",
     "preview_width": 1280,
     "preview_height": 720
   },
   {
     "id": "native-climate",
     "name": "Зелёный акцент",
-    "description": "Oswald + Century Gothic; контрастные зелёные/тёмные поля.24 — альтернативная обложка, сохранена в raw, не включается в контентную ротацию",
+    "description": "Oswald + Century Gothic; контрастные зелёные/тёмные поля",
     "tags": [
       "PPTX-шаблон",
       "21 макетов"
@@ -99,8 +102,13 @@
       "006AF0",
       "011627"
     ],
+    "fonts": [
+      "Century Gothic",
+      "Oswald"
+    ],
+    "image_frames": 25,
     "preview_count": 21,
-    "preview_format": "png",
+    "preview_format": "webp",
     "preview_width": 1280,
     "preview_height": 720
   },
@@ -117,8 +125,12 @@
       "3F3F3F",
       "FFFFFF"
     ],
+    "fonts": [
+      "Newsreader"
+    ],
+    "image_frames": 12,
     "preview_count": 15,
-    "preview_format": "png",
+    "preview_format": "webp",
     "preview_width": 1280,
     "preview_height": 720
   },
@@ -135,10 +147,15 @@
       "000000",
       "4D1354"
     ],
+    "fonts": [
+      "HK Grotesk",
+      "Vollkorn"
+    ],
+    "image_frames": 4,
     "preview_count": 15,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
   },
   {
     "id": "native-office",
@@ -153,10 +170,14 @@
       "FFFFFF",
       "283EFF"
     ],
+    "fonts": [
+      "HK Grotesk"
+    ],
+    "image_frames": 7,
     "preview_count": 13,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
   },
   {
     "id": "native-war",
@@ -171,15 +192,20 @@
       "B52232",
       "F6F5F3"
     ],
+    "fonts": [
+      "Droid Serif",
+      "Lato"
+    ],
+    "image_frames": 21,
     "preview_count": 14,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
   },
   {
     "id": "native-pitch",
     "name": "Смелый питч",
-    "description": "Horizon + Montserrat, крупные разорванные слова/плашки и графическая иерархия.15 — образцы контактов, исключён",
+    "description": "Horizon + Montserrat, крупные разорванные слова/плашки и графическая иерархия",
     "tags": [
       "PPTX-шаблон",
       "11 макетов"
@@ -189,15 +215,21 @@
       "000000",
       "F8F4EB"
     ],
+    "fonts": [
+      "Horizon",
+      "Montserrat"
+    ],
+    "image_frames": 0,
     "preview_count": 11,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720,
+    "hidden": true
   },
   {
     "id": "native-corporate",
     "name": "Корпоративный ритм",
-    "description": "Cy Grotesk V3 Grand + Garet + Horizon, корпоративная типографика и контрастные формы.8 — графики/образцы серий",
+    "description": "Cy Grotesk V3 Grand + Garet + Horizon, корпоративная типографика и контрастные формы",
     "tags": [
       "PPTX-шаблон",
       "9 макетов"
@@ -207,10 +239,15 @@
       "444E55",
       "000000"
     ],
+    "fonts": [
+      "Cy Grotesk V3",
+      "Garet"
+    ],
+    "image_frames": 14,
     "preview_count": 9,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
   },
   {
     "id": "native-venture",
@@ -225,10 +262,15 @@
       "E9480D",
       "000000"
     ],
+    "fonts": [
+      "Agrandir",
+      "Palm Club"
+    ],
+    "image_frames": 21,
     "preview_count": 13,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
   },
   {
     "id": "native-milk",
@@ -243,10 +285,15 @@
       "FDF9F2",
       "1D56CF"
     ],
+    "fonts": [
+      "Bugaki",
+      "The Youngest Serif"
+    ],
+    "image_frames": 16,
     "preview_count": 9,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
   },
   {
     "id": "native-thesis",
@@ -261,9 +308,76 @@
       "F6F4F1",
       "000000"
     ],
+    "fonts": [
+      "Archivo",
+      "Poppins"
+    ],
+    "image_frames": 4,
     "preview_count": 8,
-    "preview_format": "png",
-    "preview_width": 1920,
-    "preview_height": 1080
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 720
+  },
+  {
+    "id": "native-aurora",
+    "name": "Аврора",
+    "description": "Тёмный фон, градиентные пятна, акценты лаванда и мята",
+    "tags": [
+      "PPTX-шаблон",
+      "9 макетов"
+    ],
+    "colors": [
+      "0E1116",
+      "7C5CFF",
+      "62E6C4"
+    ],
+    "fonts": [],
+    "image_frames": 4,
+    "preview_count": 9,
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 721
+  },
+  {
+    "id": "native-editorial",
+    "name": "Редакция",
+    "description": "Тёплая бумага, антиква в заголовках, терракотовый акцент, портретные кадры и тонкие линии",
+    "tags": [
+      "PPTX-шаблон",
+      "8 макетов"
+    ],
+    "colors": [
+      "F5F1E8",
+      "B9482F",
+      "14110E"
+    ],
+    "fonts": [
+      "Georgia"
+    ],
+    "image_frames": 3,
+    "preview_count": 8,
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 721
+  },
+  {
+    "id": "native-grid",
+    "name": "Сетка",
+    "description": "Белый фон, модульная сетка, синий акцент, карточки с иконками и строгие подписи",
+    "tags": [
+      "PPTX-шаблон",
+      "8 макетов"
+    ],
+    "colors": [
+      "FFFFFF",
+      "1B5BFF",
+      "0B0B0C"
+    ],
+    "fonts": [],
+    "image_frames": 3,
+    "preview_count": 8,
+    "preview_format": "webp",
+    "preview_width": 1280,
+    "preview_height": 721
   }
 ]

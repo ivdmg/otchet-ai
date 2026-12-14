@@ -9,6 +9,9 @@ def counter(db, key):
 
 
 def limit(db, key, maximum, increment=1):
+    # maximum <= 0 means "no cap" (pilot mode): allow without counting.
+    if maximum <= 0:
+        return True
     c = counter(db, key)
     if c.value + increment > maximum:
         return False

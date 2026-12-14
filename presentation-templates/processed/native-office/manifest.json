@@ -115,7 +115,7 @@
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
   "source_file": "шаблон2.pptx",
-  "fingerprint": "aeab109a76a3f6cd8a6b04b006591b306e0d2beb85ed5ee7e41c876e78ae7d31",
+  "fingerprint": "1847f34ad5b35d60dc6bc1c9836fc5b4cb25fa4588ebdb82e1e53bdb917346cd",
   "dimensions": [
     18288000,
     10287000
@@ -2131,7 +2131,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
           "cyrillic": true,
           "family": "HK Grotesk",
           "style": "Bold"
@@ -2149,7 +2149,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
           "cyrillic": true,
           "family": "HK Grotesk",
           "style": "Regular"
@@ -2167,7 +2167,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/d28aa844d8c06bf0351a35b18fd4c65a5a1bf2ad7bcfacb57a49c2b7e29db7d8.ttf",
           "cyrillic": true,
           "family": "HK Grotesk",
           "style": "Regular"

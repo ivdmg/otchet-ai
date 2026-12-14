@@ -293,6 +293,7 @@ def run_presentation_step(id, token, provider=None):
         doc.state = 'generating'
         job.heartbeat,job.lease_until = now(),now()+180
         model = job.model
+        last_error = job.metrics.get('last_error') or {}
         if key.startswith('slide_'):
             minute_key = reserve_call(db,job)
         elif key.startswith('image_'):
@@ -320,6 +321,16 @@ def run_presentation_step(id, token, provider=None):
             previous_slide=steps.get(f'slide_{previous_index+1}',{})
             previous_scenes.extend(previous_slide.get('images',{}).values() if native else [previous_slide.get('image_prompt','')])
         call_settings=presentation_call_settings(settings,plan,index,layouts[index] if native else None,previous_scenes)
+        if native:
+            if last_error.get('stage')==key:
+                call_settings['repair_instruction']=({
+                    'native_text_overflow':'Предыдущий текст не помещался в рамку. Сократи каждый блок примерно на треть, '
+                                           'сохрани смысл и не уменьшай количество слотов.',
+                    'native_text_budget':'Предыдущий текст был длиннее лимита max_chars. Сделай формулировки короче.',
+                    'native_slot_mismatch':'Верни ровно те id слотов и изображений, которые перечислены в native_layout, без новых и без пропусков.',
+                    'native_duplicate_image_scene':'Сделай описания изображений разными по смыслу: другое действие, объект или ракурс.',
+                    'native_placeholder_leak':'Не копируй демонстрационный текст шаблона; напиши содержание по теме слайда.',
+                }.get(last_error.get('category')) or '')
         started = time.monotonic()
         result, usage = (provider or ai_provider(model=model)).generate(doc.topic,[],key,settings=call_settings)
         with DB.begin() as db:
@@ -331,7 +342,15 @@ def run_presentation_step(id, token, provider=None):
             job.metrics={**job.metrics,key:{'tokens':usage,'seconds':round(time.monotonic()-started,3)}}
         if native:
             result=NativeSlideContent.model_validate(result).model_dump()
-            result=native_presentations.prepare_slide_content(result,layouts[index],approved,index,count)
+            try:
+                result=native_presentations.prepare_slide_content(result,layouts[index],approved,index,count)
+                earlier=[scene for number in range(1,index+1)
+                         for scene in (steps.get(f'slide_{number}',{}).get('images') or {}).values()]
+                conflict=getattr(native_presentations,'scene_conflict',None)
+                if conflict and any(conflict(scene,earlier) for scene in result['images'].values()):
+                    raise ValueError('native_duplicate_image_scene')
+            except ValueError as exc:
+                raise ProviderError('invalid_document_content',True,15,{'category':str(exc)}) from None
         else:
             from .presentation_templates import bullet_capacity
             result = SlideContent.model_validate(result).model_dump()

@@ -11,7 +11,7 @@ from app.prototype import documents,presentations
 from app.prototype.providers import ProviderError
 from .helpers import signup
 
-INPUT={'doc_type':'presentation','topic':'Солнечная энергетика в современном мире','anonymized':True,'pages':10,'subject':'Экология','image_style':'graphic'}
+INPUT={'doc_type':'presentation','topic':'Солнечная энергетика в современном мире','anonymized':True,'pages':10,'subject':'Экология','image_style':'graphic','presentation_template':'editorial'}
 PLAN={'slides':[{'title':('Солнечная энергетика' if i==0 else 'Выводы' if i==9 else f'Аспект солнечной энергетики {i}'),'subtitle':f'Пояснение к слайду {i+1}'} for i in range(10)]}
 
 @pytest.fixture(autouse=True)

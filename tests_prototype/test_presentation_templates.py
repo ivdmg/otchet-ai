@@ -38,11 +38,20 @@ def test_all_templates_export_editable_text_vectors_fonts_and_images(theme):
 
 def test_template_catalog_and_previews_match_server():
     data=json.loads(Path('public/presentation-templates/catalog.json').read_text())
-    assert {t['id'] for t in data}=={t['id'] for t in TEMPLATES}
+    native=json.loads(Path('app/prototype/assets/native-template-catalog.json').read_text())
+    assert [t['id'] for t in data]==[t['id'] for t in native]
+    assert data and all(theme['id'].startswith('native-') for theme in data)
+    hidden={theme['id'] for theme in data if theme.get('hidden')}
+    assert hidden=={'native-pitch'}
+    assert len([theme for theme in data if not theme.get('hidden')])>=10
     for theme in data:
-        for page in range(1,6):
-            svg=Path(f'public/presentation-templates/{theme["id"]}-{page}.svg').read_text()
-            assert '<image ' in svg and 'viewBox="0 0 960 540"' in svg
+        assert theme['preview_format']=='webp' and theme['preview_count']>=8
+        for page in (1,theme['preview_count']):
+            preview=Path(f'public/presentation-templates/{theme["id"]}-{page}.webp')
+            assert preview.is_file() and preview.stat().st_size>2000
+            assert preview.read_bytes()[:4]==b'RIFF' and preview.read_bytes()[8:12]==b'WEBP'
+    # The no-template card was removed: every new deck starts from a real design.
+    assert Draft(topic='Экологические технологии',doc_type='presentation',anonymized=True).presentation_template=='native-mono'
     with pytest.raises(ValueError):
         Draft(topic='Экологические технологии',doc_type='presentation',anonymized=True,presentation_template='not-a-theme')
 

@@ -88,7 +88,7 @@
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
   "source_file": "шаблон1.pptx",
-  "fingerprint": "33c5bcba38c55a0a267decd782a7e23986a7ee0c404cb2943d696f922bc7ec28",
+  "fingerprint": "8ec08534f49b49a066a7b63291f799b6b7009f0780082132cf34328b37ec8dc1",
   "dimensions": [
     18288000,
     10287000
@@ -1360,7 +1360,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/6d29602ee849369e3816b51b2e0688927ecdd4079a58613668814f976f912f5f.ttf",
           "cyrillic": true,
           "family": "HK Grotesk",
           "style": "Bold"
@@ -1378,7 +1378,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/1bd32b801c02f29f4628ea14d854442d34547e6cafd5f817feccef0f318bab98.ttf",
           "cyrillic": true,
           "family": "HK Grotesk",
           "style": "Regular"
@@ -1517,7 +1517,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/43d2f765cdfac697418243ba21a9f96b85e0c620a53ff4445ad05dac4eb45e6a.ttf",
           "cyrillic": true,
           "family": "Noto Sans JP",
           "style": "Regular"
@@ -1601,7 +1601,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/37ba181c502687404c4f0c3f3176a2d4ab17405e18d9f46ea56c195c988260a9.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/37ba181c502687404c4f0c3f3176a2d4ab17405e18d9f46ea56c195c988260a9.ttf",
           "cyrillic": true,
           "family": "Vollkorn",
           "style": "Regular"
@@ -1619,7 +1619,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/f167187cb8782d2c310ca97d92a11431e04e98cce7a2c2191f6531270a2a4d4b.ttf",
           "cyrillic": true,
           "family": "Vollkorn",
           "style": "Italic"

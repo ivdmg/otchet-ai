@@ -82,7 +82,7 @@ def image_capacity(count, *, transport=None):
         if not quota['unlimited_quota']:
             available=min(available,number(quota['total_available']))
         if available<required:
-            raise ProviderError('image_credits_required')
+            raise ProviderError('image_credits_required',diagnostics={'required':required,'available':available,'count':count})
         return {'required_units':required,'available_units':available}
     except ProviderError:
         raise

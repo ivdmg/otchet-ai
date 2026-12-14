@@ -92,7 +92,7 @@
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
   "source_file": "шаблон7.pptx",
-  "fingerprint": "658a3b81aff169a38e5ca0096c76a3a604371f34bc8b7955ac172f6101e102e8",
+  "fingerprint": "45b4f5094738b11a3ac76448ed7da0e412ec0afab708fff8f916b79daad175a9",
   "dimensions": [
     18288000,
     10287000
@@ -1496,7 +1496,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/2a6ef5e6b74670bcf031eb6ddea2f63efea6c1f631f9789e600ef57ff535f566.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/2a6ef5e6b74670bcf031eb6ddea2f63efea6c1f631f9789e600ef57ff535f566.ttf",
           "cyrillic": false,
           "family": "Bugaki",
           "style": "Regular"
@@ -1756,7 +1756,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/1261811021942cc0ff25061e2415f4875e2269b1eb94504085b70cb6eef0734a.ttf",
           "cyrillic": true,
           "family": "The Youngest Serif",
           "style": "Regular"
@@ -1807,7 +1807,7 @@
       "original_embedded_preserved": true,
       "variants": {
         "regular": {
-          "file": ".local/native-template-audit/font-cache/118371fb780a78800a74567f49a497bf6e0825a8743bb1ae0945ed709cc07eb5.ttf",
+          "file": "/Users/ivan/otchet ai/.local/native-template-audit/font-cache/118371fb780a78800a74567f49a497bf6e0825a8743bb1ae0945ed709cc07eb5.ttf",
           "cyrillic": false,
           "family": "Work Sans",
           "style": "Regular"

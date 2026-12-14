@@ -222,7 +222,7 @@
   "vector_policy": "Retain neutral geometry. Reuse semantic icons/maps/illustrations only when their original meaning matches the requested slide; otherwise hide or replace in the same bounds. Never reinterpret a fixed map/chart as generic decoration.",
   "license_notes": [],
   "source_file": "contest-of-ideas.pptx",
-  "fingerprint": "a7803cb3d0f967c33d5d0c67dfb5bb56478218bf87c402868318e0a0bbb826c7",
+  "fingerprint": "797d80e5ea3bdc6b91e2628ed8e494de6a84a40f87330c392b604076e93d9a26",
   "dimensions": [
     18288000,
     10287000
