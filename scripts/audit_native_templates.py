@@ -1,3 +1,6 @@
+# DEPRECATED (deck engine v2): kept for archive only. The shipped engine composes
+# themed layout cards in app/prototype/native_presentations.py; previews and catalogues
+# are produced by scripts/render_deck_previews.py and scripts/native_catalog.py.
 """Read-only inventory of uploaded PPTX files plus reviewed runtime selections.
 
 Source PPTX files are never modified. The overrides are intentionally explicit:

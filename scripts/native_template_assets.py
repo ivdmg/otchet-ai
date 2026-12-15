@@ -1,3 +1,6 @@
+# DEPRECATED (deck engine v2): kept for archive only. The shipped engine composes
+# themed layout cards in app/prototype/native_presentations.py; previews and catalogues
+# are produced by scripts/render_deck_previews.py and scripts/native_catalog.py.
 """Build-time OOXML asset cleanup for the uploaded native PPTX templates.
 
 This module never opens/saves source PPTX files. Call clean_source_parts with a

@@ -1,383 +1,255 @@
 [
-  {
-    "id": "native-mono",
-    "name": "Монохром",
-    "description": "Белый фон, строгая геометрия, Poppins Light/SemiBold",
-    "tags": [
-      "PPTX-шаблон",
-      "18 макетов"
-    ],
-    "colors": [
-      "000000",
-      "3F3F3F",
-      "FFFFFF"
-    ],
-    "fonts": [
-      "Poppins"
-    ],
-    "image_frames": 7,
-    "preview_count": 18,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-puppy",
-    "name": "Тёплый коллаж",
-    "description": "Libre Baskerville + Anek Devanagari, тёплая бумага и терракотовый акцент",
-    "tags": [
-      "PPTX-шаблон",
-      "25 макетов"
-    ],
-    "colors": [
-      "5F7D95",
-      "657E93",
-      "5F8195"
-    ],
-    "fonts": [
-      "Anek Devanagari",
-      "Libre Baskerville"
-    ],
-    "image_frames": 17,
-    "preview_count": 25,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 721
-  },
-  {
-    "id": "native-debate",
-    "name": "Клуб идей",
-    "description": "Coustard + Inter; бумажные/фотоколлажные блоки",
-    "tags": [
-      "PPTX-шаблон",
-      "19 макетов"
-    ],
-    "colors": [
-      "143EFF",
-      "FFFFFF",
-      "000000"
-    ],
-    "fonts": [
-      "Coustard",
-      "Inter"
-    ],
-    "image_frames": 26,
-    "preview_count": 19,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-medical",
-    "name": "Контрастный обзор",
-    "description": "Ubuntu, бело-красно-чёрная схема",
-    "tags": [
-      "PPTX-шаблон",
-      "14 макетов"
-    ],
-    "colors": [
-      "353536",
-      "FFFFFF",
-      "006AF0"
-    ],
-    "fonts": [
-      "Ubuntu"
-    ],
-    "image_frames": 27,
-    "preview_count": 14,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-climate",
-    "name": "Зелёный акцент",
-    "description": "Oswald + Century Gothic; контрастные зелёные/тёмные поля",
-    "tags": [
-      "PPTX-шаблон",
-      "21 макетов"
-    ],
-    "colors": [
-      "FBAE40",
-      "006AF0",
-      "011627"
-    ],
-    "fonts": [
-      "Century Gothic",
-      "Oswald"
-    ],
-    "image_frames": 25,
-    "preview_count": 21,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-newspaper",
-    "name": "Газетная полоса",
-    "description": "Newsreader Regular/SemiBold; газетные рамки, линии и колонки",
-    "tags": [
-      "PPTX-шаблон",
-      "15 макетов"
-    ],
-    "colors": [
-      "000000",
-      "3F3F3F",
-      "FFFFFF"
-    ],
-    "fonts": [
-      "Newsreader"
-    ],
-    "image_frames": 12,
-    "preview_count": 15,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-future",
-    "name": "Будущее связи",
-    "description": "Vollkorn + HK Grotesk, открытие и завершение крупной мыслью",
-    "tags": [
-      "PPTX-шаблон",
-      "15 макетов"
-    ],
-    "colors": [
-      "FFFFFF",
-      "000000",
-      "4D1354"
-    ],
-    "fonts": [
-      "HK Grotesk",
-      "Vollkorn"
-    ],
-    "image_frames": 4,
-    "preview_count": 15,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-office",
-    "name": "Рабочая встреча",
-    "description": "HK Grotesk, спокойная деловая сетка",
-    "tags": [
-      "PPTX-шаблон",
-      "13 макетов"
-    ],
-    "colors": [
-      "141414",
-      "FFFFFF",
-      "283EFF"
-    ],
-    "fonts": [
-      "HK Grotesk"
-    ],
-    "image_frames": 7,
-    "preview_count": 13,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-war",
-    "name": "Сдержанная история",
-    "description": "Droid Serif + Lato",
-    "tags": [
-      "PPTX-шаблон",
-      "14 макетов"
-    ],
-    "colors": [
-      "141412",
-      "B52232",
-      "F6F5F3"
-    ],
-    "fonts": [
-      "Droid Serif",
-      "Lato"
-    ],
-    "image_frames": 21,
-    "preview_count": 14,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-pitch",
-    "name": "Смелый питч",
-    "description": "Horizon + Montserrat, крупные разорванные слова/плашки и графическая иерархия",
-    "tags": [
-      "PPTX-шаблон",
-      "11 макетов"
-    ],
-    "colors": [
-      "FFFFFF",
-      "000000",
-      "F8F4EB"
-    ],
-    "fonts": [
-      "Horizon",
-      "Montserrat"
-    ],
-    "image_frames": 0,
-    "preview_count": 11,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720,
-    "hidden": true
-  },
-  {
-    "id": "native-corporate",
-    "name": "Корпоративный ритм",
-    "description": "Cy Grotesk V3 Grand + Garet + Horizon, корпоративная типографика и контрастные формы",
-    "tags": [
-      "PPTX-шаблон",
-      "9 макетов"
-    ],
-    "colors": [
-      "FFFFFF",
-      "444E55",
-      "000000"
-    ],
-    "fonts": [
-      "Cy Grotesk V3",
-      "Garet"
-    ],
-    "image_frames": 14,
-    "preview_count": 9,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-venture",
-    "name": "Новая перспектива",
-    "description": "Agrandir + Palm Club; свободная композиция и крупные выразительные слова",
-    "tags": [
-      "PPTX-шаблон",
-      "13 макетов"
-    ],
-    "colors": [
-      "FFFFFF",
-      "E9480D",
-      "000000"
-    ],
-    "fonts": [
-      "Agrandir",
-      "Palm Club"
-    ],
-    "image_frames": 21,
-    "preview_count": 13,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-milk",
-    "name": "Мягкая редакция",
-    "description": "Bugaki + The Youngest Serif + Work Sans",
-    "tags": [
-      "PPTX-шаблон",
-      "9 макетов"
-    ],
-    "colors": [
-      "001C59",
-      "FDF9F2",
-      "1D56CF"
-    ],
-    "fonts": [
-      "Bugaki",
-      "The Youngest Serif"
-    ],
-    "image_frames": 16,
-    "preview_count": 9,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-thesis",
-    "name": "Академический контраст",
-    "description": "Archivo Black + Poppins, академическая геометрия",
-    "tags": [
-      "PPTX-шаблон",
-      "8 макетов"
-    ],
-    "colors": [
-      "292B2D",
-      "F6F4F1",
-      "000000"
-    ],
-    "fonts": [
-      "Archivo",
-      "Poppins"
-    ],
-    "image_frames": 4,
-    "preview_count": 8,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 720
-  },
-  {
-    "id": "native-aurora",
-    "name": "Аврора",
-    "description": "Тёмный фон, градиентные пятна, акценты лаванда и мята",
-    "tags": [
-      "PPTX-шаблон",
-      "9 макетов"
-    ],
-    "colors": [
-      "0E1116",
-      "7C5CFF",
-      "62E6C4"
-    ],
-    "fonts": [],
-    "image_frames": 4,
-    "preview_count": 9,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 721
-  },
-  {
-    "id": "native-editorial",
-    "name": "Редакция",
-    "description": "Тёплая бумага, антиква в заголовках, терракотовый акцент, портретные кадры и тонкие линии",
-    "tags": [
-      "PPTX-шаблон",
-      "8 макетов"
-    ],
-    "colors": [
-      "F5F1E8",
-      "B9482F",
-      "14110E"
-    ],
-    "fonts": [
-      "Georgia"
-    ],
-    "image_frames": 3,
-    "preview_count": 8,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 721
-  },
-  {
-    "id": "native-grid",
-    "name": "Сетка",
-    "description": "Белый фон, модульная сетка, синий акцент, карточки с иконками и строгие подписи",
-    "tags": [
-      "PPTX-шаблон",
-      "8 макетов"
-    ],
-    "colors": [
-      "FFFFFF",
-      "1B5BFF",
-      "0B0B0C"
-    ],
-    "fonts": [],
-    "image_frames": 3,
-    "preview_count": 8,
-    "preview_format": "webp",
-    "preview_width": 1280,
-    "preview_height": 721
-  }
+ {
+  "id": "native-mono",
+  "name": "Монохром",
+  "description": "Универсальный строгий стиль для учёбы и защиты",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "FFFFFF",
+   "111214",
+   "8B8F96"
+  ],
+  "fonts": [
+   "Manrope",
+   "Golos Text"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-editorial",
+  "name": "Редакция",
+  "description": "Литературный стиль для гуманитарных докладов",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "F5F1E8",
+   "B9482F",
+   "1F1B16"
+  ],
+  "fonts": [
+   "Prata",
+   "Golos Text"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-grid",
+  "name": "Сетка",
+  "description": "Модульный стиль для инженерии и аналитики",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "FFFFFF",
+   "1B5BFF",
+   "0D1220"
+  ],
+  "fonts": [
+   "Manrope",
+   "Golos Text"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-newspaper",
+  "name": "Газета",
+  "description": "Газетная подача для истории и обществознания",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "EFE6D2",
+   "9E2B1E",
+   "B3A488"
+  ],
+  "fonts": [
+   "Old Standard TT",
+   "PT Serif"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-neon",
+  "name": "Неон",
+  "description": "Яркий тёмный стиль для IT и креативных тем",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "07080D",
+   "FF2E88",
+   "22E1FF"
+  ],
+  "fonts": [
+   "Unbounded",
+   "Manrope"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-poster",
+  "name": "Афиша",
+  "description": "Плакатный стиль для смелых публичных выступлений",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "F2EFE6",
+   "FF3B00",
+   "0E0E0E"
+  ],
+  "fonts": [
+   "Oswald",
+   "Manrope"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-magazine",
+  "name": "Журнал",
+  "description": "Журнальная подача для искусства и медиа",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "FAF7F2",
+   "0F4D3A",
+   "C7A15A"
+  ],
+  "fonts": [
+   "Yeseva One",
+   "Manrope"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-blueprint",
+  "name": "Чертёж",
+  "description": "Чертёж для техники, архитектуры и науки",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "F7F6F1",
+   "D5372A",
+   "101010"
+  ],
+  "fonts": [
+   "IBM Plex Mono",
+   "Golos Text"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-cinema",
+  "name": "Кино",
+  "description": "Кинематографичный стиль для историй и защиты проекта",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "0B0B0F",
+   "E8B04A",
+   "F5F1E8"
+  ],
+  "fonts": [
+   "Unbounded",
+   "Manrope"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-swiss",
+  "name": "Свисс",
+  "description": "Строгая типографика для бизнеса и дизайна",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "F2F2EE",
+   "E5341F",
+   "0B0B0B"
+  ],
+  "fonts": [
+   "Golos Text",
+   "Golos Text"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ },
+ {
+  "id": "native-atlas",
+  "name": "Атлас",
+  "description": "Мягкая геометрия для экологии и городских тем",
+  "tags": [
+   "Готовый дизайн",
+   "14 макетов"
+  ],
+  "colors": [
+   "F4EFE3",
+   "1E6A50",
+   "D9553A"
+  ],
+  "fonts": [
+   "PT Serif",
+   "Manrope"
+  ],
+  "image_frames": 6,
+  "preview_count": 14,
+  "preview_format": "webp",
+  "preview_width": 1280,
+  "preview_height": 720
+ }
 ]

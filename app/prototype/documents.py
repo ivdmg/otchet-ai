@@ -193,7 +193,10 @@ def download_name(document, format):
     title = re.sub(r'[\\/:*?"<>|]+', ' ', title)
     title = re.sub(r'[\x00-\x1f]+', ' ', title)
     title = re.sub(r'\s+', ' ', title).strip(' .')
-    return (title[:120].rstrip(' .') or 'Работа')+'.'+format
+    base = (title[:120].rstrip(' .') or 'Работа')
+    if format == 'speech':
+        return base + ' — план рассказа.docx'
+    return base+'.'+format
 
 
 def progress(job, document):
@@ -257,6 +260,36 @@ def store(document, data, attempt_token):
     document.file_path = str(target.resolve())
     document.file_hash = hashlib.sha256(data).hexdigest()
     document.expires = now()+86400
+
+
+def store_speech(document, data, attempt_token):
+    """Store the speech plan DOCX next to the deck (same delivery expiry)."""
+    if cfg.STORAGE == 'bytea':
+        document.speech_bytes = data
+    folder = cfg.DATA_DIR / 'documents'
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / f"{document.id}-{attempt_token}.speech.docx"
+    temporary = target.with_suffix('.tmp')
+    with temporary.open('wb') as f:
+        f.write(data)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(temporary, target)
+    document.speech_path = str(target.resolve())
+    document.speech_hash = hashlib.sha256(data).hexdigest()
+
+
+def read_speech(document):
+    if (not document.speech_hash or not document.expires or document.expires <= now()
+            or not (document.speech_bytes is not None or document.speech_path)):
+        raise FileNotFoundError('speech_expired_or_missing')
+    data = document.speech_bytes if document.speech_bytes is not None else Path(document.speech_path).read_bytes()
+    if hashlib.sha256(data).hexdigest() != document.speech_hash:
+        raise ValueError('speech_integrity_error')
+    word = docx.Document(io.BytesIO(data))
+    if not any(p.text.strip() for p in word.paragraphs):
+        raise ValueError('speech_integrity_error')
+    return data
 
 
 def read(document):
@@ -409,15 +442,17 @@ def expire(db):
         active = db.scalar(select(Job.id).where(Job.document_id == document.id,Job.state.in_(['queued','running','retry','paused'])))
         if active: continue
         root = (cfg.DATA_DIR/'documents').resolve()
-        for file in (document.file_path,document.pdf_path):
+        for file in (document.file_path,document.pdf_path,document.speech_path):
             if file:
                 path = Path(file).resolve()
                 if path.is_relative_to(root): path.unlink(missing_ok=True)
         for path in root.glob(document.id+'-*'):
             if path.is_file() and path.suffix in ('.tmp','.docx','.pdf','.pptx','.png','.bin'): path.unlink(missing_ok=True)
         document.file_bytes = document.file_path = document.pdf_path = None
+        document.speech_bytes = document.speech_path = None
         document.title_data = {}
         document.file_hash = document.pdf_hash = None
+        document.speech_hash = None
         document.plan = document.approved_plan = None
         if document.state == 'completed': document.state = 'expired'
         for job in db.scalars(select(Job).where(Job.document_id == document.id)):

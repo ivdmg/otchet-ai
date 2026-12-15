@@ -20,7 +20,7 @@ def metadata_backup(destination):
                 data = dict(row)
                 if table.name == 'gd_documents':
                     data['title_data'] = {}
-                    for key in ('file_bytes','file_path','file_hash','pdf_path','pdf_hash','delivery_id'):
+                    for key in ('file_bytes','file_path','file_hash','pdf_path','pdf_hash','delivery_id','speech_bytes','speech_path','speech_hash'):
                         data[key] = None
                     if data['state'] not in ('draft','planning','plan_ready','approved'):
                         data['plan'] = data['approved_plan'] = None

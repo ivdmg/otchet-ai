@@ -10,12 +10,15 @@ CATALOG = {
 }
 
 MATERIALS_BPS = 1000
+SPEECH_PRICE = 4000  # план рассказа к презентации, 40 ₽
 
 
 def quote_price(kind, settings):
     base = CATALOG[kind]['price']
     extra = (base*MATERIALS_BPS+9999)//10000 if settings.get('include_materials') else 0
-    return {'base_kopecks':base,'materials_kopecks':extra,'price_kopecks':base+extra,'materials_bps':MATERIALS_BPS}
+    speech = SPEECH_PRICE if kind == 'presentation' and settings.get('include_speech') else 0
+    return {'base_kopecks':base,'materials_kopecks':extra,'speech_kopecks':speech,
+            'price_kopecks':base+extra+speech,'materials_bps':MATERIALS_BPS}
 
 
 def budget(kind, pages, include_materials=False):

@@ -31,7 +31,7 @@ def test_editable_pptx_and_pdf_have_ten_slides_with_images(tmp_path):
     p.verify_pptx(pptx,10);p.verify_pdf(pdf,10)
     slides=Presentation(io.BytesIO(pptx)).slides
     assert 'Современные технологии' in ' '.join(' '.join(s.text for s in slides[0].shapes if s.has_text_frame).split())
-    assert data['slides'][1]['notes'] in slides[1].notes_slide.notes_text_frame.text
+    assert not slides[1].has_notes_slide or not slides[1].notes_slide.notes_text_frame.text.strip()
     assert 'Механические' in PdfReader(io.BytesIO(pdf)).pages[1].extract_text()
     # Artifacts for local visual inspection only; no provider call.
     from pathlib import Path

@@ -71,6 +71,7 @@ class Draft(Input):
     subject: str = Field(default='', max_length=200)
     notes: str = Field(default='', max_length=4000)
     include_materials: bool = Field(default=False, strict=True)
+    include_speech: bool = Field(default=False, strict=True)
     image_style: Literal['realistic', 'cartoon', 'graphic'] = 'realistic'
     presentation_template: str = 'native-mono'
     # Server-set cap when the image provider quota cannot cover every planned frame.
@@ -82,6 +83,8 @@ class Draft(Input):
     def valid_volume(self):
         from .catalog import CATALOG, VERSION
         from .layout import minimum_pages
+        if self.include_speech and self.doc_type != 'presentation':
+            raise ValueError('invalid_presentation_settings')
         if self.doc_type == 'presentation':
             from .presentation_templates import BY_ID
             from .native_presentations import is_native
@@ -121,7 +124,8 @@ class Buy(Input):
 
 
 class MaterialOptions(Input):
-    include_materials: bool = Field(strict=True)
+    include_materials: bool | None = Field(default=None, strict=True)
+    include_speech: bool | None = Field(default=None, strict=True)
 
 
 class PresentationSlide(Input):
@@ -169,24 +173,25 @@ class SlideContent(Input):
 
 
 class NativeSlideContent(Input):
-    """Only content slots; template geometry never comes from the model."""
-    slots: dict[str, str] = Field(default_factory=dict, max_length=80)
-    images: dict[str, str] = Field(default_factory=dict, max_length=20)
-    notes: str = Field(default='', max_length=1200)
-    asset_tags: list[str] = Field(default_factory=list, max_length=8)
+    """Card content only; layout, geometry and typography never come from the model."""
+    content: dict = Field(default_factory=dict)
+    image: str = Field(default='', max_length=4000)
+    notes: str = Field(default='', max_length=4000)
 
     @model_validator(mode='after')
     def checked(self):
-        for key,value in [*self.slots.items(),*self.images.items()]:
-            if not 1<=len(key)<=80 or len(value)>2000:
-                raise ValueError('invalid_template_slot')
-        if any(not 12<=len(value)<=600 for value in self.images.values()):
-            raise ValueError('invalid_native_image_prompt')
-        if any(not 1<=len(tag)<=40 for tag in self.asset_tags):
-            raise ValueError('invalid_asset_tag')
-        for value in [*self.slots.values(),*self.images.values(),self.notes,*self.asset_tags]:
-            if any(ord(c)<32 and c not in '\n\t' for c in value):
-                raise ValueError('invalid_slide_characters')
+        def strings(value):
+            if isinstance(value, str):
+                yield value
+            elif isinstance(value, dict):
+                for key, child in value.items():
+                    yield str(key)
+                    yield from strings(child)
+            elif isinstance(value, list):
+                for child in value:
+                    yield from strings(child)
+        if any(ord(c) < 32 and c not in '\n\t' for value in [*strings(self.content), self.image, self.notes] for c in value):
+            raise ValueError('invalid_slide_characters')
         return self
 
 

@@ -42,6 +42,58 @@
     {
       "file": "IBMPlexMono-Bold.ttf",
       "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ibmplexmono/IBMPlexMono-Bold.ttf"
+    },
+    {
+      "file": "OldStandard-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/oldstandardtt/OldStandard-Regular.ttf"
+    },
+    {
+      "file": "OldStandard-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/oldstandardtt/OldStandard-Bold.ttf"
+    },
+    {
+      "file": "PTSerif-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ptserif/PT_Serif-Web-Regular.ttf"
+    },
+    {
+      "file": "PTSerif-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ptserif/PT_Serif-Web-Bold.ttf"
+    },
+    {
+      "file": "Oswald-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/oswald/Oswald%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 400
+      }
+    },
+    {
+      "file": "Oswald-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/oswald/Oswald%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 700
+      }
+    },
+    {
+      "file": "Unbounded-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/unbounded/Unbounded%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 400
+      }
+    },
+    {
+      "file": "Unbounded-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/unbounded/Unbounded%5Bwght%5D.ttf",
+      "instance": {
+        "wght": 700
+      }
+    },
+    {
+      "file": "YesevaOne-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/yesevaone/YesevaOne-Regular.ttf"
+    },
+    {
+      "file": "BadScript-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/badscript/BadScript-Regular.ttf"
     }
   ],
   "eot": {
@@ -51,5 +103,17 @@
       "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oe376/1663dabc-5d98-463f-889e-bcd9b77c3d34"
     ],
     "builder": "compile_eot.py"
-  }
+  },
+  "licenses": [
+    "Manrope-OFL.txt",
+    "GolosText-OFL.txt",
+    "Prata-OFL.txt",
+    "IBMPlexMono-OFL.txt",
+    "OFL-oldstandardtt.txt",
+    "OFL-ptserif.txt",
+    "OFL-oswald.txt",
+    "OFL-unbounded.txt",
+    "OFL-yesevaone.txt",
+    "OFL-badscript.txt"
+  ]
 }

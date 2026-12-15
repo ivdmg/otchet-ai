@@ -70,6 +70,9 @@ class Document(Base):
     file_path: Mapped[str | None] = mapped_column(Text)
     file_bytes: Mapped[bytes | None] = mapped_column(LargeBinary)
     file_hash: Mapped[str | None] = mapped_column(String(64))
+    speech_path: Mapped[str | None] = mapped_column(Text)
+    speech_bytes: Mapped[bytes | None] = mapped_column(LargeBinary)
+    speech_hash: Mapped[str | None] = mapped_column(String(64))
 
 
 class Order(Base):

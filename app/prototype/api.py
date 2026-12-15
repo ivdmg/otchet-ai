@@ -13,7 +13,7 @@ from . import admin
 from .auth import (current_user, digest, get_db, issue_token, owned,
                    password_hash, password_ok)
 from .config import cfg
-from .catalog import CATALOG, VERSION, budget,quote_price,MATERIALS_BPS
+from .catalog import CATALOG, VERSION, budget,quote_price,MATERIALS_BPS,SPEECH_PRICE
 from .db import counter, limit
 from .models import (Attribution, AuthToken, BonusAccount, BonusEntry, DB, Document,
                      Job, Order, Refund, Reward, Session, User, now)
@@ -206,7 +206,7 @@ def catalog():
             'mock_email':cfg.MOCK_EMAIL and cfg.APP_ENV == 'development',
             'materials_surcharge_bps':MATERIALS_BPS,
             'payment_mode':'mock' if cfg.MOCK_PAYMENTS else 'disabled',
-            'presentation':{'min_slides':10,'max_slides':30,'image_styles':['realistic','cartoon','graphic']}}
+            'presentation':{'min_slides':10,'max_slides':30,'image_styles':['realistic','cartoon','graphic'],'speech_price_kopecks':SPEECH_PRICE}}
 
 
 @app.post('/api/v1/quote')
@@ -244,7 +244,8 @@ def doc_view(db,doc):
             'approved_plan':doc.approved_plan,'settings':doc.settings,'approval_hash':doc.approval_hash,
             'actual_pages':doc.actual_pages,'created':doc.created,'expires':doc.expires,
             'order':order_view(db,order) if order else None,'jobs':[job_view(j,doc,order) for j in jobs],
-            'delivery_id':doc.delivery_id if doc.state=='completed' and doc.file_hash and doc.pdf_hash and doc.expires and doc.expires > now() else None}
+            'speech_available':bool(doc.state=='completed' and doc.settings.get('include_speech') and doc.speech_hash and doc.expires and doc.expires > now()),
+            'delivery_id':doc.delivery_id if doc.state=='completed' and doc.file_hash and doc.pdf_hash and doc.expires and doc.expires > now() and (not doc.settings.get('include_speech') or doc.speech_hash) else None}
 
 
 @app.post('/api/v1/drafts',status_code=201)
@@ -522,8 +523,15 @@ def change_options(id:str,body:MaterialOptions,user=Depends(current_user),db=Dep
     doc=owned(db,Document,id,user);db.refresh(doc,with_for_update=True)
     if doc.state not in ('plan_ready','approved') or db.scalar(select(Order.id).where(Order.document_id==id)):
         raise HTTPException(409,'ordered_document_locked')
-    settings={**doc.settings,'include_materials':body.include_materials}
-    Draft.model_validate(settings)
+    settings=dict(doc.settings)
+    if body.include_materials is not None:
+        settings['include_materials']=body.include_materials
+    if body.include_speech is not None:
+        settings['include_speech']=body.include_speech
+    try:
+        Draft.model_validate(settings)
+    except ValueError:
+        raise HTTPException(422,'invalid_document_options') from None
     doc.settings,doc.state,doc.approval_hash,doc.approved_plan=settings,'plan_ready',None,None
     db.commit()
     return doc_view(db,doc)
@@ -649,16 +657,26 @@ def delivery(id: str,format: str,inline: bool=False,user=Depends(current_user),d
         raise HTTPException(410,'delivery_expired')
     if doc.state != 'completed' or not doc.file_hash or not doc.pdf_hash:
         raise HTTPException(409,'delivery_not_ready')
-    if format not in (('pdf','pptx') if doc.doc_type == 'presentation' else ('pdf','docx')):
+    if doc.doc_type == 'presentation':
+        allowed = ('pdf', 'pptx') + (('speech',) if doc.settings.get('include_speech') else ())
+    else:
+        allowed = ('pdf', 'docx')
+    if format not in allowed:
         raise HTTPException(404,'unknown_format')
     try:
-        data = documents.read_pdf(doc) if format == 'pdf' else documents.read(doc)
+        if format == 'pdf':
+            data = documents.read_pdf(doc)
+        elif format == 'speech':
+            data = documents.read_speech(doc)
+        else:
+            data = documents.read(doc)
     except (FileNotFoundError,ValueError):
         raise HTTPException(503,'artifact_integrity_error') from None
     # The saved file carries the work's own title, in Russian, per RFC 5987.
     from urllib.parse import quote
     name = documents.download_name(doc, format)
-    disposition = ('inline' if inline and format=='pdf' else 'attachment')+'; filename="document.'+format+'"'
+    extension = 'docx' if format in ('docx', 'speech') else format
+    disposition = ('inline' if inline and format=='pdf' else 'attachment')+'; filename="document.'+extension+'"'
     return Response(data,media_type='application/pdf' if format=='pdf' else
                     ('application/vnd.openxmlformats-officedocument.presentationml.presentation' if format=='pptx' else
                      'application/vnd.openxmlformats-officedocument.wordprocessingml.document'),

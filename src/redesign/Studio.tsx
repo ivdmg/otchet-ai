@@ -54,6 +54,7 @@ import { PresentationOutline, IMAGE_STYLES, type SlidePlan, type ImageStyle } fr
 import { PresentationTemplates, normalizePresentationTemplateId } from "./PresentationTemplates";
 import "./presentation.css";
 import {MaterialSwitch} from './MaterialSwitch';
+import {SpeechSwitch} from './SpeechSwitch';
 import { PricingCarousel } from "./LandingCarousels";
 import { GostPage } from "./GostPage";
 import { DocumentStack } from "./DocumentStack";
@@ -115,6 +116,7 @@ type FormData = {
   chapters: number;
   notes: string;
   include_materials?: boolean;
+  include_speech?: boolean;
   image_style?: ImageStyle;
   presentation_template?: string;
   file: File | null;
@@ -174,6 +176,7 @@ const initialForm: FormData = {
   chapters: 2,
   notes: "",
   include_materials:false,
+  include_speech:false,
   image_style:"realistic",
   presentation_template:"native-mono",
   file: null,
@@ -735,7 +738,7 @@ export default function Studio() {
   const [modal, setModal] = useState<
     "login" | "logout" | "cancel-generation" | "payment" | "download" | "topup" | "preview" | "regenerate" | "reset-password" | null
   >(null);
-  const [format, setFormat] = useState<"docx" | "pptx" | "pdf">("docx");
+  const [format, setFormat] = useState<"docx" | "pptx" | "pdf" | "speech">("docx");
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
   const [deletedWork, setDeletedWork] = useState<Work | null>(null);
@@ -768,7 +771,9 @@ export default function Studio() {
   const displayedChapters:Chapter[] = chapters.length ? chapters : Array.from({length:form.chapters},()=>({title:'',sections:['','']}));
   const basePrice = catalog?.types?.[form.type]?.price || selectedType.price*100;
   const materialsPrice = !isPresentation && form.include_materials ? Math.ceil(basePrice*(catalog?.materials_surcharge_bps??1000)/10000) : 0;
-  const totalPrice = basePrice+materialsPrice;
+  const speechPriceValue = catalog?.presentation?.speech_price_kopecks ?? 4000;
+  const speechPrice = isPresentation && form.include_speech ? speechPriceValue : 0;
+  const totalPrice = basePrice+materialsPrice+speechPrice;
   const tier = {...selectedType,price:totalPrice/100};
   const title = form.title || demoTitle;
   const generationJob = activeDoc?.jobs?.find((j:any)=>j.kind==='document');
@@ -908,6 +913,7 @@ export default function Studio() {
           price: item.price * 100,
         }])),
         materials_surcharge_bps: 1000,
+        presentation: {speech_price_kopecks: 4000},
       });
       setAuthChecked(true);
       return;
@@ -951,7 +957,7 @@ export default function Studio() {
   },[docId,guestId,signedIn,activeDoc?.order?.id,pollRevision]);
   useEffect(()=>{const online=()=>setPollRevision(v=>v+1);window.addEventListener('online',online);return()=>window.removeEventListener('online',online);},[]);
   const input = () => ({topic:form.title,doc_type:form.type,pages:form.pages,
-    ...(isPresentation ? {image_style:form.image_style || 'realistic',presentation_template:normalizePresentationTemplateId(form.presentation_template)} : {chapters:form.chapters}),
+    ...(isPresentation ? {image_style:form.image_style || 'realistic',presentation_template:normalizePresentationTemplateId(form.presentation_template),include_speech:!!form.include_speech} : {chapters:form.chapters}),
     subject:form.subject,notes:form.notes,include_materials:!isPresentation && !!form.include_materials,anonymized:true,input_version:catalog?.version});
   const requireLogin = () => {if(!api.csrf){setModal('login');return false;}return true;};
   const switchAuth = (mode:'login'|'register'|'verify') => {setAuthMode(mode);setError('');setConfirmPassword('');};
@@ -1031,7 +1037,7 @@ export default function Studio() {
     setForm((old) => {
       const next = {...old,...patch};
       const presentation = next.type === 'presentation';
-      return {...next,include_materials:presentation ? false : next.include_materials,
+      return {...next,include_materials:presentation ? false : next.include_materials,include_speech:presentation ? next.include_speech : false,
         pages:Math.max(presentation ? 10 : 5+next.chapters,patch.pages??old.pages)};
     });
     if (patch.title !== undefined && patch.title.trim().length >= 5)
@@ -1072,6 +1078,13 @@ export default function Studio() {
     try{const d=await api.request<any>('/documents/'+docId+'/options','PUT',{include_materials:enabled});setForm(old=>({...old,include_materials:enabled}));setApproval(null);adopt(d);}
     catch(e){setError(errorText(e));}finally{setBusy(false);}
   };
+  const changeSpeech = async (enabled:boolean) => {
+    if(activeDoc?.order||planPending||busy)return;
+    if(guestId||!docId||!activeDoc?.plan){setForm(old=>({...old,include_speech:enabled}));return;}
+    setBusy(true);setError('');
+    try{const d=await api.request<any>('/documents/'+docId+'/options','PUT',{include_speech:enabled});setForm(old=>({...old,include_speech:enabled}));setApproval(null);adopt(d);}
+    catch(e){setError(errorText(e));}finally{setBusy(false);}
+  };
   const recover = async (action:'retry'|'regenerate-plan'|'restart'|'cancel') => {
     if(!docId||busy)return;setBusy(true);setError('');
     try{
@@ -1110,6 +1123,8 @@ export default function Studio() {
       }
       if (!isPresentation && activeDoc?.settings?.include_materials !== !!form.include_materials)
         await api.request('/documents/'+docId+'/options','PUT',{include_materials:!!form.include_materials});
+      if (isPresentation && activeDoc?.settings?.include_speech !== !!form.include_speech)
+        await api.request('/documents/'+docId+'/options','PUT',{include_speech:!!form.include_speech});
       await api.request('/documents/'+docId+'/plan','PUT',planPayload());
       const q=await api.request<any>('/documents/'+docId+'/approve','POST');
       setApproval(q);setPaymentMethod('cash');setError('');setForm(old=>isPresentation ? old : {...old,chapters:chapters.length});await refreshLibrary();setModal('payment');
@@ -1135,6 +1150,7 @@ export default function Studio() {
       .trim()
       .slice(0, 120)
       .replace(/[ .]+$/, "");
+    if (kind === "speech") return `${base || "Работа"} — план рассказа.docx`;
     return `${base || "Работа"}.${kind}`;
   };
   const download = async () => {
@@ -1533,6 +1549,7 @@ export default function Studio() {
                         </div>
                         {isPresentation && <fieldset className="field-group image-style-picker"><legend>Стиль изображений</legend><div className="presentation-styles">{IMAGE_STYLES.map(style => <ChromeButton type="button" key={style.id} className={form.image_style === style.id ? 'selected' : ''} aria-pressed={form.image_style === style.id} onClick={() => updateForm({image_style:style.id})}><strong>{style.label}</strong><small>{style.description}</small></ChromeButton>)}</div></fieldset>}
                         {isPresentation && <PresentationTemplates value={normalizePresentationTemplateId(form.presentation_template)} disabled={busy || planPending || !!activeDoc?.order} onChange={id => updateForm({presentation_template:id})}/>}
+                        {isPresentation && <SpeechSwitch checked={!!form.include_speech} disabled={busy} price={speechPriceValue/100} onChange={value=>void changeSpeech(value)}/>}
                         {isPresentation ? <p className="quiet-note volume-note">От 10 до {maxPages} слайдов. Титульный слайд и выводы входят в объём. Композиция и изображения зависят от выбранного шаблона. Оформление без требований ГОСТ.</p> : <p className="quiet-note volume-note">Объём ориентировочный: страницы распределяются по тексту. В него входят титульный лист, содержание и источники. Минимум {minPages} страниц при {form.chapters} главах.</p>}
                         {activeDoc?.order && <p className="quiet-note">Заказ уже запущен. Параметры и план доступны для просмотра.</p>}
                         {!isPresentation && <MaterialSwitch checked={!!form.include_materials} disabled={busy} onChange={value=>void changeMaterials(value)}/>}
@@ -1724,10 +1741,12 @@ export default function Studio() {
                         {planPending&&!guestId&&!connectionLost&&<ChromeButton type="button" className="text-button" disabled={busy} onClick={()=>setModal('cancel-generation')}>Отменить подготовку</ChromeButton>}
                         </section>
                         <section className="plan-order-summary" aria-label="Стоимость работы"><h4>Ваш заказ</h4>
-                          <dl><div><dt>Тип работы</dt><dd>{tier.label}</dd></div><div><dt>Целевой объём</dt><dd>{form.pages} {isPresentation ? 'слайдов' : 'страниц'}</dd></div><div><dt>Структура</dt><dd>{isPresentation ? 'План по слайдам' : `${chapters.length||form.chapters} главы`}</dd></div><div><dt>Формат</dt><dd>{isPresentation ? 'PowerPoint и PDF' : 'Word и PDF'}</dd></div></dl>
+                          <dl><div><dt>Тип работы</dt><dd>{tier.label}</dd></div><div><dt>Целевой объём</dt><dd>{form.pages} {isPresentation ? 'слайдов' : 'страниц'}</dd></div><div><dt>Структура</dt><dd>{isPresentation ? 'План по слайдам' : `${chapters.length||form.chapters} главы`}</dd></div><div><dt>Формат</dt><dd>{isPresentation ? (form.include_speech ? 'PowerPoint, PDF и план рассказа' : 'PowerPoint и PDF') : 'Word и PDF'}</dd></div></dl>
                           {!isPresentation && <MaterialSwitch checked={!!form.include_materials} disabled={busy||planPending||!!activeDoc?.order||!hasPlan} onChange={value=>void changeMaterials(value)}/>}
+                          {isPresentation && <SpeechSwitch checked={!!form.include_speech} disabled={busy||planPending||!!activeDoc?.order||!hasPlan} price={speechPriceValue/100} onChange={value=>void changeSpeech(value)}/>}
                           <div className="plan-price-row"><span>Работа</span><b>{money(basePrice)} ₽</b></div>
                           {materialsPrice>0&&<div className="plan-price-row"><span>Материалы · 10%</span><b>+{money(materialsPrice)} ₽</b></div>}
+                          {speechPrice>0&&<div className="plan-price-row"><span>План рассказа</span><b>+{money(speechPrice)} ₽</b></div>}
                           <div className="plan-price-total"><span>Итого</span><strong>{money(activeDoc?.order?.amount_kopecks??totalPrice)} ₽</strong></div>
                           <small>Цена подтверждается до оплаты. При продолжении остановленного заказа повторная оплата не нужна.</small>
                           <ChromeButton type="button" className="button button-accent plan-checkout-button" disabled={!authChecked||busy||planPending||!hasPlan} onClick={()=>activeDoc?.order?setStep(3):checkout()}>{activeDoc?.order?'К генерации':'Оплатить и перейти к генерации'}<ArrowRight size={17}/></ChromeButton>
@@ -2240,7 +2259,7 @@ export default function Studio() {
               )}
             </main>
             {error && page !== 'create' && <p className="form-error" role="alert">{error}</p>}
-            {activeDoc?.delivery_id && step === 3 && <p className="quiet-note">Сохраните оба файла до {new Date(activeDoc.expires*1000).toLocaleString("ru-RU")}. Целевой объём {form.pages}, фактически {activeDoc.actual_pages} {isPresentation ? 'слайдов' : 'стр.'} в PDF.</p>}
+            {activeDoc?.delivery_id && step === 3 && <p className="quiet-note">Сохраните {activeDoc?.settings?.include_speech ? 'PowerPoint, PDF и план рассказа' : 'оба файла'} до {new Date(activeDoc.expires*1000).toLocaleString("ru-RU")}. Целевой объём {form.pages}, фактически {activeDoc.actual_pages} {isPresentation ? 'слайдов' : 'стр.'} в PDF.</p>}
             <footer className="workspace-footer">
               <span>ГОСТ docx © 2026</span>
               <span>Большая работа начинается с маленького шага.</span>
@@ -2303,6 +2322,9 @@ export default function Studio() {
           {[
             [isPresentation ? "pptx" : "docx", isPresentation ? "PowerPoint" : "Word", "Редактируйте и дополняйте"],
             ["pdf", "PDF", "Готовый серверный PDF"],
+            ...(isPresentation && (activeDoc?.settings?.include_speech || activeDoc?.speech_available)
+              ? [["speech", "План рассказа", "Word-файл: что рассказать по каждому слайду"]]
+              : []),
           ].map(([id, label, description]) => (
             <ChromeButton
               key={id}
@@ -2322,7 +2344,7 @@ export default function Studio() {
           ))}
         </div>
         <div className="quiet-note">
-          {isPresentation ? "Сохраните PowerPoint и PDF." : "Сохраните Word и PDF."} Выдача действует 90 дней после завершения.
+          {isPresentation ? (activeDoc?.settings?.include_speech || activeDoc?.speech_available ? "Сохраните PowerPoint, PDF и план рассказа." : "Сохраните PowerPoint и PDF.") : "Сохраните Word и PDF."} Выдача действует 90 дней после завершения.
         </div>
         {error && (
           <p className="form-error" role="alert">
@@ -2343,7 +2365,7 @@ export default function Studio() {
             ? "Готовим файл…"
             : format === "pdf"
               ? "Скачать .pdf"
-              : format === "pptx" ? "Скачать .pptx" : "Скачать .docx"}
+              : format === "pptx" ? "Скачать .pptx" : format === "speech" ? "Скачать план рассказа .docx" : "Скачать .docx"}
         </ChromeButton>
       </Modal>
       <Modal open={modal === 'topup'} onClose={()=>setModal(null)} title="Ваши кредиты">
@@ -2384,7 +2406,7 @@ export default function Studio() {
         </form>
       </Modal>
       <Modal open={modal === 'payment'} onClose={()=>setModal(null)} title="Оплатить и начать генерацию">
-        <div className="payment-summary"><span className="aside-mark"><FileText size={24}/></span><div><strong>{tier.label}</strong><p>{form.pages} {isPresentation ? 'слайдов · PowerPoint и PDF' : 'стр. · Word и PDF'}</p></div><b>{money(approval?.price_kopecks || 0)} ₽</b></div>
+        <div className="payment-summary"><span className="aside-mark"><FileText size={24}/></span><div><strong>{tier.label}</strong><p>{form.pages} {isPresentation ? (form.include_speech ? 'слайдов · PowerPoint, PDF и план рассказа' : 'слайдов · PowerPoint и PDF') : 'стр. · Word и PDF'}</p></div><b>{money(approval?.price_kopecks || 0)} ₽</b></div>
         <p className="payment-test"><Check size={17}/> Тестовая оплата: деньги не списываются</p>
         <fieldset className="payment-methods"><legend>Способ оплаты</legend>
           <ChromeButton type="button" aria-pressed={paymentMethod==='cash'} className={paymentMethod==='cash'?'selected':''} disabled={busy} onClick={()=>setPaymentMethod('cash')}><CreditCard size={23}/><strong>Рубли</strong><b>{money(approval?.price_kopecks || 0)} ₽</b><small>Без ввода банковской карты</small></ChromeButton>

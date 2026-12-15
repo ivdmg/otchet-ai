@@ -12,7 +12,7 @@ from .db import counter
 from .models import DB, Document, Job, Order, now, uid
 from .providers import ai_provider, ProviderError, presentation_call_settings
 from .schemas import Plan, SlideContent, NativeSlideContent, validate_plan
-from . import bonus, documents, payments
+from . import bonus, documents, payments, speech
 
 
 CALL_RESERVE = 3500
@@ -87,7 +87,7 @@ def fail(id, token, exc):
             return
         doc = db.get(Document, job.document_id)
         from .recovery import PAUSABLE,settle_failure
-        formatting = job.stage in ('validation','docx','pptx','pdf')
+        formatting = job.stage in ('validation','docx','pptx','pdf','speech')
         images = doc_type=='presentation' and job.stage.startswith('image_')
         if job.kind=='document' and exc.code in PAUSABLE and (formatting or images or job.budget-job.charged>=CALL_RESERVE):
             job.state,doc.state='paused','paused'
@@ -324,12 +324,9 @@ def run_presentation_step(id, token, provider=None):
         if native:
             if last_error.get('stage')==key:
                 call_settings['repair_instruction']=({
-                    'native_text_overflow':'Предыдущий текст не помещался в рамку. Сократи каждый блок примерно на треть, '
-                                           'сохрани смысл и не уменьшай количество слотов.',
-                    'native_text_budget':'Предыдущий текст был длиннее лимита max_chars. Сделай формулировки короче.',
-                    'native_slot_mismatch':'Верни ровно те id слотов и изображений, которые перечислены в native_layout, без новых и без пропусков.',
+                    'native_text_budget':'Предыдущий текст был длиннее лимита max_chars. Сделай формулировки короче, сохрани смысл и не пропускай поля.',
+                    'native_slot_mismatch':'Верни JSON строго по контракту card: те же ключи content, нужное количество элементов (cards/steps/metrics/items/bullets), все текстовые поля непустые, image — описание сцены для слайдов с картинкой и "" для остальных.',
                     'native_duplicate_image_scene':'Сделай описания изображений разными по смыслу: другое действие, объект или ракурс.',
-                    'native_placeholder_leak':'Не копируй демонстрационный текст шаблона; напиши содержание по теме слайда.',
                 }.get(last_error.get('category')) or '')
         started = time.monotonic()
         result, usage = (provider or ai_provider(model=model)).generate(doc.topic,[],key,settings=call_settings)
@@ -365,7 +362,7 @@ def run_presentation_step(id, token, provider=None):
             presentations.validate_slide_layout(result,index,count,settings)
     elif key.startswith('image_'):
         task=next(t for t in tasks if t['key']==key)
-        index=task['slide_index']+1
+        index=(task['slide_index']+1) if task.get('slide_index') is not None else 1
         path = (cfg.DATA_DIR/'documents'/f'{doc.id}-{key.replace('_','-')}.png').resolve()
         path.parent.mkdir(parents=True,exist_ok=True)
         if previous:
@@ -376,8 +373,13 @@ def run_presentation_step(id, token, provider=None):
         else:
             try:
                 if native:
-                    prompt=steps[f'slide_{index}']['images'][task['slot_id']]
-                    data=presentations.generate_image(prompt,settings.get('image_style','realistic'),size=task['size'],
+                    if task.get('slot_id')=='theme':
+                        prompt=native_presentations.theme_art_prompt(doc)
+                        image_style='vector'
+                    else:
+                        prompt=steps[f'slide_{index}']['images'][task['slot_id']]
+                        image_style=settings.get('image_style','realistic')
+                    data=presentations.generate_image(prompt,image_style,size=task['size'],
                                                        aspect_ratio=task.get('aspect_ratio'))
                 else:
                     data=presentations.generate_image(steps[f'slide_{index}']['image_prompt'],settings.get('image_style','realistic'))
@@ -413,7 +415,26 @@ def run_presentation_step(id, token, provider=None):
                 raise ValueError('image_checkpoint_hash')
             if native:images[(task['slide_index'],task['slot_id'])]=data
             else:images.append(data)
-        if key=='validation':
+        if key=='speech':
+            script=[]
+            for i in range(count):
+                step=steps.get(f'slide_{i+1}',{})
+                card=(step.get('content') or {}) if native else step
+                planned=(doc.approved_plan or {}).get('slides') or []
+                title=(card.get('title') or (planned[i].get('title') if i<len(planned) else '') or f'Слайд {i+1}')
+                subtitle=card.get('subtitle','') or ''
+                notes=(step.get('notes') if native else card.get('notes')) or ''
+                script.append({'title':title,'subtitle':subtitle,'notes':notes,
+                               'points':speech.slide_points(card)})
+            data=speech.build_docx(doc.topic,settings.get('subject',''),script)
+            speech.verify_docx(data,script)
+            with DB.begin() as db:
+                job=fenced(db,id,token)
+                saved=db.get(Document,job.document_id)
+                documents.store_speech(saved,data,token)
+                documents.read_speech(saved)
+                result={'sha256':saved.speech_hash,'bytes':len(data)}
+        elif key=='validation':
             if len(content['slides'])!=count or len(images)!=len(tasks):
                 raise ValueError('slide_count_mismatch')
             result={'checked':True,'slides':count,'images':count}
@@ -446,6 +467,8 @@ def run_presentation_step(id, token, provider=None):
                 saved.delivery_id,saved.expires=uid(),now()+documents.DELIVERY_TTL
                 documents.read(saved)
                 documents.read_pdf(saved)
+                if saved.settings.get('include_speech'):
+                    documents.read_speech(saved)
                 order=db.scalar(select(Order).where(Order.id==job.order_id).with_for_update())
                 job.steps={k:{'verified':True} for k in job.steps}
                 job.steps={**job.steps,'pdf':{'sha256':saved.pdf_hash,'actual_pages':count}}

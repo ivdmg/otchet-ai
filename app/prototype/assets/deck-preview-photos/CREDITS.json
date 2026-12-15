@@ -1,0 +1,41 @@
+{
+ "note": "Real photographs for template previews (Wikimedia Commons). Attribution required by CC BY-SA; see source pages.",
+ "files": {
+  "cover.jpg": {
+   "title": "Apostolou Pavlou Pedestrian Street on March 20, 2020.jpg",
+   "author": "George E. Koronaios",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apostolou_Pavlou_Pedestrian_Street_on_March_20,_2020.jpg"
+  },
+  "split.jpg": {
+   "title": "A Bit Lost (94234357).jpeg",
+   "author": "Colin Huang",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Bit_Lost_(94234357).jpeg"
+  },
+  "full.jpg": {
+   "title": "2020 Freising Untere Hauptstrasse.jpg",
+   "author": "Exilsaarländer",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2020_Freising_Untere_Hauptstrasse.jpg"
+  },
+  "circle.jpg": {
+   "title": "Ballard Ave vestpocket park.jpg",
+   "author": "Joe Mabel",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ballard_Ave_vestpocket_park.jpg"
+  },
+  "bleed.jpg": {
+   "title": "Aqaba, pěší zóna.jpg",
+   "author": "Aktron",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aqaba,_p%C4%9B%C5%A1%C3%AD_z%C3%B3na.jpg"
+  },
+  "section.jpg": {
+   "title": "Arne Grahnin puistotie in August.jpg",
+   "author": "JIP",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arne_Grahnin_puistotie_in_August.jpg"
+  }
+ }
+}

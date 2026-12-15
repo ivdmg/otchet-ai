@@ -33,6 +33,7 @@ STYLES = {
     'realistic': 'Realistic editorial photograph, natural light, believable materials, clean composition.',
     'cartoon': 'Friendly contemporary cartoon illustration, coherent shapes, soft lighting, restrained palette.',
     'graphic': 'Clean flat graphic illustration, geometric shapes, restrained blue and teal palette, strong visual hierarchy.',
+    'vector': '2D flat vector line-art illustration, clean uniform thin strokes, minimal iconic shapes, high contrast, no gradients, no photo textures.',
 }
 
 
@@ -171,10 +172,15 @@ def reusable_steps(db, doc, *, copy_images=False):
 
 def pipeline(plan, settings=None):
     n = len(plan['slides'])
+    speech = bool((settings or {}).get('include_speech'))
+    tail = [('validation', 'Проверка слайдов', 5), ('pptx', 'Сохранение PowerPoint', 7)]
+    if speech:
+        tail += [('speech', 'План рассказа', 4), ('pdf', 'Сохранение PDF', 4)]
+    else:
+        tail.append(('pdf', 'Сохранение PDF', 8))
     return ([(f'slide_{i+1}', f'Текст слайда {i+1}', 20/n) for i in range(n)] +
             [(f'image_{i+1}', f'Иллюстрация {i+1} из {n}', 60/n) for i in range(n)] +
-            [('validation', 'Проверка слайдов', 5), ('pptx', 'Сохранение PowerPoint', 7),
-             ('pdf', 'Сохранение PDF', 8)])
+            tail)
 
 
 def _image(data):
@@ -205,6 +211,10 @@ def _public_url(url):
     return url
 
 
+IMAGE_SIZE_RATIOS = {'1024x1024':'1:1','1536x864':'16:9','1536x1024':'3:2','1368x1024':'4:3',
+                     '1024x1368':'3:4','1024x1536':'2:3','864x1536':'9:16'}
+
+
 def generate_image(prompt, style='realistic', *, size='1024x1024',aspect_ratio=None,transport=None):
     """Exactly one billable POST, no fallback or automatic retry."""
     if not cfg.IMAGE_API_KEY:
@@ -212,7 +222,7 @@ def generate_image(prompt, style='realistic', *, size='1024x1024',aspect_ratio=N
     if style not in STYLES or not isinstance(prompt, str) or not 5 <= len(prompt) <= 1600:
         raise ProviderError('image_prompt_invalid')
     timeout = min(120, max(10, cfg.IMAGE_TIMEOUT_SECONDS))
-    sizes={'1024x1024':'1:1','1536x864':'16:9','1536x1024':'3:2','1368x1024':'4:3','1024x1368':'3:4','1024x1536':'2:3','864x1536':'9:16'}
+    sizes = IMAGE_SIZE_RATIOS
     if size not in sizes or (aspect_ratio is not None and aspect_ratio!=sizes[size]):raise ProviderError('image_prompt_invalid')
     body = {'model': cfg.IMAGE_MODEL, 'prompt': f'{prompt}\n{STYLES[style]} No text, letters, labels, watermarks or logos.',
             'size':size,'n': 1, 'response_format': 'b64_json'}
@@ -276,8 +286,13 @@ def _fonts():
 
 
 def _font_name(font,bold=False):
-    stem={'Manrope':'Manrope','Golos Text':'GolosText','Prata':'Prata','IBM Plex Mono':'IBMPlexMono'}.get(font,'GolosText')
-    return stem+('-Bold' if bold and stem!='Prata' else '-Regular')
+    stem={'Manrope':'Manrope','Golos Text':'GolosText','Prata':'Prata','IBM Plex Mono':'IBMPlexMono',
+          'Old Standard TT':'OldStandard','PT Serif':'PTSerif','Oswald':'Oswald','Unbounded':'Unbounded',
+          'Yeseva One':'YesevaOne','Bad Script':'BadScript'}.get(font,'GolosText')
+    name=stem+('-Bold' if bold and stem!='Prata' else '-Regular')
+    from .presentation_templates import FONT_DIR
+    if not (FONT_DIR/(name+'.ttf')).is_file():name=stem+'-Regular'
+    return name
 
 
 def _wrap(text,size,width,bold=False,font='Golos Text'):
@@ -370,16 +385,23 @@ def _embed_fonts(presentation,layouts):
     from pptx.opc.constants import RELATIONSHIP_TYPE as RT
     from pptx.oxml.xmlchemy import OxmlElement
     from .presentation_templates import FONT_DIR
+    stems={'Manrope':'Manrope','Golos Text':'GolosText','Prata':'Prata','IBM Plex Mono':'IBMPlexMono',
+           'Old Standard TT':'OldStandard','PT Serif':'PTSerif','Oswald':'Oswald','Unbounded':'Unbounded',
+           'Yeseva One':'YesevaOne','Bad Script':'BadScript'}
+    regular_only={'Prata','Yeseva One','Bad Script'}
     root=presentation._element
     root.set('embedTrueTypeFonts','1');root.set('saveSubsetFonts','0')
     listing=OxmlElement('p:embeddedFontLst')
     families={o['font'] for objects in layouts for o in objects if o['kind']=='text'}
     for family in sorted(families):
+        stem=stems.get(family)
+        if not stem:continue
         embedded=OxmlElement('p:embeddedFont');font=OxmlElement('p:font');font.set('typeface',family);embedded.append(font)
         for weight in ('Regular','Bold'):
-            stem=_font_name(family,weight=='Bold')
-            if weight=='Bold' and family=='Prata':continue
-            part=Part(PackURI('/ppt/fonts/'+stem+'.fntdata'),'application/x-fontdata',presentation.part.package,(FONT_DIR/(stem+'.eot')).read_bytes())
+            if weight=='Bold' and family in regular_only:continue
+            eot=FONT_DIR/(stem+'-'+weight+'.eot')
+            if not eot.is_file():continue
+            part=Part(PackURI('/ppt/fonts/'+stem+'-'+weight+'.fntdata'),'application/x-fontdata',presentation.part.package,eot.read_bytes())
             rid=presentation.part.relate_to(part,RT.FONT)
             node=OxmlElement('p:'+weight.lower());node.set('{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id',rid);embedded.append(node)
         listing.append(embedded)
@@ -424,8 +446,6 @@ def build_pptx(doc,content,images):
                     p=frame.paragraphs[0] if n==0 else frame.add_paragraph();p.text=line
                     p.font.name=obj['font'];p.font.size=Pt(obj['size']);p.font.bold=obj['bold'] and obj['font']!='Prata'
                     p.font.color.rgb=RGBColor.from_string(obj['color']);p.line_spacing=Pt(obj['leading']);p.space_before=p.space_after=Pt(0)
-        note=content['slides'][i].get('notes','')
-        if note:slide.notes_slide.notes_text_frame.text=str(note)
     _embed_fonts(presentation,layouts)
     out=io.BytesIO();presentation.save(out);return out.getvalue()
 
